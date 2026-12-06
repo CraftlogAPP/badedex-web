@@ -1,0 +1,399 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <!-- Lese-Link-Ansicht: privat, nie in Suchmaschinen; Token steht hinter # (geht nie an einen Server-Log) -->
+  <meta name="robots" content="noindex, nofollow" />
+  <meta name="referrer" content="no-referrer" />
+  <title>Betriebstagebuch · BadeDex</title>
+  <link rel="icon" href="/favicon.ico" sizes="16x16 32x32 48x48" />
+  <link rel="icon" type="image/png" sizes="48x48" href="/assets/favicon-48.png" />
+  <link rel="icon" type="image/png" sizes="96x96" href="/assets/favicon-96.png" />
+  <link rel="icon" type="image/png" sizes="192x192" href="/assets/favicon-192.png" />
+  <meta name="theme-color" content="#0B1216" media="(prefers-color-scheme: dark)" />
+  <meta name="theme-color" content="#F3F7F8" media="(prefers-color-scheme: light)" />
+  <style>
+    @font-face { font-family: 'Inter'; src: url('../assets/inter-latin-var.woff2') format('woff2'); font-weight: 100 900; font-display: swap; }
+    :root {
+      --bg: #F3F7F8; --surface: #FFFFFF; --soft: #EDF3F5; --ink: #0F1A1F; --muted: #56656D; --border: #D8E2E6;
+      --accent: #0E7490; --accent-soft: #CFFAFE; --green: #047857; --green-soft: #D1FAE5;
+      --amber: #B45309; --amber-soft: #FEF3C7; --red: #DC2626; --red-soft: #FEE2E2;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #0B1216; --surface: #111B21; --soft: #17242C; --ink: #E8F1F4; --muted: #93A4AD; --border: #22313A;
+        --accent: #22D3EE; --accent-soft: #0B3440; --green: #34D399; --green-soft: #0F3326;
+        --amber: #FBBF24; --amber-soft: #3A2E0E; --red: #F87171; --red-soft: #3B1618;
+      }
+    }
+    * { box-sizing: border-box; }
+    html, body { margin: 0; background: var(--bg); color: var(--ink); font: 16px/1.5 Inter, system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif; -webkit-text-size-adjust: 100%; }
+    .wrap { max-width: 860px; margin: 0 auto; padding: 20px 16px calc(40px + env(safe-area-inset-bottom)); }
+    header.top { display: flex; align-items: center; gap: 12px; margin-bottom: 18px; }
+    header.top .brand { width: 40px; height: 40px; border-radius: 12px; flex: none; }
+    header.top .org { font-weight: 800; font-size: 15px; }
+    header.top .kind { color: var(--muted); font-size: 13px; }
+    h1 { font-size: clamp(24px, 6vw, 32px); line-height: 1.15; margin: 4px 0 4px; letter-spacing: -0.01em; }
+    .addr { color: var(--muted); margin: 0 0 18px; }
+    .card { background: var(--surface); border: 1px solid var(--border); border-radius: 18px; padding: 16px 18px; margin-bottom: 14px; }
+    h2 { font-size: 13px; letter-spacing: .08em; text-transform: uppercase; color: var(--muted); margin: 26px 2px 10px; font-weight: 800; }
+    .si { display: grid; grid-template-columns: 1fr auto; gap: 4px 12px; align-items: center; padding: 10px 0; border-top: 1px solid var(--border); }
+    .si:first-child { border-top: 0; }
+    .si .n { font-weight: 700; } .si .c { color: var(--muted); font-size: 13px; grid-column: 1; }
+    .pill { grid-row: 1 / span 2; grid-column: 2; font-weight: 800; font-size: 14px; padding: 5px 11px; border-radius: 999px; white-space: nowrap; font-variant-numeric: tabular-nums; }
+    @media (max-width: 520px) { .si { grid-template-columns: 1fr; } .si .c { grid-row: 2; } .si .pill { grid-row: 3; grid-column: 1; justify-self: start; margin-top: 4px; } }
+    .ok { background: var(--green-soft); color: var(--green); } .open { background: var(--amber-soft); color: var(--amber); }
+    .bad { background: var(--red-soft); color: var(--red); } .neutral { background: var(--soft); color: var(--muted); }
+    .last .head { display: flex; justify-content: space-between; align-items: baseline; gap: 10px; flex-wrap: wrap; margin-bottom: 12px; }
+    .last .when { font-weight: 800; } .last .rule { color: var(--muted); font-size: 13px; }
+    .tiles { display: grid; grid-template-columns: repeat(auto-fill, minmax(130px, 1fr)); gap: 10px; }
+    .tile { border-radius: 14px; padding: 10px 12px; background: var(--soft); border: 1px solid transparent; }
+    .tile .k { font-size: 12px; font-weight: 800; color: var(--muted); text-transform: uppercase; letter-spacing: .04em; }
+    .tile .v { font-size: 22px; font-weight: 800; font-variant-numeric: tabular-nums; line-height: 1.25; }
+    .tile .v small { font-size: 13px; font-weight: 700; color: var(--muted); margin-left: 3px; }
+    .tile.hinweis { border-color: var(--amber); background: var(--amber-soft); } .tile.hinweis .v { color: var(--amber); }
+    .tile.grenzwert { border-color: var(--red); background: var(--red-soft); } .tile.grenzwert .v { color: var(--red); }
+    .abw { margin: 10px 0 0; padding: 0; list-style: none; display: grid; gap: 6px; }
+    .abw li { font-size: 14px; padding: 8px 10px; border-radius: 10px; }
+    .abw li.grenzwert { background: var(--red-soft); color: var(--red); } .abw li.hinweis { background: var(--amber-soft); color: var(--amber); }
+    .okline { margin-top: 10px; }
+    .day { font-weight: 800; margin: 18px 2px 8px; font-size: 15px; }
+    .op { display: grid; grid-template-columns: 64px 1fr; gap: 12px; padding: 12px 0; border-top: 1px solid var(--border); }
+    .op:first-of-type { border-top: 0; }
+    .op .t { font-weight: 800; font-variant-numeric: tabular-nums; }
+    .op .s { font-weight: 700; }
+    .op .m, .def .m { color: var(--muted); font-size: 14px; display: flex; flex-wrap: wrap; gap: 4px 12px; margin-top: 2px; }
+    .op .note { font-size: 14px; margin-top: 4px; }
+    .op.canceled .s, .op.canceled .t, .op.canceled .vals { text-decoration: line-through; color: var(--muted); }
+    .vals { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 6px; }
+    .val { font-size: 13px; font-weight: 700; padding: 3px 9px; border-radius: 999px; background: var(--soft); font-variant-numeric: tabular-nums; }
+    .val.hinweis { background: var(--amber-soft); color: var(--amber); } .val.grenzwert { background: var(--red-soft); color: var(--red); }
+    .tag { display: inline-block; font-size: 12px; font-weight: 800; padding: 2px 8px; border-radius: 999px; }
+    .tag.red { background: var(--red-soft); color: var(--red); } .tag.amber { background: var(--amber-soft); color: var(--amber); }
+    .tag.green { background: var(--green-soft); color: var(--green); } .tag.grey { background: var(--soft); color: var(--muted); }
+    .def { padding: 12px 0 12px 12px; border-top: 1px solid var(--border); border-left: 4px solid var(--c, var(--border)); margin-left: -4px; }
+    .def:first-child { border-top: 0; }
+    .def .x { font-weight: 700; } .def .tags { display: flex; gap: 6px; flex-wrap: wrap; margin-bottom: 4px; }
+    .photos { display: flex; gap: 6px; flex-wrap: wrap; margin-top: 8px; }
+    .photos img { width: 84px; height: 84px; object-fit: cover; border-radius: 10px; background: var(--soft); cursor: zoom-in; }
+    .photos .cap { width: 100%; font-size: 12px; color: var(--muted); font-weight: 700; }
+    details summary { cursor: pointer; font-weight: 700; color: var(--accent); padding: 6px 2px; }
+    .empty { color: var(--muted); padding: 6px 0; margin: 0; }
+    .state { text-align: center; padding: 60px 16px; }
+    .state h1 { font-size: 24px; } .state p { color: var(--muted); max-width: 460px; margin: 8px auto; }
+    .foot { color: var(--muted); font-size: 13px; text-align: center; margin-top: 30px; line-height: 1.6; }
+    .foot a { color: var(--accent); }
+    .legal { color: var(--muted); font-size: 13px; line-height: 1.55; margin: 0; }
+    .more { display: block; width: 100%; margin-top: 8px; border: 1px solid var(--border); background: var(--soft); color: var(--ink); font: inherit; font-weight: 700; padding: 12px; border-radius: 12px; cursor: pointer; }
+    .demo { background: var(--accent-soft); color: var(--accent); border-radius: 12px; padding: 10px 14px; font-size: 14px; font-weight: 600; margin-bottom: 14px; }
+    dialog { border: 0; padding: 0; background: transparent; max-width: 96vw; max-height: 92vh; }
+    dialog::backdrop { background: rgba(0,0,0,.85); }
+    dialog img { max-width: 96vw; max-height: 88vh; border-radius: 10px; display: block; }
+    .skel { height: 18px; border-radius: 8px; background: var(--soft); margin: 10px 0; animation: pulse 1.2s infinite ease-in-out; }
+    @keyframes pulse { 50% { opacity: .5; } }
+    @media (prefers-reduced-motion: reduce) { .skel { animation: none; } }
+  </style>
+</head>
+<body>
+  <main class="wrap" id="app" aria-live="polite">
+    <div class="skel" style="width:40%"></div><div class="skel" style="width:70%;height:30px"></div><div class="skel"></div><div class="skel"></div>
+  </main>
+  <dialog id="zoom"><img alt="Foto groß" /></dialog>
+
+  <script>
+  // BadeDex — Lese-Link-Ansicht (z. B. für Behörde, Hygiene-Sachverständige oder Direktion). Liest per Supabase-RPC
+  // share_link_view(p_token) — ohne Konto. Vertrag: BadeDex/supabase/schema.sql (org.land, property.kind/params,
+  // operations[].werte mit regel + abw, defects[].category/severity/secured/due_on/resolved_photos, checkpoints[] mit
+  // last_done/next_due). Personen nur „Vorname + Anfangsbuchstabe“ (liefert der Server so).
+  // Beim Veröffentlichen die drei Platzhalter ersetzen (anon-Key ist öffentlich, RLS/RPC schützen die Daten). Solange sie
+  // stehen: Beispiel-Ansicht. Fotos: privat; nur über PHOTO_FN (Edge Function nachweis-fotos, signiert nach
+  // share_link_photo_allowed), sonst nur die Anzahl.
+  const SUPABASE_URL = '__SUPABASE_URL__';    // z. B. https://<ref>.supabase.co
+  const SUPABASE_ANON = '__SUPABASE_ANON__';
+  const PHOTO_FN = '__PHOTO_FN__';            // z. B. https://<ref>.supabase.co/functions/v1/nachweis-fotos
+
+  const $app = document.getElementById('app');
+  const token = decodeURIComponent((location.hash || '').replace(/^#/, '').trim());
+  const configured = !SUPABASE_URL.startsWith('__');
+  const TZ = 'Europe/Berlin';
+  const esc = (s) => String(s ?? '').replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
+  const fmtDay = (iso) => new Intl.DateTimeFormat('de-DE', { timeZone: TZ, weekday: 'long', day: '2-digit', month: '2-digit', year: 'numeric' }).format(new Date(iso));
+  const fmtTime = (iso) => new Intl.DateTimeFormat('de-DE', { timeZone: TZ, hour: '2-digit', minute: '2-digit' }).format(new Date(iso));
+  const fmtDate = (d) => { const [y, m, t] = String(d).slice(0, 10).split('-'); return `${t}.${m}.${y}`; };
+  // Berliner Kalendertag JJJJ-MM-TT (nie toISOString — das wäre der UTC-Tag)
+  const dayKey = (iso) => new Intl.DateTimeFormat('en-CA', { timeZone: TZ, year: 'numeric', month: '2-digit', day: '2-digit' }).format(new Date(iso));
+  const today = dayKey(new Date().toISOString());
+
+  // Bezeichnungen wie in der App (mobile/src/types.ts, lib/bhygv.ts, lib/turnus.ts)
+  const KIND = { becken: 'Becken', wanne: 'Whirlpool-Wanne', sauna: 'Sauna / Warmluftbad', dampfbad: 'Dampfbad', teich: 'Badeteich' };
+  const BECKEN = { schwimmbecken: 'Schwimm- / Badebecken', kinderplanschbecken: 'Kinderplanschbecken', warmbecken: 'Warmbecken (über 32 °C)',
+    warmsprudelbecken: 'Whirlpool-Becken (über 400 l)', tauchbecken: 'Tauchbecken (Abkühlung)', wat_tret: 'Wat-, Tret- oder Durchschreitebecken',
+    therapiebecken: 'Therapiebecken', sonstiges: 'Sonstiges Becken' };
+  const LAGE = { halle: 'Hallenbad', frei: 'Freibad' };
+  const CAT = { grenzwert: 'Grenzwert nicht eingehalten', technik: 'Störung Technik / Dosierung', verunreinigung: 'Verunreinigung',
+    unfall: 'Unfall / Erste Hilfe', labor: 'Laborbefund auffällig', hygiene: 'Reinigung / Hygiene', other: 'Sonstiges' };
+  const SEV = { danger: ['Sofort', 'red', '--red'], soon: ['Maßnahme nötig', 'amber', '--amber'], watch: ['Beobachten', 'grey', '--border'] };
+  const CAD = { daily: 'Täglich', weekly: 'Wöchentlich', biweekly: 'Alle 14 Tage', monthly: 'Monatlich', on_demand: 'Nach Bedarf' };
+  const cadText = (c) => c.cadence === 'interval' && c.interval_months ? (c.interval_months === 1 ? 'Jeden Monat' : c.interval_months === 12 ? 'Jährlich' : `Alle ${c.interval_months} Monate`) : (CAD[c.cadence] || '');
+  // Felder in der Reihenfolge der App (lib/messAmpel.ts REIHE): [Bezeichnung, kurz, Einheit, Nachkommastellen, Messwert?]
+  const FELDER = {
+    clFrei: ['Freies Chlor', 'freies Cl', 'mg/l', 2, 1], clGeb: ['Gebundenes Chlor', 'geb. Cl', 'mg/l', 2, 1], ph: ['pH-Wert', 'pH', '', 2, 1],
+    clo2: ['Chlordioxid', 'ClO₂', 'mg/l', 2, 1], redox: ['Redoxspannung', 'Redox', 'mV', 0, 1],
+    clFuellung: ['Freies Chlor nach der Füllung', 'Cl Füllung', 'mg/l', 2, 1], clSpuelung: ['Freies Chlor im Spülwasser', 'Cl Spülung', 'mg/l', 1, 1],
+    sichttiefeM: ['Sichttiefe', 'Sichttiefe', 'm', 2, 1], tempWasser: ['Wassertemperatur', 'Wasser', '°C', 1, 1], tempLuft: ['Lufttemperatur', 'Luft', '°C', 1, 1],
+    gaesteImWasser: ['Badegäste im Wasser', 'im Wasser', '', 0, 0], ozonNachAk: ['Ozon nach dem Aktivkohlefilter', 'O₃ nach AK', 'mg/l', 2, 1],
+    uvWm2: ['UV: Bestrahlungsstärke am Sensor', 'UV W/m²', 'W/m²', 1, 1], uvStunden: ['UV: Betriebsstunden', 'UV h', 'h', 0, 0],
+    uvSchaltungen: ['UV: Schaltvorgänge', 'UV Schalt.', '', 0, 0], gaesteTag: ['Badegäste am Tag', 'Gäste', '', 0, 0],
+    fuellwasserM3: ['Füllwasserzusatz', 'Füllwasser', 'm³', 2, 0], foerderstromM3h: ['Förderstrom', 'Förderstrom', 'm³/h', 1, 0],
+  };
+  const BESUCH = { stark: 'stark', mittel: 'mittel', gering: 'gering' };
+  // Regelwerke (lib/bhygv.ts REGELWERKE) — Land des Betriebs bzw. Regelstand je Eintrag (werte.regel)
+  const REGELWERKE = {
+    AT: { titel: 'BHygV 2012 idF BGBl. II Nr. 115/2026', buch: 'Betriebstagebuch',
+      rechtsgrundlage: 'Aufzeichnungen des Betreibers nach BHygV 2012 idF BGBl. II Nr. 115/2026 (§ 41), aufzubewahren 3 Jahre ab der letzten Eintragung (§ 41 Abs. 9). Maßgeblich sind die Vorgaben der Bezirksverwaltungsbehörde.' },
+    DE: { titel: 'UBA-Empfehlung Bäder 2026 (Bundesgesundheitsbl. 2026 · 69:954–978)', buch: 'Betriebsbuch',
+      rechtsgrundlage: 'Betriebsbuch des Betreibers nach der UBA-Empfehlung „Hygieneanforderungen an Bäder und deren Überwachung“ (Bundesgesundheitsbl. 2026; § 37 IfSG, DIN 19643), aufzubewahren mindestens 5 Jahre (UBA 2.3.1.1). Maßgeblich sind die Vorgaben des Gesundheitsamts.' },
+    CH: { titel: 'TBDV SR 817.022.11 (Stand 1.1.2026)', buch: 'Selbstkontrolle',
+      rechtsgrundlage: 'Selbstkontrolle des Betreibers nach Art. 74 LGV und der TBDV (SR 817.022.11, Anhänge 5–7). Aufbewahrung nach Vorgabe des Kantons. Massgeblich sind die Vorgaben der kantonalen Behörde.' },
+  };
+  const regelVon = (r) => { const s = String(r || '').toUpperCase(); return s.startsWith('DE') ? 'DE' : s.startsWith('CH') ? 'CH' : 'AT'; };
+  const zahl = (v, stellen) => { let t = Number(v).toFixed(stellen); if (t.includes('.')) t = t.replace(/0+$/, '').replace(/\.$/, ''); return t.replace('.', ','); };
+  const wertText = (f, v) => { const F = FELDER[f]; return `${zahl(v, F[3])}${F[2] ? ' ' + F[2] : ''}`; };
+  const abwListe = (w) => (w && Array.isArray(w.abw) ? w.abw.filter((a) => a && FELDER[a.feld] && typeof a.wert === 'number') : []);
+  const abwText = (a) => {
+    const F = FELDER[a.feld];
+    const e = F[2] ? ' ' + F[2] : '';
+    return `${F[0]} ${zahl(a.wert, F[3])}${e} — ${a.art === 'zu_niedrig' ? 'mind.' : 'höchstens'} ${zahl(a.grenze, Math.max(F[3], 1))}${e}${a.fundstelle ? ` (${a.fundstelle})` : ''}${a.notiz ? ', ' + a.notiz : ''}`;
+  };
+  const schwereVon = (w, f) => { const l = abwListe(w).filter((a) => a.feld === f); return l.some((a) => a.schwere !== 'hinweis') ? 'grenzwert' : l.length ? 'hinweis' : ''; };
+  const istMessung = (w) => !!w && Object.keys(FELDER).some((f) => FELDER[f][4] && typeof w[f] === 'number');
+
+  function faellig(c) {
+    if (c.cadence !== 'interval' || !c.next_due) return { text: c.last_done ? `zuletzt ${fmtDate(c.last_done)}` : 'noch nicht erledigt', cls: 'neutral' };
+    if (c.next_due < today) return { text: `überfällig seit ${fmtDate(c.next_due)}`, cls: 'bad' };
+    if (c.next_due === today) return { text: 'heute fällig', cls: 'open' };
+    return { text: `fällig bis ${fmtDate(c.next_due)}`, cls: 'ok' };
+  }
+
+  function state(title, text) {
+    $app.innerHTML = `<div class="state"><h1>${esc(title)}</h1><p>${esc(text)}</p></div>` + foot(null);
+  }
+  function foot(rw) {
+    return `${rw ? `<h2>Rechtsgrundlage</h2><div class="card"><p class="legal">${esc(rw.rechtsgrundlage)}</p></div>` : ''}
+      <p class="foot">Geführt mit <a href="https://badedex.dexware.app/" rel="noopener">BadeDex</a> · ein Produkt von Dexware.<br>
+      Einträge und Vorkommnisse werden beim Eingang mit Serverzeit und Prüfcode versiegelt und lassen sich nicht nachträglich ändern.
+      Die Bewertung der Messwerte ist eine Hilfe der App, keine behördliche Beurteilung.</p>`;
+  }
+
+  async function load() {
+    if (!token && configured) return state('Kein Link', 'Bitte den vollständigen Link aus der Nachricht öffnen.');
+    if (!configured || token === 'demo') return render(DEMO, true);
+    try {
+      const res = await fetch(`${SUPABASE_URL}/rest/v1/rpc/share_link_view`, {
+        method: 'POST',
+        headers: { apikey: SUPABASE_ANON, Authorization: `Bearer ${SUPABASE_ANON}`, 'Content-Type': 'application/json' },
+        body: JSON.stringify({ p_token: token }),
+        referrerPolicy: 'no-referrer',
+      });
+      if (!res.ok) throw new Error('HTTP ' + res.status);
+      const v = await res.json();
+      if (!v || v.ok !== true) {
+        if (v && v.reason === 'revoked') return state('Link nicht mehr gültig', 'Dieser Link wurde widerrufen. Bitte frag beim Betrieb nach einem neuen Link.');
+        if (v && v.reason === 'paused') {
+          const wer = v.org && typeof v.org.name === 'string' && v.org.name.trim() ? v.org.name.trim() : 'den Betrieb';
+          return state('Gerade pausiert', `Dieser Link ist derzeit pausiert. Die Einträge sind gespeichert, nichts wurde gelöscht. Bitte wende dich an ${wer}.`);
+        }
+        return state('Link unbekannt', 'Diesen Link gibt es nicht. Bitte prüfe, ob er vollständig kopiert wurde.');
+      }
+      render(v, false);
+    } catch (e) {
+      state('Gerade nicht erreichbar', 'Die Daten konnten nicht geladen werden. Bitte später noch einmal versuchen.');
+    }
+  }
+
+  async function signed(paths) {
+    if (!PHOTO_FN || PHOTO_FN.startsWith('__') || !paths.length) return {};
+    try {
+      const res = await fetch(PHOTO_FN, { method: 'POST', headers: { 'Content-Type': 'application/json', apikey: SUPABASE_ANON, Authorization: `Bearer ${SUPABASE_ANON}` }, body: JSON.stringify({ token, paths }) });
+      return res.ok ? await res.json() : {};
+    } catch { return {}; }
+  }
+
+  let shown = 30;
+  async function render(v, demo) {
+    const ops = v.operations || [];
+    const defects = v.defects || [];
+    const cps = v.checkpoints || [];
+    const p = v.property || {};
+    const params = p.params && typeof p.params === 'object' ? p.params : {};
+    const land = ['AT', 'DE', 'CH'].includes(v.org?.land) ? v.org.land : regelVon(ops.find((o) => o.werte && o.werte.regel)?.werte?.regel);
+    const rw = REGELWERKE[land];
+    document.title = `${p.name ?? 'Anlage'} · ${rw.buch}`;
+    const sevRank = { danger: 0, soon: 1, watch: 2 };
+    const openDef = defects.filter((d) => d.status === 'open')
+      .sort((a, b) => (sevRank[a.severity] ?? 1) - (sevRank[b.severity] ?? 1) || String(a.due_on || '9').localeCompare(String(b.due_on || '9')));
+    const doneDef = defects.filter((d) => d.status !== 'open');
+    const allPaths = [...ops.flatMap((o) => o.photos || []), ...defects.flatMap((d) => [...(d.photos || []), ...(d.resolved_photos || [])])]
+      .filter((x) => typeof x === 'string' && x.startsWith('storage:')).map((x) => x.slice(8));
+    const urls = demo ? {} : await signed([...new Set(allPaths)].slice(0, 200));
+    const photos = (list, cap) => {
+      const arr = (list || []).filter((x) => typeof x === 'string');
+      const imgs = arr.map((x) => urls[x.replace(/^storage:/, '')]).filter((u) => typeof u === 'string' && /^https:\/\//.test(u));
+      if (imgs.length) return `<div class="photos">${cap ? `<span class="cap">${esc(cap)}</span>` : ''}${imgs.map((u) => `<img src="${esc(u)}" alt="Foto" loading="lazy" />`).join('')}</div>`;
+      return arr.length ? `<span>📷 ${arr.length} ${arr.length === 1 ? 'Foto' : 'Fotos'}${cap ? ' ' + esc(cap.toLowerCase()) : ''}</span>` : '';
+    };
+
+    // Letzte Messung: neuester nicht stornierter Eintrag mit Messwerten
+    const letzte = ops.find((o) => !o.canceled && istMessung(o.werte));
+    let lastHtml = '<p class="empty">Im Zeitraum noch keine Messung eingetragen.</p>';
+    if (letzte) {
+      const w = letzte.werte;
+      const tiles = Object.keys(FELDER).filter((f) => FELDER[f][4] && typeof w[f] === 'number').map((f) => {
+        const F = FELDER[f];
+        return `<div class="tile ${schwereVon(w, f)}"><div class="k">${esc(F[1])}</div><div class="v">${esc(zahl(w[f], F[3]))}${F[2] ? `<small>${esc(F[2])}</small>` : ''}</div></div>`;
+      }).join('');
+      const abw = abwListe(w);
+      lastHtml = `
+        <div class="head"><span class="when">${esc(fmtDay(letzte.started_at))}, ${esc(fmtTime(letzte.started_at))}</span>
+          <span class="rule">${w.regel ? 'bewertet nach ' + esc(REGELWERKE[regelVon(w.regel)].titel) : ''}</span></div>
+        <div class="tiles">${tiles}</div>
+        ${abw.length ? `<ul class="abw">${abw.map((a) => `<li class="${a.schwere === 'hinweis' ? 'hinweis' : 'grenzwert'}">${esc(abwText(a))}</li>`).join('')}</ul>`
+          : w.regel ? '<div class="okline"><span class="tag green">✓ alle bewerteten Werte eingehalten</span></div>' : ''}`;
+    }
+
+    const cpHtml = cps.length
+      ? cps.map((c) => { const f = faellig(c); const zuletzt = c.cadence === 'interval' && c.last_done ? ` · zuletzt ${fmtDate(c.last_done)}` : '';
+          return `<div class="si"><span class="n">${esc(c.name)}</span><span class="pill ${f.cls}">${esc(f.text)}</span><span class="c">${esc(cadText(c) + zuletzt)}</span></div>`; }).join('')
+      : '<p class="empty">Keine Aufgaben hinterlegt.</p>';
+
+    // Werte eines Eintrags als Chips, Abweichungen farbig
+    const valsHtml = (w) => {
+      if (!w || typeof w !== 'object') return '';
+      const chips = Object.keys(FELDER).filter((f) => typeof w[f] === 'number')
+        .map((f) => `<span class="val ${schwereVon(w, f)}">${esc(FELDER[f][1])} ${esc(wertText(f, w[f]))}</span>`);
+      if (BESUCH[w.besuch]) chips.push(`<span class="val">Besuch ${esc(BESUCH[w.besuch])}</span>`);
+      return chips.length ? `<div class="vals">${chips.join('')}</div>` : '';
+    };
+    const bewertung = (o) => {
+      const w = o.werte; if (!w || !w.regel || !istMessung(w)) return '';
+      const abw = abwListe(w);
+      const g = abw.filter((a) => a.schwere !== 'hinweis').length, h = abw.length - g;
+      if (!abw.length) return '<span class="tag green">Werte eingehalten</span>';
+      return `${g ? `<span class="tag red">${g} ${g === 1 ? 'Grenzwert' : 'Grenzwerte'}</span>` : ''}${h ? `<span class="tag amber">${h} ${h === 1 ? 'Hinweis' : 'Hinweise'}</span>` : ''}`;
+    };
+
+    // Einträge nach Berliner Tag
+    const groups = [];
+    for (const o of ops.slice(0, shown)) {
+      const k = dayKey(o.started_at);
+      let g = groups[groups.length - 1];
+      if (!g || g.k !== k) groups.push((g = { k, label: fmtDay(o.started_at), items: [] }));
+      g.items.push(o);
+    }
+    const opHtml = groups.length ? groups.map((g) => `<div class="day">${esc(g.label)}</div><div class="card">${g.items.map((o) => `
+      <div class="op ${o.canceled ? 'canceled' : ''}">
+        <div class="t">${esc(fmtTime(o.started_at))}</div>
+        <div>
+          <div class="s">${esc((o.services || []).join(' · ') || 'Eintrag')}</div>
+          ${valsHtml(o.werte)}
+          ${!o.canceled && abwListe(o.werte).length ? `<ul class="abw">${abwListe(o.werte).map((a) => `<li class="${a.schwere === 'hinweis' ? 'hinweis' : 'grenzwert'}">${esc(abwText(a))}</li>`).join('')}</ul>` : ''}
+          <div class="m">
+            ${o.canceled ? '' : bewertung(o)}
+            ${o.by ? `<span>${esc(o.by)}</span>` : ''}
+            ${o.ended_at && o.ended_at !== o.started_at ? `<span>bis ${esc(fmtTime(o.ended_at))}</span>` : ''}
+            ${photos(o.photos)}
+            ${o.canceled ? `<span class="tag red">storniert${o.cancel_reason ? ': ' + esc(o.cancel_reason) : ''}</span>` : ''}
+          </div>
+          ${o.notes ? `<div class="note">${esc(o.notes)}</div>` : ''}
+        </div>
+      </div>`).join('')}</div>`).join('') : '<div class="card"><p class="empty">In den letzten 90 Tagen noch keine Einträge.</p></div>';
+
+    const fristText = (d) => {
+      if (!d.due_on || d.status !== 'open') return '';
+      if (d.due_on < today) return `<span class="tag red">Frist überschritten seit ${esc(fmtDate(d.due_on))}</span>`;
+      return `<span>Frist bis ${esc(fmtDate(d.due_on))}</span>`;
+    };
+    const sperrText = (d) => d.severity !== 'danger' || d.status !== 'open' ? ''
+      : d.secured || d.secured_at ? `<span class="tag green">Anlage gesperrt${d.secured_at ? ' ' + esc(fmtDate(dayKey(d.secured_at))) : ''}</span>` : '<span class="tag red">nicht gesperrt</span>';
+    const defHtml = (list) => list.map((d) => { const s = SEV[d.severity] || SEV.soon; return `
+      <div class="def" style="--c: var(${d.status === 'open' ? s[2] : '--border'})">
+        <div class="tags"><span class="tag ${d.status === 'open' ? s[1] : 'grey'}">${esc(s[0])}</span>${d.category && d.category !== 'other' ? `<span class="tag grey">${esc(CAT[d.category] || '')}</span>` : ''}</div>
+        <div class="x">${esc(d.text || CAT[d.category] || 'Vorkommnis')}</div>
+        <div class="m"><span>gemeldet ${esc(fmtDate(dayKey(d.created_at)))}${d.by ? ' · ' + esc(d.by) : ''}</span>${fristText(d)}${sperrText(d)}
+          ${d.status !== 'open' && d.resolved_at ? `<span>erledigt ${esc(fmtDate(dayKey(d.resolved_at)))}${d.resolved_note ? ': ' + esc(d.resolved_note) : ''}</span>` : ''}</div>
+        ${photos(d.photos, (d.resolved_photos || []).length ? 'Vorher' : '')}
+        ${photos(d.resolved_photos, 'Nachher')}
+      </div>`; }).join('');
+
+    const sub = [
+      p.kind === 'becken' && BECKEN[params.beckenArt] ? BECKEN[params.beckenArt] : KIND[p.kind],
+      p.kind === 'becken' && LAGE[params.lage] ? LAGE[params.lage] : '',
+      typeof params.temperatur === 'number' ? `${zahl(params.temperatur, 1)} °C` : '',
+      p.address,
+    ].filter(Boolean).join(' · ');
+    $app.innerHTML = `
+      ${demo ? '<div class="demo">Beispiel-Ansicht mit erfundenen Daten — so sieht die Behörde den Link.</div>' : ''}
+      <header class="top">
+        <img class="brand" src="/badedex-icon.png" alt="" onerror="this.style.display='none'" />
+        <div><div class="org">${esc(v.org?.name || '')}</div><div class="kind">${esc(rw.buch)} · nur lesen</div></div>
+      </header>
+      <h1>${esc(p.name || 'Anlage')}</h1>
+      <p class="addr">${esc(sub)}${p.active === false ? ' · <span class="tag grey">außer Betrieb</span>' : ''}</p>
+
+      <h2>Letzte Messung</h2>
+      <div class="card last">${lastHtml}</div>
+
+      <h2>Aufgaben</h2>
+      <div class="card">${cpHtml}</div>
+
+      <h2>Offene Vorkommnisse (${openDef.length})</h2>
+      <div class="card">${openDef.length ? defHtml(openDef) : '<p class="empty">Keine offenen Vorkommnisse.</p>'}</div>
+      ${doneDef.length ? `<details><summary>Erledigte Vorkommnisse (${doneDef.length})</summary><div class="card">${defHtml(doneDef)}</div></details>` : ''}
+
+      <h2>Einträge der letzten 90 Tage</h2>
+      ${opHtml}
+      ${ops.length > shown ? `<button class="more" type="button" id="more">Ältere Einträge zeigen (${ops.length - shown})</button>` : ''}
+      ${foot(rw)}`;
+    const more = document.getElementById('more');
+    if (more) more.addEventListener('click', () => { shown += 30; render(v, demo); });
+    const dlg = document.getElementById('zoom');
+    $app.querySelectorAll('.photos img').forEach((img) => img.addEventListener('click', () => { dlg.querySelector('img').src = img.src; dlg.showModal(); }));
+    dlg.onclick = () => dlg.close();
+  }
+
+  // Beispiel (#demo bzw. solange die Server-Platzhalter stehen) — gleiche Form wie share_link_view, Österreich
+  const iso = (daysAgo, h, m) => { const d = new Date(); d.setDate(d.getDate() - daysAgo); d.setHours(h, m, 0, 0); return d.toISOString(); };
+  const tag = (offset) => dayKey(new Date(Date.now() + offset * 86400000).toISOString());
+  const R = 'AT-BHygV-2026-05';
+  const DEMO = {
+    ok: true,
+    org: { name: 'Hotel Seeblick · Spa', brand_color: null, land: 'AT' },
+    property: { name: 'Hallenbad', kind: 'becken', params: { lage: 'halle', beckenArt: 'schwimmbecken', verfahren: 'chlor', temperatur: 29 }, address: 'Untergeschoss', active: true },
+    checkpoints: [
+      { name: 'Messung freies und gebundenes Chlor, pH', cadence: 'daily', interval_months: null, last_done: tag(0), next_due: null },
+      { name: 'Filterspülung', cadence: 'weekly', interval_months: null, last_done: tag(-3), next_due: null },
+      { name: 'Wasseruntersuchung (Labor)', cadence: 'interval', interval_months: 1, last_done: tag(-34), next_due: tag(-3) },
+      { name: 'Hygienetechnische Überprüfung (Gutachten)', cadence: 'interval', interval_months: 12, last_done: tag(-120), next_due: tag(245) },
+    ],
+    operations: [
+      { started_at: iso(0, 9, 5), ended_at: iso(0, 9, 8), services: ['Messung freies und gebundenes Chlor, pH'], by: 'Lena K.', photos: [], notes: '', canceled: false,
+        werte: { clFrei: 0.42, clGeb: 0.12, ph: 7.1, redox: 760, tempWasser: 28.8, besuch: 'mittel', fuellwasserM3: 3.4, foerderstromM3h: 118, regel: R, abw: [] } },
+      { started_at: iso(1, 16, 10), ended_at: iso(1, 16, 14), services: ['Messung freies und gebundenes Chlor, pH'], by: 'Tom B.', photos: ['storage:x/1.jpg'], notes: 'Nachdosiert, Nachmessung 16:45: freies Chlor 0,36 mg/l.', canceled: false,
+        werte: { clFrei: 0.24, clGeb: 0.18, ph: 7.3, tempWasser: 29.1, regel: R,
+          abw: [{ feld: 'clFrei', wert: 0.24, art: 'zu_niedrig', grenze: 0.3, fundstelle: '§ 7 Abs. 1', schwere: 'grenzwert' }] } },
+      { started_at: iso(1, 9, 0), ended_at: iso(1, 9, 4), services: ['Messung freies und gebundenes Chlor, pH'], by: 'Lena K.', photos: [], notes: '', canceled: false,
+        werte: { clFrei: 0.38, clGeb: 0.14, ph: 7.2, tempWasser: 29.0, besuch: 'stark', fuellwasserM3: 4.1, foerderstromM3h: 120, regel: R, abw: [] } },
+      { started_at: iso(3, 7, 30), ended_at: iso(3, 7, 55), services: ['Filterspülung'], by: 'Tom B.', photos: [], notes: '', canceled: false, werte: {} },
+    ],
+    defects: [
+      { created_at: iso(1, 16, 12), category: 'grenzwert', text: 'Freies Chlor 0,24 mg/l — mind. 0,3 mg/l (§ 7 Abs. 1). Dosierung geprüft, nachdosiert.', severity: 'soon', secured: null, due_on: tag(6), status: 'open', by: 'Tom B.', photos: [] },
+      { created_at: iso(12, 10, 0), category: 'technik', text: 'Dosierpumpe Chlor zieht Luft.', severity: 'danger', secured: true, secured_at: iso(12, 10, 5), due_on: tag(-12), status: 'done', resolved_at: iso(11, 14, 0), resolved_note: 'Saugleitung getauscht.', by: 'Lena K.', photos: ['storage:x/2.jpg'], resolved_photos: ['storage:x/3.jpg'] },
+    ],
+  };
+
+  load();
+  window.addEventListener('hashchange', () => location.reload());
+  </script>
+</body>
+</html>
