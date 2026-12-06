@@ -355,6 +355,12 @@
       ${opHtml}
       ${ops.length > shown ? `<button class="more" type="button" id="more">Ältere Einträge zeigen (${ops.length - shown})</button>` : ''}
       ${foot(rw)}`;
+    // Schweizer Schreibweise ohne ß (Massnahme, gemäss) — auch in Texten, die der Betrieb selbst eingetragen hat
+    if (land === 'CH') {
+      document.documentElement.lang = 'de-CH';
+      const w = document.createTreeWalker($app, NodeFilter.SHOW_TEXT);
+      for (let n = w.nextNode(); n; n = w.nextNode()) if (n.nodeValue.includes('ß')) n.nodeValue = n.nodeValue.replace(/ß/g, 'ss');
+    }
     const more = document.getElementById('more');
     if (more) more.addEventListener('click', () => { shown += 30; render(v, demo); });
     const dlg = document.getElementById('zoom');
