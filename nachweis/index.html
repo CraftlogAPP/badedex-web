@@ -153,11 +153,14 @@
     AT: { titel: 'BHygV 2012 idF BGBl. II Nr. 115/2026', buch: 'Betriebstagebuch',
       rechtsgrundlage: 'Aufzeichnungen des Betreibers nach BHygV 2012 idF BGBl. II Nr. 115/2026 (§ 41), aufzubewahren 3 Jahre ab der letzten Eintragung (§ 41 Abs. 9). Maßgeblich sind die Vorgaben der Bezirksverwaltungsbehörde.' },
     DE: { titel: 'UBA-Empfehlung Bäder 2026 (Bundesgesundheitsbl. 2026 · 69:954–978)', buch: 'Betriebsbuch',
-      rechtsgrundlage: 'Betriebsbuch des Betreibers nach der UBA-Empfehlung „Hygieneanforderungen an Bäder und deren Überwachung“ (Bundesgesundheitsbl. 2026; § 37 IfSG, DIN 19643), aufzubewahren mindestens 5 Jahre (UBA 2.3.1.1). Maßgeblich sind die Vorgaben des Gesundheitsamts.' },
-    CH: { titel: 'TBDV SR 817.022.11 (Stand 1.1.2026)', buch: 'Selbstkontrolle',
+      rechtsgrundlage: 'Betriebsbuch des Betreibers nach der UBA-Empfehlung „Hygieneanforderungen an Bäder und deren Überwachung“ (Bundesgesundheitsbl. 2026; § 37 Abs. 2 IfSG, DIN 19643), aufzubewahren mindestens 5 Jahre (UBA 2.3.1.1). Maßgeblich sind die Vorgaben des Gesundheitsamts.' },
+    CH: { titel: 'TBDV SR 817.022.11 (Stand 1.8.2026)', buch: 'Selbstkontrolle',
       rechtsgrundlage: 'Selbstkontrolle des Betreibers nach Art. 74 LGV und der TBDV (SR 817.022.11, Anhänge 5–7). Aufbewahrung nach Vorgabe des Kantons. Massgeblich sind die Vorgaben der kantonalen Behörde.' },
   };
   const regelVon = (r) => { const s = String(r || '').toUpperCase(); return s.startsWith('DE') ? 'DE' : s.startsWith('CH') ? 'CH' : 'AT'; };
+  // Frühere Fassungen (lib/bhygv.ts FRUEHERE_TITEL): Einträge behalten den Titel des Stands, nach dem sie bewertet wurden
+  const FRUEHERE_TITEL = { 'CH-TBDV-2026-01': 'TBDV SR 817.022.11 (Stand 1.1.2026)' };
+  const titelVon = (r) => FRUEHERE_TITEL[String(r || '').toUpperCase()] || REGELWERKE[regelVon(r)].titel;
   const zahl = (v, stellen) => { let t = Number(v).toFixed(stellen); if (t.includes('.')) t = t.replace(/0+$/, '').replace(/\.$/, ''); return t.replace('.', ','); };
   const wertText = (f, v) => { const F = FELDER[f]; return `${zahl(v, F[3])}${F[2] ? ' ' + F[2] : ''}`; };
   const abwListe = (w) => (w && Array.isArray(w.abw) ? w.abw.filter((a) => a && FELDER[a.feld] && typeof a.wert === 'number') : []);
@@ -256,7 +259,7 @@
       const abw = abwListe(w);
       lastHtml = `
         <div class="head"><span class="when">${esc(fmtDay(letzte.started_at))}, ${esc(fmtTime(letzte.started_at))}</span>
-          <span class="rule">${w.regel ? 'bewertet nach ' + esc(REGELWERKE[regelVon(w.regel)].titel) : ''}</span></div>
+          <span class="rule">${w.regel ? 'bewertet nach ' + esc(titelVon(w.regel)) : ''}</span></div>
         <div class="tiles">${tiles}</div>
         ${abw.length ? `<ul class="abw">${abw.map((a) => `<li class="${a.schwere === 'hinweis' ? 'hinweis' : 'grenzwert'}">${esc(abwText(a))}</li>`).join('')}</ul>`
           : w.regel ? '<div class="okline"><span class="tag green">✓ alle bewerteten Werte eingehalten</span></div>' : ''}`;
