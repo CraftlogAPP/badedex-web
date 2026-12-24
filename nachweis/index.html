@@ -46,6 +46,7 @@
     .ok { background: var(--green-soft); color: var(--green); } .open { background: var(--amber-soft); color: var(--amber); }
     .bad { background: var(--red-soft); color: var(--red); } .neutral { background: var(--soft); color: var(--muted); }
     .last .head { display: flex; justify-content: space-between; align-items: baseline; gap: 10px; flex-wrap: wrap; margin-bottom: 12px; }
+    .last .ohne { color: var(--muted); font-size: 13px; margin: 8px 0 0; }
     .last .when { font-weight: 800; } .last .rule { color: var(--muted); font-size: 13px; }
     .tiles { display: grid; grid-template-columns: repeat(auto-fill, minmax(130px, 1fr)); gap: 10px; }
     .tile { border-radius: 14px; padding: 10px 12px; background: var(--soft); border: 1px solid transparent; }
@@ -216,6 +217,21 @@
     return `${F[0]} ${zahl(a.wert, F[3])}${e} — ${a.art === 'zu_niedrig' ? 'mind.' : 'höchstens'} ${zahl(a.grenze, Math.max(F[3], 1))}${e}${a.fundstelle ? ` (${a.fundstelle})` : ''}${a.notiz ? ', ' + a.notiz : ''}`;
   };
   const schwereVon = (w, f) => { const l = abwListe(w).filter((a) => a.feld === f); return l.some((a) => a.schwere !== 'hinweis') ? 'grenzwert' : l.length ? 'hinweis' : ''; };
+  // „Im Bereich“ nur, wenn ein Wert wirklich gegen eine Grenze geprüft wurde (wie lib/messAmpel.ts der App). Neue Einträge nennen die
+  // geprüften Felder selbst (werte.geprueft). Bei älteren zählt nur, was in diesem Land bei dieser Anlage immer eine Grenze hat.
+  const IMMER_GRENZE = {
+    becken: { AT: ['clFrei'], DE: ['clFrei'], CH: ['clFrei', 'ph'] },
+    wanne: { AT: ['clFuellung', 'clGeb', 'clSpuelung'] },
+    teich: { AT: ['sichttiefeM'], DE: ['sichttiefeM', 'tempWasser'], CH: ['ph', 'sichttiefeM'] },
+  };
+  const bewerteWerte = (w, kind) => {
+    const abw = abwListe(w);
+    const geprueft = new Set([...(Array.isArray(w.geprueft) ? w.geprueft : Array.isArray(w.abw) ? (IMMER_GRENZE[kind] || {})[regelVon(w.regel)] || [] : []), ...abw.map((a) => a.feld)].filter((f) => typeof w[f] === 'number'));
+    const ohne = Object.keys(FELDER).filter((f) => FELDER[f][4] && typeof w[f] === 'number' && !geprueft.has(f));
+    if (abw.length) return { abw, ohne, cls: '', text: '' };
+    if (geprueft.size) return { abw, ohne, cls: 'green', text: ohne.length ? 'Geprüfte Werte im Bereich' : 'Werte im Bereich' };
+    return { abw, ohne, cls: 'neutral', text: Array.isArray(w.geprueft) ? 'Werte eingetragen, keine Grenze hinterlegt' : 'Werte eingetragen' };
+  };
   const istMessung = (w) => !!w && Object.keys(FELDER).some((f) => FELDER[f][4] && typeof w[f] === 'number');
 
   // Drucken / als PDF: Hinweis je Gerät (iPhone hat im Druckfenster kein „Als PDF speichern“, dort über „Teilen“)
@@ -316,13 +332,15 @@
         const F = FELDER[f];
         return `<div class="tile ${schwereVon(w, f)}"><div class="k">${esc(F[1])}</div><div class="v">${esc(zahl(w[f], F[3]))}${F[2] ? `<small>${esc(F[2])}</small>` : ''}</div></div>`;
       }).join('');
-      const abw = abwListe(w);
+      const { abw, ohne, cls, text } = bewerteWerte(w, p.kind);
+      // Nur neue Einträge sagen sicher, welche Werte keine Grenze hatten
+      const ohneSatz = Array.isArray(w.geprueft) && ohne.length && cls !== 'neutral' ? `<p class="ohne">Nicht bewertet, weil keine Grenze hinterlegt ist: ${esc(ohne.map((f) => FELDER[f][0]).join(', '))}.</p>` : '';
       lastHtml = `
         <div class="head"><span class="when">${esc(fmtDay(letzte.started_at))}, ${esc(fmtTime(letzte.started_at))}</span>
-          <span class="rule">${w.regel ? 'bewertet nach ' + esc(titelVon(w.regel)) : ''}</span></div>
+          <span class="rule">${w.regel && cls !== 'neutral' ? 'bewertet nach ' + esc(titelVon(w.regel)) : ''}</span></div>
         <div class="tiles">${tiles}</div>
         ${abw.length ? `<ul class="abw">${abw.map((a) => `<li class="${a.schwere === 'hinweis' ? 'hinweis' : 'grenzwert'}">${esc(abwText(a))}</li>`).join('')}</ul>`
-          : w.regel ? '<div class="okline"><span class="tag green">✓ alle bewerteten Werte eingehalten</span></div>' : ''}`;
+          : `<div class="okline"><span class="tag ${cls}">${cls === 'green' ? '✓ ' : ''}${text}</span></div>`}${ohneSatz}`;
     }
 
     const cpHtml = cps.length
@@ -339,10 +357,10 @@
       return chips.length ? `<div class="vals">${chips.join('')}</div>` : '';
     };
     const bewertung = (o) => {
-      const w = o.werte; if (!w || !w.regel || !istMessung(w)) return '';
-      const abw = abwListe(w);
+      const w = o.werte; if (!w || !istMessung(w)) return '';
+      const { abw, cls, text } = bewerteWerte(w, p.kind);
       const g = abw.filter((a) => a.schwere !== 'hinweis').length, h = abw.length - g;
-      if (!abw.length) return '<span class="tag green">Werte eingehalten</span>';
+      if (!abw.length) return `<span class="tag ${cls}">${text}</span>`;
       return `${g ? `<span class="tag red">${g} ${g === 1 ? 'Grenzwert' : 'Grenzwerte'}</span>` : ''}${h ? `<span class="tag amber">${h} ${h === 1 ? 'Hinweis' : 'Hinweise'}</span>` : ''}`;
     };
 
