@@ -100,6 +100,7 @@
     .druck button svg { width: 17px; height: 17px; flex: none; }
     .druck button:disabled { opacity: .6; cursor: progress; }
     .druck .hint { color: var(--muted); font-size: 13px; }
+    .druck .hint.warnung { color: var(--red); font-weight: 700; }
     @media screen { .nur-druck, .spaeter { display: none !important; } }
     @media print {
       @page { size: A4 portrait; margin: 12mm; }
@@ -170,7 +171,7 @@
   const fmtDate = (d) => { const [y, m, t] = String(d).slice(0, 10).split('-'); return `${t}.${m}.${y}`; };
   // Berliner Kalendertag JJJJ-MM-TT (nie toISOString — das wäre der UTC-Tag)
   const dayKey = (iso) => new Intl.DateTimeFormat('en-CA', { timeZone: TZ, year: 'numeric', month: '2-digit', day: '2-digit' }).format(new Date(iso));
-  const today = dayKey(new Date().toISOString());
+  let today = dayKey(new Date().toISOString()); // bei jedem Zeichnen neu: Die Seite kann über Mitternacht offen sein
 
   // Bezeichnungen wie in der App (mobile/src/types.ts, lib/bhygv.ts, lib/turnus.ts)
   const KIND = { becken: 'Becken', wanne: 'Whirlpool-Wanne', sauna: 'Sauna / Warmluftbad', dampfbad: 'Dampfbad', teich: 'Badeteich' };
@@ -261,7 +262,8 @@
       Die Bewertung der Messwerte ist eine Hilfe der App, keine behördliche Beurteilung.</p>`;
   }
 
-  async function load() {
+  /** true = frisch gezeichnet. `nachladen`: Es steht schon eine Ansicht da; scheitert das Laden, bleibt sie stehen. */
+  async function load(nachladen) {
     if (!token && configured) return state('Kein Link', 'Bitte den vollständigen Link aus der Nachricht öffnen.');
     if (!configured || token === 'demo') { geladen = new Date(); return await render(DEMO, true); }
     try {
@@ -283,7 +285,9 @@
       }
       geladen = new Date();
       await render(v, false);
+      return true;
     } catch (e) {
+      if (nachladen) return false;
       state('Gerade nicht erreichbar', 'Die Daten konnten nicht geladen werden. Bitte später noch einmal versuchen.');
     }
   }
@@ -297,10 +301,11 @@
   }
 
   let shown = 30;
-  let stand = { zeit: 0, demo: true };  // wann gezeichnet (Foto-Links noch frisch?)
-  let geladen = new Date();             // wann die Daten geholt wurden (Druck: „Stand“)
+  let stand = { demo: true };
+  let geladen = new Date();             // wann die Daten geholt wurden (Druck: „Stand“, Foto-Links noch frisch?)
   async function render(v, demo) {
-    stand = { zeit: Date.now(), demo };
+    stand = { demo };
+    today = dayKey(new Date().toISOString());
     const ops = v.operations || [];
     const defects = v.defects || [];
     const cps = v.checkpoints || [];
@@ -458,7 +463,8 @@
 
   // Druck: erledigte Vorkommnisse aufklappen, alle Fotos laden (auch die nur im Druck sichtbaren älteren Einträge), danach
   // wieder zuklappen. Gilt auch für Strg+P (beforeprint). Foto-Links sind 10 Minuten gültig (nachweis-fotos TTL 600 s)
-  // → ist die Ansicht älter als 8 Minuten, vor dem Drucken frisch laden.
+  // → sind die Daten älter als 8 Minuten, vor dem Drucken frisch laden. Scheitert das, wird nicht gedruckt: Die Ansicht bleibt
+  // stehen, daneben steht, von wann sie ist.
   let aufgeklappt = [];
   function vorDruck() {
     document.querySelectorAll('#app details:not([open])').forEach((d) => { d.open = true; aufgeklappt.push(d); });
@@ -472,16 +478,27 @@
     Promise.all([...document.querySelectorAll('#app img')].map((img) => img.complete ? null : new Promise((r) => { img.addEventListener('load', r, { once: true }); img.addEventListener('error', r, { once: true }); }))),
     new Promise((r) => setTimeout(r, ms)),
   ]);
+  /** Neben dem Druck-Knopf. Gibt es ihn nicht mehr (Link widerrufen oder pausiert), steht das schon auf der Seite. */
+  function nichtFrisch() {
+    const h = document.querySelector('.druck .hint');
+    if (!h) return;
+    h.classList.add('warnung');
+    h.textContent = `Die Daten konnten gerade nicht aktualisiert werden. Zu sehen ist der Stand vom ${fmtStand(geladen)} Uhr. Bitte später noch einmal drucken.`;
+  }
   async function drucken(btn) {
     btn.disabled = true;
+    let frisch = true;
     try {
-      if (!stand.demo && Date.now() - stand.zeit > 8 * 60 * 1000) await load();
-      vorDruck();
-      await bilderGeladen(5000);
+      if (!stand.demo && Date.now() - geladen.getTime() > 8 * 60 * 1000) frisch = await load(true);
+      if (frisch) {
+        vorDruck();
+        await bilderGeladen(5000);
+      }
     } finally {
       const b = document.getElementById('drucken');
       if (b) b.disabled = false;
     }
+    if (!frisch) return nichtFrisch();
     window.print();
   }
   window.addEventListener('beforeprint', vorDruck);
