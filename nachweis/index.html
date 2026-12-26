@@ -190,9 +190,10 @@
     const l = new URLSearchParams(location.search).get('l') || '';
     if (l === 'de' || !Object.prototype.hasOwnProperty.call(LOC, l)) return;
     try {
-      const res = await fetch(`/nachweis/texte/${l}.json?v=1`);
-      if (!res.ok) return;
-      X = await res.json();
+      // Hängt die Leitung, kommt die Seite nach 5 Sekunden auf Deutsch
+      const texte = fetch(`/nachweis/texte/${l}.json?v=2`).then((r) => (r.ok ? r.json() : null));
+      X = await Promise.race([texte, new Promise((r) => setTimeout(() => r(null), 5000))]);
+      if (!X) return;
     } catch { return; } // ohne Texte bleibt die Seite deutsch
     sprache = l;
     document.documentElement.lang = l;

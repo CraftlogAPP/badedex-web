@@ -68,6 +68,7 @@
  "hinweis": "Anmärkning om värdena",
  "storniert": "makulerad",
  "gesperrt": "Anläggningen är avstängd",
+ "gesichert": "Avstängd / säkrad",
  "nichtGesperrt": "inte avstängd",
  "faelligBis": "görs senast {tag}",
  "heute": "i dag",

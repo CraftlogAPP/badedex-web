@@ -68,6 +68,7 @@
  "hinweis": "Note on the values",
  "storniert": "cancelled",
  "gesperrt": "Facility closed",
+ "gesichert": "Closed / made safe",
  "nichtGesperrt": "not closed",
  "faelligBis": "due by {tag}",
  "heute": "due today",
