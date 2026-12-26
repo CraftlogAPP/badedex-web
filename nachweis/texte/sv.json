@@ -1,0 +1,281 @@
+{
+ "keinLink": "Ingen länk",
+ "keinLinkText": "Öppna hela länken från meddelandet.",
+ "weg": "Länken gäller inte längre",
+ "unbekannt": "Okänd länk",
+ "unbekanntText": "Den här länken finns inte. Kontrollera att hela länken har kopierats.",
+ "fehler": "Går inte att nå just nu",
+ "fehlerText": "Uppgifterna kunde inte läsas in. Försök igen senare.",
+ "drucken": "Skriv ut / spara som PDF",
+ "druckIos": "Som PDF: tryck på delningsikonen högst upp i utskriftsfönstret och spara i appen Filer.",
+ "druckPdf": "Som PDF: välj att spara som PDF i stället för en skrivare i utskriftsfönstret.",
+ "stand": "Uppdaterad: {zeit}",
+ "zuletzt": "senast {tag}",
+ "bis": "till {zeit}",
+ "fristSeit": "Tidsfristen överskriden sedan {tag}",
+ "gemeldet": "rapporterad {tag}",
+ "vorher": "Före",
+ "nachher": "Efter",
+ "fotoGross": "Stort foto",
+ "wegText": "Den här länken har återkallats. Be verksamhetsutövaren om en ny länk.",
+ "pause": "Pausad just nu",
+ "pauseText": "Den här länken är pausad just nu. Posterna är sparade, inget har raderats. Kontakta {wer}.",
+ "pauseOhne": "Den här länken är pausad just nu. Posterna är sparade, inget har raderats. Kontakta verksamhetsutövaren.",
+ "fuss": "Förs med {app} · en produkt från Dexware.",
+ "fussSiegel": "Poster och händelser förseglas vid mottagandet med serverns tid och en kontrollkod och kan inte ändras i efterhand.",
+ "fussBewertung": "Kontrollen av mätvärdena är ett hjälpmedel i appen, ingen myndighetsbedömning.",
+ "letzte": "Senaste mätningen",
+ "keineMessung": "Ingen mätning har skrivits in under perioden ännu.",
+ "erledigte": "Åtgärdade händelser ({n})",
+ "eintraege90": "Poster de senaste 90 dagarna",
+ "aeltere": "Visa äldre poster ({n})",
+ "grenzeEintraege": "Högst de {n} senaste posterna visas.",
+ "grenzeVorkommnisse": "Högst de {n} senast rapporterade händelserna visas.",
+ "keineEintraege": "Inga poster de senaste 90 dagarna.",
+ "erledigtAm": "åtgärdad {tag}",
+ "nochNicht": "inte gjort ännu",
+ "demo": "Exempelvy med påhittade uppgifter – så ser myndigheten länken.",
+ "ausserBetrieb": "ur drift",
+ "nichtFrisch": "Uppgifterna kunde inte uppdateras just nu. Du ser läget {zeit}. Försök skriva ut igen senare.",
+ "regeln": "Regler som gäller",
+ "fotosTeil": "Foton: {da} av {alle} visas",
+ "titel": "Driftjournal",
+ "nurLesen": "bara läsa",
+ "anlage": "Anläggning",
+ "vorkommnis": "Händelse",
+ "eigen": "Gränsvärden enligt verksamhetsutövaren",
+ "grundlage": "Verksamhetsutövarens anteckningar. Lokala föreskrifter och den ansvariga myndighetens krav gäller. De avgör också hur länge anteckningarna ska sparas.",
+ "grenzen": "Gränsvärden enligt verksamhetsutövaren: {liste}",
+ "aufgaben": "Uppgifter",
+ "keineAufgaben": "Inga uppgifter är inlagda för anläggningen.",
+ "offene": "Öppna händelser ({n})",
+ "keineOffenen": "Inga öppna händelser",
+ "bereich": "Värden inom gränserna",
+ "teilBereich": "Kontrollerade värden inom gränserna",
+ "eingetragen": "Värden registrerade",
+ "ohneAlle": "Värden registrerade, inget gränsvärde angivet",
+ "ungeprueftAlle": "Värdena är inte kontrollerade, inga gränsvärden angivna",
+ "ungeprueft": "Inte kontrollerat: {liste}",
+ "ohneGrenze": "Utan gränsvärde och därför inte bedömt: {liste}",
+ "mindestens": "min. {wert}",
+ "hoechstens": "max. {wert}",
+ "feldMind": "{feld} min. {wert}",
+ "feldHoechst": "{kurz} max. {zahl}{e}",
+ "verletzt": {
+  "one": "Gränsvärdet uppfylls inte",
+  "other": "{n} gränsvärden uppfylls inte"
+ },
+ "hinweis": "Anmärkning om värdena",
+ "storniert": "makulerad",
+ "gesperrt": "Anläggningen är avstängd",
+ "nichtGesperrt": "inte avstängd",
+ "faelligBis": "görs senast {tag}",
+ "heute": "i dag",
+ "ueberfaellig": "försenad sedan {tag}",
+ "fristBis": "Tidsfrist till {tag}",
+ "foto": "Foto",
+ "fotos": {
+  "one": "{n} foto",
+  "other": "{n} foton"
+ },
+ "besuch": "Besök",
+ "messung": "Mätning",
+ "eintrag": "Post",
+ "KIND": {
+  "becken": "Bassäng",
+  "wanne": "Bubbelbadkar",
+  "sauna": "Bastu",
+  "dampfbad": "Ångbastu",
+  "teich": "Baddamm"
+ },
+ "BECKEN": {
+  "schwimmbecken": "Simbassäng",
+  "kinderplanschbecken": "Barnbassäng",
+  "warmbecken": "Varmbassäng (över 32 °C)",
+  "warmsprudelbecken": "Bubbelpool (över 400 l)",
+  "tauchbecken": "Kallbad",
+  "wat_tret": "Fotbad",
+  "therapiebecken": "Terapibassäng",
+  "sonstiges": "Annan bassäng"
+ },
+ "BECKEN_EIGEN": {
+  "warmbecken": "Varmbassäng",
+  "warmsprudelbecken": "Bubbelpool (vattnet renas)"
+ },
+ "LAGE": {
+  "halle": "Inomhusbad",
+  "frei": "Utomhus"
+ },
+ "CAT": {
+  "grenzwert": "Gränsvärdet uppfylls inte",
+  "technik": "Fel på teknik / dosering",
+  "verunreinigung": "Förorening (avföring, kräkning, glas)",
+  "unfall": "Olycka / första hjälpen",
+  "labor": "Avvikande laboratorieresultat",
+  "hygiene": "Rengöring / hygien",
+  "other": "Övrigt"
+ },
+ "SEV": {
+  "danger": "Direkt",
+  "soon": "Åtgärd krävs",
+  "watch": "Bevaka"
+ },
+ "CAD": {
+  "daily": "Dagligen",
+  "weekly": "Varje vecka",
+  "biweekly": "Varannan vecka",
+  "monthly": "Varje månad",
+  "on_demand": "Vid behov"
+ },
+ "monate": {
+  "1": "Varje månad",
+  "12": "Varje år",
+  "one": "Varje månad",
+  "other": "{n} månaders intervall"
+ },
+ "FELDER": {
+  "clFrei": [
+   "Fritt klor",
+   "fritt Cl"
+  ],
+  "clGeb": [
+   "Bundet klor",
+   "bundet Cl"
+  ],
+  "ph": [
+   "pH",
+   "pH"
+  ],
+  "clo2": [
+   "Klordioxid",
+   "ClO₂"
+  ],
+  "redox": [
+   "Redoxpotential",
+   "Redox"
+  ],
+  "tempWasser": [
+   "Vattentemperatur",
+   "Vatten"
+  ],
+  "gaesteTag": [
+   "Badande per dag",
+   "Badande"
+  ],
+  "fuellwasserM3": [
+   "Tillfört friskvatten",
+   "Friskvatten"
+  ],
+  "foerderstromM3h": [
+   "Cirkulationsflöde",
+   "Cirkulationsflöde"
+  ],
+  "clFuellung": [
+   "Fritt klor efter påfyllning",
+   "Cl påfyll."
+  ],
+  "clSpuelung": [
+   "Fritt klor i spolvattnet",
+   "Cl spolning"
+  ],
+  "sichttiefeM": [
+   "Siktdjup",
+   "Siktdjup"
+  ],
+  "tempLuft": [
+   "Lufttemperatur",
+   "Luft"
+  ],
+  "gaesteImWasser": [
+   "Personer i vattnet",
+   "i vattnet"
+  ],
+  "uvStunden": [
+   "UV: drifttimmar (mätarställning)",
+   "UV h"
+  ],
+  "uvSchaltungen": [
+   "UV: antal tändningar (mätarställning)",
+   "UV tänd."
+  ],
+  "uvWm2": [
+   "UV: intensitet vid sensorn",
+   "UV W/m²"
+  ],
+  "ozonNachAk": [
+   "Ozon efter aktivkolfiltret",
+   "O₃ efter AK"
+  ]
+ },
+ "BESUCH": {
+  "stark": "många",
+  "mittel": "normalt",
+  "gering": "få"
+ },
+ "namen": {
+  "Messung zu Beginn (Chlor, pH)": "Mätning före öppning (klor, pH)",
+  "Messung während der Öffnungszeit": "Mätning under öppettiden",
+  "Freies Chlor am Ablauf": "Fritt klor vid utloppet",
+  "Filterspülung": "Backspolning av filter",
+  "Beckenboden mit Unterwassersauger reinigen": "Rengör bassängbotten med undervattensdammsugare",
+  "Überlaufrinne prüfen": "Kontrollera skvalprännan",
+  "UV-Anlage: Zählerstände und Bestrahlungsstärke": "UV-anläggning: mätarställningar och intensitet",
+  "Aktivkohlefilter: Ozon nach dem Filter": "Aktivkolfilter: ozon efter filtret",
+  "Becken entleeren, reinigen, desinfizieren": "Töm, rengör och desinficera bassängen",
+  "Wasserhygienisches Gutachten (Labor)": "Utlåtande om vattenhygien (laboratorium)",
+  "Eigenkontrolle freies Chlor (Wanne)": "Egenkontroll av fritt klor (badkar)",
+  "Wannenoberfläche reinigen": "Rengör badkarets ytor",
+  "Tageswerte 10 Uhr": "Dagsvärden kl. 10",
+  "Tageswerte 15 Uhr": "Dagsvärden kl. 15",
+  "Badewasser-Untersuchung (Labor)": "Analys av badvatten (laboratorium)",
+  "Nachtrocknung 30 min bei 80 °C": "Eftertorkning 30 min vid 80 °C",
+  "Kontaktflächen reinigen und desinfizieren": "Rengör och desinficera kontaktytor",
+  "Funktionsprüfung und Wartung": "Funktionsprov och underhåll",
+  "Duschen, WC, Umkleiden: Böden reinigen und desinfizieren": "Duschar, toaletter, omklädningsrum: rengör och desinficera golv",
+  "Messung nachmittags": "Mätning på eftermiddagen",
+  "Aufbereitungschemikalien festhalten": "Anteckna reningskemikalier",
+  "Wasserspeicher (Schwallwasserbehälter) reinigen": "Rengör utjämningstanken",
+  "Füllwasser untersuchen (Labor)": "Analysera påfyllningsvattnet (laboratorium)",
+  "Sonstige Aufgabe": "Annan uppgift",
+  "Messung zu Betriebsbeginn (Abgleich mit der Anzeige)": "Mätning före öppning (jämförelse med displayen)",
+  "Messung während des Badebetriebs": "Mätning under badandet",
+  "Freies Chlor messen (Tauchbecken)": "Mät fritt klor (kallbad)",
+  "Überlaufrinne reinigen": "Rengör skvalprännan",
+  "Laboruntersuchung (akkreditiertes Labor)": "Laboratorieanalys (ackrediterat laboratorium)",
+  "Wanne reinigen und desinfizieren": "Rengör och desinficera badkaret",
+  "Tägliche Kontrolle: Sichttiefe, Wassertemperatur": "Daglig kontroll: siktdjup, vattentemperatur",
+  "Sitz- und Liegeflächen reinigen und desinfizieren": "Rengör och desinficera sitt- och liggytor",
+  "Barfuß- und Sanitärbereiche reinigen und desinfizieren": "Rengör och desinficera barfota- och hygienutrymmen",
+  "Handmessung (freies Chlor, pH)": "Manuell mätning (fritt klor, pH)",
+  "Zweite Handmessung": "Andra manuella mätningen",
+  "Externe Laboranalyse": "Extern laboratorieanalys",
+  "Tägliche Kontrolle: Sichtweite, pH, Wassertemperatur": "Daglig kontroll: siktdjup, pH, vattentemperatur",
+  "Beckenboden absaugen": "Dammsug bassängbotten",
+  "Laboruntersuchung": "Laboratorieanalys",
+  "Duschen, WC, Umkleiden reinigen": "Städa duschar, toaletter och omklädningsrum",
+  "Tägliche Messung (nachmittags)": "Daglig mätning (eftermiddag)",
+  "Laboranalyse Legionellen": "Laboratorieanalys av legionella"
+ },
+ "galerie": {
+  "one": "[Appens anmärkning: {n} foto kommer från galleriet — inte taget i appen]",
+  "other": "[Appens anmärkning: {n} foton kommer från galleriet — inte tagna i appen]"
+ },
+ "beispiel": {
+  "betrieb": "Hotell Sjöutsikt (demo)",
+  "anlage": "Inomhusbad",
+  "lage": "Källarplan, spaavdelning",
+  "quelle": "Exempel från demon, gäller inte din bassäng",
+  "notiz": "Ny mätning efter klordosering — inom gränserna igen.",
+  "mangel": "Glasskärvor vid solstolarna på bassängkanten.",
+  "erledigt": "Området avspärrat, skärvorna borttagna, golvet rengjort. Bassängen påverkades inte.",
+  "offen": "Doseringen kontrollerad och justerad.",
+  "aufgaben": [
+   "Messung zu Beginn (Chlor, pH)",
+   "Filterspülung",
+   "Beckenboden absaugen",
+   "Überlaufrinne reinigen",
+   "Becken entleeren, reinigen, desinfizieren",
+   "Laboruntersuchung"
+  ]
+ }
+}

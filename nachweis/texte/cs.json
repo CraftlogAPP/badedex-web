@@ -1,0 +1,285 @@
+{
+ "keinLink": "Žádný odkaz",
+ "keinLinkText": "Otevřete prosím celý odkaz ze zprávy.",
+ "weg": "Odkaz už neplatí",
+ "unbekannt": "Neznámý odkaz",
+ "unbekanntText": "Tento odkaz neexistuje. Zkontrolujte prosím, zda byl zkopírován celý.",
+ "fehler": "Momentálně nedostupné",
+ "fehlerText": "Data se nepodařilo načíst. Zkuste to prosím později.",
+ "drucken": "Vytisknout / uložit jako PDF",
+ "druckIos": "Jako PDF: v okně tisku klepněte nahoře na ikonu sdílení a uložte do aplikace Soubory.",
+ "druckPdf": "Jako PDF: v okně tisku zvolte místo tiskárny uložení do PDF.",
+ "stand": "Stav k: {zeit}",
+ "zuletzt": "naposledy {tag}",
+ "bis": "do {zeit}",
+ "fristSeit": "Termín překročen od {tag}",
+ "gemeldet": "nahlášeno {tag}",
+ "vorher": "Před opravou",
+ "nachher": "Po opravě",
+ "fotoGross": "Velká fotka",
+ "wegText": "Tento odkaz byl odvolán. Požádejte prosím provozovatele o nový odkaz.",
+ "pause": "Právě pozastaveno",
+ "pauseText": "Tento odkaz je momentálně pozastavený. Záznamy jsou uložené, nic nebylo smazáno. Obraťte se prosím na: {wer}.",
+ "pauseOhne": "Tento odkaz je momentálně pozastavený. Záznamy jsou uložené, nic nebylo smazáno. Obraťte se prosím na provozovatele.",
+ "fuss": "Vedeno v {app} · produkt Dexware.",
+ "fussSiegel": "Záznamy a události se při přijetí zapečetí časem serveru a ověřovacím kódem a později je nelze změnit.",
+ "fussBewertung": "Kontrola naměřených hodnot je pomůcka aplikace, ne úřední posouzení.",
+ "letzte": "Poslední měření",
+ "keineMessung": "V tomto období zatím není zapsáno žádné měření.",
+ "erledigte": "Vyřešené události ({n})",
+ "eintraege90": "Záznamy za posledních 90 dní",
+ "aeltere": "Zobrazit starší záznamy ({n})",
+ "grenzeEintraege": "Zobrazuje se nejvýše {n} nejnovějších záznamů.",
+ "grenzeVorkommnisse": "Zobrazuje se nejvýše {n} naposledy nahlášených událostí.",
+ "keineEintraege": "Za posledních 90 dní žádné záznamy.",
+ "erledigtAm": "vyřešeno {tag}",
+ "nochNicht": "zatím nesplněno",
+ "demo": "Ukázka s vymyšlenými údaji – takto vidí odkaz úřad.",
+ "ausserBetrieb": "mimo provoz",
+ "nichtFrisch": "Data se teď nepodařilo aktualizovat. Vidíte stav k {zeit}. Zkuste prosím tisk později.",
+ "regeln": "Platná pravidla",
+ "fotosTeil": "Fotky: zobrazeno {da} z {alle}",
+ "titel": "Provozní deník",
+ "nurLesen": "jen čtení",
+ "anlage": "Zařízení",
+ "vorkommnis": "Událost",
+ "eigen": "Limitní hodnoty podle údajů provozovatele",
+ "grundlage": "Záznamy provozovatele. Rozhodující jsou místní předpisy a požadavky příslušného úřadu. Ty určují i to, jak dlouho se záznamy musí uchovávat.",
+ "grenzen": "Limitní hodnoty podle údajů provozovatele: {liste}",
+ "aufgaben": "Úkoly",
+ "keineAufgaben": "Pro toto zařízení nejsou určené úkoly.",
+ "offene": "Otevřené události ({n})",
+ "keineOffenen": "Žádné otevřené události",
+ "bereich": "Hodnoty v mezích",
+ "teilBereich": "Kontrolované hodnoty v mezích",
+ "eingetragen": "Hodnoty zaznamenány",
+ "ohneAlle": "Hodnoty zaznamenány, limitní hodnota není nastavena",
+ "ungeprueftAlle": "Hodnoty nezkontrolovány, limitní hodnoty nejsou zadané",
+ "ungeprueft": "Nezkontrolováno: {liste}",
+ "ohneGrenze": "Bez limitní hodnoty, proto nevyhodnoceno: {liste}",
+ "mindestens": "min. {wert}",
+ "hoechstens": "max. {wert}",
+ "feldMind": "{feld} min. {wert}",
+ "feldHoechst": "{kurz} max. {zahl}{e}",
+ "verletzt": {
+  "one": "Limitní hodnota nedodržena",
+  "few": "{n} limitní hodnoty nedodrženy",
+  "other": "{n} limitních hodnot nedodrženo"
+ },
+ "hinweis": "Poznámka k hodnotám",
+ "storniert": "stornováno",
+ "gesperrt": "Zařízení uzavřeno",
+ "nichtGesperrt": "není uzavřeno",
+ "faelligBis": "zkontrolovat do {tag}",
+ "heute": "na dnes",
+ "ueberfaellig": "po termínu od {tag}",
+ "fristBis": "Termín do {tag}",
+ "foto": "Foto",
+ "fotos": {
+  "one": "{n} fotka",
+  "few": "{n} fotky",
+  "other": "{n} fotek"
+ },
+ "besuch": "Návštěvnost",
+ "messung": "Měření",
+ "eintrag": "Záznam",
+ "KIND": {
+  "becken": "Bazén",
+  "wanne": "Vířivá vana",
+  "sauna": "Sauna",
+  "dampfbad": "Parní lázeň",
+  "teich": "Koupací jezírko"
+ },
+ "BECKEN": {
+  "schwimmbecken": "Plavecký bazén",
+  "kinderplanschbecken": "Brouzdaliště",
+  "warmbecken": "Teplý bazén (nad 32 °C)",
+  "warmsprudelbecken": "Vířivý bazén (nad 400 l)",
+  "tauchbecken": "Ochlazovací bazén",
+  "wat_tret": "Brodítko",
+  "therapiebecken": "Rehabilitační bazén",
+  "sonstiges": "Jiný bazén"
+ },
+ "BECKEN_EIGEN": {
+  "warmbecken": "Teplý bazén",
+  "warmsprudelbecken": "Vířivý bazén (voda se upravuje)"
+ },
+ "LAGE": {
+  "halle": "Krytý bazén",
+  "frei": "Nekrytý"
+ },
+ "CAT": {
+  "grenzwert": "Limitní hodnota nedodržena",
+  "technik": "Porucha techniky / dávkování",
+  "verunreinigung": "Znečištění (výkaly, zvratky, sklo)",
+  "unfall": "Úraz / první pomoc",
+  "labor": "Neobvyklý laboratorní nález",
+  "hygiene": "Čistota / hygiena",
+  "other": "Jiné"
+ },
+ "SEV": {
+  "danger": "Ihned",
+  "soon": "Nutné opatření",
+  "watch": "Sledovat"
+ },
+ "CAD": {
+  "daily": "Denně",
+  "weekly": "Týdně",
+  "biweekly": "Každých 14 dní",
+  "monthly": "Měsíčně",
+  "on_demand": "Podle potřeby"
+ },
+ "monate": {
+  "1": "Každý měsíc",
+  "12": "Ročně",
+  "one": "Každý měsíc",
+  "few": "Každé {n} měsíce",
+  "other": "Každých {n} měsíců"
+ },
+ "FELDER": {
+  "clFrei": [
+   "Volný chlor",
+   "volný Cl"
+  ],
+  "clGeb": [
+   "Vázaný chlor",
+   "vázaný Cl"
+  ],
+  "ph": [
+   "pH",
+   "pH"
+  ],
+  "clo2": [
+   "Oxid chloričitý",
+   "ClO₂"
+  ],
+  "redox": [
+   "Redox potenciál",
+   "Redox"
+  ],
+  "tempWasser": [
+   "Teplota vody",
+   "Voda"
+  ],
+  "gaesteTag": [
+   "Návštěvníci za den",
+   "Návštěvníci"
+  ],
+  "fuellwasserM3": [
+   "Doplněná ředicí voda",
+   "Ředicí voda"
+  ],
+  "foerderstromM3h": [
+   "Průtok recirkulace",
+   "Průtok recirkulace"
+  ],
+  "clFuellung": [
+   "Volný chlor po napuštění",
+   "Cl napuš."
+  ],
+  "clSpuelung": [
+   "Volný chlor v proplachové vodě",
+   "Cl proplach"
+  ],
+  "sichttiefeM": [
+   "Průhlednost (hloubka)",
+   "Průhlednost (hloubka)"
+  ],
+  "tempLuft": [
+   "Teplota vzduchu",
+   "Vzduch"
+  ],
+  "gaesteImWasser": [
+   "Osoby ve vodě",
+   "ve vodě"
+  ],
+  "uvStunden": [
+   "UV: provozní hodiny (stav počítadla)",
+   "UV h"
+  ],
+  "uvSchaltungen": [
+   "UV: počet zapnutí (stav počítadla)",
+   "UV zap."
+  ],
+  "uvWm2": [
+   "UV: intenzita záření na čidle",
+   "UV W/m²"
+  ],
+  "ozonNachAk": [
+   "Ozon za filtrem s aktivním uhlím",
+   "O₃ za AU"
+  ]
+ },
+ "BESUCH": {
+  "stark": "vysoká",
+  "mittel": "střední",
+  "gering": "nízká"
+ },
+ "namen": {
+  "Messung zu Beginn (Chlor, pH)": "Měření před otevřením (chlor, pH)",
+  "Messung während der Öffnungszeit": "Měření během provozní doby",
+  "Freies Chlor am Ablauf": "Volný chlor na odtoku",
+  "Filterspülung": "Praní filtru",
+  "Beckenboden mit Unterwassersauger reinigen": "Vyčistit dno bazénu podvodním vysavačem",
+  "Überlaufrinne prüfen": "Zkontrolovat přelivný žlábek",
+  "UV-Anlage: Zählerstände und Bestrahlungsstärke": "UV zařízení: stavy počítadel a intenzita záření",
+  "Aktivkohlefilter: Ozon nach dem Filter": "Filtr s aktivním uhlím: ozon za filtrem",
+  "Becken entleeren, reinigen, desinfizieren": "Bazén vypustit, vyčistit a vydezinfikovat",
+  "Wasserhygienisches Gutachten (Labor)": "Posudek o hygieně vody (laboratoř)",
+  "Eigenkontrolle freies Chlor (Wanne)": "Vlastní kontrola volného chloru (vana)",
+  "Wannenoberfläche reinigen": "Vyčistit povrch vany",
+  "Tageswerte 10 Uhr": "Denní hodnoty 10 h",
+  "Tageswerte 15 Uhr": "Denní hodnoty 15 h",
+  "Badewasser-Untersuchung (Labor)": "Rozbor vody ke koupání (laboratoř)",
+  "Nachtrocknung 30 min bei 80 °C": "Dosoušení 30 min při 80 °C",
+  "Kontaktflächen reinigen und desinfizieren": "Vyčistit a vydezinfikovat kontaktní plochy",
+  "Funktionsprüfung und Wartung": "Zkouška funkce a údržba",
+  "Duschen, WC, Umkleiden: Böden reinigen und desinfizieren": "Sprchy, toalety, šatny: vyčistit a vydezinfikovat podlahy",
+  "Messung nachmittags": "Měření odpoledne",
+  "Aufbereitungschemikalien festhalten": "Zaznamenat chemikálie pro úpravu vody",
+  "Wasserspeicher (Schwallwasserbehälter) reinigen": "Vyčistit vyrovnávací nádrž",
+  "Füllwasser untersuchen (Labor)": "Rozbor plnicí vody (laboratoř)",
+  "Sonstige Aufgabe": "Jiný úkol",
+  "Messung zu Betriebsbeginn (Abgleich mit der Anzeige)": "Měření před otevřením (porovnání s displejem)",
+  "Messung während des Badebetriebs": "Měření během koupání",
+  "Freies Chlor messen (Tauchbecken)": "Změřit volný chlor (ochlazovací bazén)",
+  "Überlaufrinne reinigen": "Vyčistit přelivný žlábek",
+  "Laboruntersuchung (akkreditiertes Labor)": "Laboratorní rozbor (akreditovaná laboratoř)",
+  "Wanne reinigen und desinfizieren": "Vyčistit a vydezinfikovat vanu",
+  "Tägliche Kontrolle: Sichttiefe, Wassertemperatur": "Denní kontrola: průhlednost, teplota vody",
+  "Sitz- und Liegeflächen reinigen und desinfizieren": "Vyčistit a vydezinfikovat plochy k sezení a ležení",
+  "Barfuß- und Sanitärbereiche reinigen und desinfizieren": "Vyčistit a vydezinfikovat zóny pro bosé nohy a sociální zařízení",
+  "Handmessung (freies Chlor, pH)": "Ruční měření (volný chlor, pH)",
+  "Zweite Handmessung": "Druhé ruční měření",
+  "Externe Laboranalyse": "Rozbor v externí laboratoři",
+  "Tägliche Kontrolle: Sichtweite, pH, Wassertemperatur": "Denní kontrola: průhlednost, pH, teplota vody",
+  "Beckenboden absaugen": "Vysát dno bazénu",
+  "Laboruntersuchung": "Laboratorní rozbor",
+  "Duschen, WC, Umkleiden reinigen": "Uklidit sprchy, toalety a šatny",
+  "Tägliche Messung (nachmittags)": "Denní měření (odpoledne)",
+  "Laboranalyse Legionellen": "Laboratorní rozbor na legionelu"
+ },
+ "galerie": {
+  "one": "[Poznámka aplikace: {n} fotka pochází z galerie — nepořízena v aplikaci]",
+  "few": "[Poznámka aplikace: {n} fotky pocházejí z galerie — nepořízeny v aplikaci]",
+  "other": "[Poznámka aplikace: {n} fotek pochází z galerie — nepořízeny v aplikaci]"
+ },
+ "beispiel": {
+  "betrieb": "Hotel Výhled na jezero (demo)",
+  "anlage": "Krytý bazén",
+  "lage": "Suterén, wellness",
+  "quelle": "Příklad z ukázky, pro váš bazén neplatí",
+  "notiz": "Opakované měření po nadávkování chloru — opět v mezích.",
+  "mangel": "Střepy u lehátek na okraji bazénu.",
+  "erledigt": "Místo uzavřeno, střepy odstraněny, podlaha vyčištěna. Bazén nebyl zasažen.",
+  "offen": "Dávkování zkontrolováno a upraveno.",
+  "aufgaben": [
+   "Messung zu Beginn (Chlor, pH)",
+   "Filterspülung",
+   "Beckenboden absaugen",
+   "Überlaufrinne reinigen",
+   "Becken entleeren, reinigen, desinfizieren",
+   "Laboruntersuchung"
+  ]
+ }
+}

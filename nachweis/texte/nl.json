@@ -1,0 +1,281 @@
+{
+ "keinLink": "Geen link",
+ "keinLinkText": "Open de volledige link uit het bericht.",
+ "weg": "Link niet meer geldig",
+ "unbekannt": "Onbekende link",
+ "unbekanntText": "Deze link bestaat niet. Controleer of hij volledig is gekopieerd.",
+ "fehler": "Op dit moment niet bereikbaar",
+ "fehlerText": "De gegevens konden niet worden geladen. Probeer het later opnieuw.",
+ "drucken": "Afdrukken / opslaan als PDF",
+ "druckIos": "Als PDF: tik in het afdrukvenster bovenaan op het deelsymbool en bewaar in de app Bestanden.",
+ "druckPdf": "Als PDF: kies in het afdrukvenster opslaan als PDF in plaats van een printer.",
+ "stand": "Bijgewerkt: {zeit}",
+ "zuletzt": "laatst {tag}",
+ "bis": "tot {zeit}",
+ "fristSeit": "Termijn overschreden sinds {tag}",
+ "gemeldet": "gemeld {tag}",
+ "vorher": "Vooraf",
+ "nachher": "Achteraf",
+ "fotoGross": "Grote foto",
+ "wegText": "Deze link is ingetrokken. Vraag de exploitant om een nieuwe link.",
+ "pause": "Tijdelijk gepauzeerd",
+ "pauseText": "Deze link is op dit moment gepauzeerd. De registraties zijn opgeslagen, er is niets verwijderd. Neem contact op met {wer}.",
+ "pauseOhne": "Deze link is op dit moment gepauzeerd. De registraties zijn opgeslagen, er is niets verwijderd. Neem contact op met de exploitant.",
+ "fuss": "Bijgehouden met {app} · een product van Dexware.",
+ "fussSiegel": "Registraties en incidenten worden bij ontvangst verzegeld met de servertijd en een controlecode en kunnen daarna niet meer worden gewijzigd.",
+ "fussBewertung": "De controle van de meetwaarden is een hulp van de app, geen officiële beoordeling.",
+ "letzte": "Laatste meting",
+ "keineMessung": "In deze periode is nog geen meting ingevoerd.",
+ "erledigte": "Afgehandelde incidenten ({n})",
+ "eintraege90": "Registraties van de afgelopen 90 dagen",
+ "aeltere": "Oudere registraties tonen ({n})",
+ "grenzeEintraege": "Hooguit de {n} nieuwste registraties worden getoond.",
+ "grenzeVorkommnisse": "Hooguit de {n} laatst gemelde incidenten worden getoond.",
+ "keineEintraege": "Geen registraties in de afgelopen 90 dagen.",
+ "erledigtAm": "afgehandeld {tag}",
+ "nochNicht": "nog niet gedaan",
+ "demo": "Voorbeeldweergave met verzonnen gegevens — zo ziet de toezichthouder de link.",
+ "ausserBetrieb": "buiten gebruik",
+ "nichtFrisch": "De gegevens konden nu niet worden bijgewerkt. Je ziet de stand van {zeit}. Probeer het afdrukken later opnieuw.",
+ "regeln": "Geldende regels",
+ "fotosTeil": "Foto’s: {da} van {alle} getoond",
+ "titel": "Logboek",
+ "nurLesen": "alleen lezen",
+ "anlage": "Voorziening",
+ "vorkommnis": "Incident",
+ "eigen": "Grenswaarden volgens opgave van de exploitant",
+ "grundlage": "Registraties van de exploitant. Bepalend zijn de lokale voorschriften en de eisen van de toezichthouder. Die bepalen ook hoelang de registraties bewaard moeten blijven.",
+ "grenzen": "Grenswaarden volgens opgave van de exploitant: {liste}",
+ "aufgaben": "Taken",
+ "keineAufgaben": "Voor deze voorziening zijn geen taken vastgelegd.",
+ "offene": "Open incidenten ({n})",
+ "keineOffenen": "Geen open incidenten",
+ "bereich": "Waarden binnen de grenzen",
+ "teilBereich": "Gecontroleerde waarden binnen de grenzen",
+ "eingetragen": "Waarden vastgelegd",
+ "ohneAlle": "Waarden vastgelegd, geen grenswaarde ingesteld",
+ "ungeprueftAlle": "Waarden niet gecontroleerd, geen grenswaarden ingevoerd",
+ "ungeprueft": "Niet gecontroleerd: {liste}",
+ "ohneGrenze": "Zonder grenswaarde en daarom niet beoordeeld: {liste}",
+ "mindestens": "min. {wert}",
+ "hoechstens": "max. {wert}",
+ "feldMind": "{feld} min. {wert}",
+ "feldHoechst": "{kurz} max. {zahl}{e}",
+ "verletzt": {
+  "one": "Buiten de grenswaarde",
+  "other": "{n} waarden buiten de grens"
+ },
+ "hinweis": "Opmerking bij de waarden",
+ "storniert": "geannuleerd",
+ "gesperrt": "Voorziening gesloten",
+ "nichtGesperrt": "niet gesloten",
+ "faelligBis": "te doen uiterlijk {tag}",
+ "heute": "vandaag te doen",
+ "ueberfaellig": "achterstallig sinds {tag}",
+ "fristBis": "Termijn tot {tag}",
+ "foto": "Foto",
+ "fotos": {
+  "one": "{n} foto",
+  "other": "{n} foto’s"
+ },
+ "besuch": "Bezoek",
+ "messung": "Meting",
+ "eintrag": "Registratie",
+ "KIND": {
+  "becken": "Bassin",
+  "wanne": "Bubbelkuip",
+  "sauna": "Sauna",
+  "dampfbad": "Stoombad",
+  "teich": "Zwemvijver"
+ },
+ "BECKEN": {
+  "schwimmbecken": "Zwembad",
+  "kinderplanschbecken": "Peuterbad",
+  "warmbecken": "Warmwaterbad (boven 32 °C)",
+  "warmsprudelbecken": "Bubbelbad (meer dan 400 l)",
+  "tauchbecken": "Dompelbad",
+  "wat_tret": "Voetenbad",
+  "therapiebecken": "Therapiebad",
+  "sonstiges": "Ander bassin"
+ },
+ "BECKEN_EIGEN": {
+  "warmbecken": "Warmwaterbad",
+  "warmsprudelbecken": "Bubbelbad (water wordt behandeld)"
+ },
+ "LAGE": {
+  "halle": "Binnenbad",
+  "frei": "Buiten"
+ },
+ "CAT": {
+  "grenzwert": "Buiten de grenswaarde",
+  "technik": "Storing techniek / dosering",
+  "verunreinigung": "Verontreiniging (ontlasting, braaksel, glas)",
+  "unfall": "Ongeval / eerste hulp",
+  "labor": "Afwijkende laboratoriumuitslag",
+  "hygiene": "Schoonmaak / hygiëne",
+  "other": "Overig"
+ },
+ "SEV": {
+  "danger": "Meteen",
+  "soon": "Maatregel nodig",
+  "watch": "Monitoren"
+ },
+ "CAD": {
+  "daily": "Dagelijks",
+  "weekly": "Wekelijks",
+  "biweekly": "Om de 14 dagen",
+  "monthly": "Maandelijks",
+  "on_demand": "Naar behoefte"
+ },
+ "monate": {
+  "1": "Elke maand",
+  "12": "Jaarlijks",
+  "one": "Elke maand",
+  "other": "Elke {n} maanden"
+ },
+ "FELDER": {
+  "clFrei": [
+   "Vrij chloor",
+   "vrij Cl"
+  ],
+  "clGeb": [
+   "Gebonden chloor",
+   "geb. Cl"
+  ],
+  "ph": [
+   "pH",
+   "pH"
+  ],
+  "clo2": [
+   "Chloordioxide",
+   "ClO₂"
+  ],
+  "redox": [
+   "Redoxpotentiaal",
+   "Redox"
+  ],
+  "tempWasser": [
+   "Watertemperatuur",
+   "Water"
+  ],
+  "gaesteTag": [
+   "Baders per dag",
+   "Baders"
+  ],
+  "fuellwasserM3": [
+   "Suppletiewater",
+   "Suppletie"
+  ],
+  "foerderstromM3h": [
+   "Circulatiedebiet",
+   "Circulatiedebiet"
+  ],
+  "clFuellung": [
+   "Vrij chloor na het vullen",
+   "Cl vullen"
+  ],
+  "clSpuelung": [
+   "Vrij chloor in het spoelwater",
+   "Cl spoelen"
+  ],
+  "sichttiefeM": [
+   "Doorzicht (diepte)",
+   "Doorzicht (diepte)"
+  ],
+  "tempLuft": [
+   "Luchttemperatuur",
+   "Lucht"
+  ],
+  "gaesteImWasser": [
+   "Baders in het water",
+   "in het water"
+  ],
+  "uvStunden": [
+   "UV: bedrijfsuren (meterstand)",
+   "UV h"
+  ],
+  "uvSchaltungen": [
+   "UV: aantal inschakelingen (meterstand)",
+   "UV aan"
+  ],
+  "uvWm2": [
+   "UV: bestralingssterkte bij de sensor",
+   "UV W/m²"
+  ],
+  "ozonNachAk": [
+   "Ozon na het actiefkoolfilter",
+   "O₃ na AK"
+  ]
+ },
+ "BESUCH": {
+  "stark": "druk",
+  "mittel": "normaal",
+  "gering": "rustig"
+ },
+ "namen": {
+  "Messung zu Beginn (Chlor, pH)": "Meting bij opening (chloor, pH)",
+  "Messung während der Öffnungszeit": "Meting tijdens de openingstijd",
+  "Freies Chlor am Ablauf": "Vrij chloor bij de afvoer",
+  "Filterspülung": "Filterspoeling",
+  "Beckenboden mit Unterwassersauger reinigen": "Bodem van het bassin met onderwaterzuiger reinigen",
+  "Überlaufrinne prüfen": "Overloopgoot controleren",
+  "UV-Anlage: Zählerstände und Bestrahlungsstärke": "UV-installatie: meterstanden en bestralingssterkte",
+  "Aktivkohlefilter: Ozon nach dem Filter": "Actiefkoolfilter: ozon na het filter",
+  "Becken entleeren, reinigen, desinfizieren": "Bassin legen, reinigen en desinfecteren",
+  "Wasserhygienisches Gutachten (Labor)": "Rapport waterhygiëne (laboratorium)",
+  "Eigenkontrolle freies Chlor (Wanne)": "Eigen controle vrij chloor (kuip)",
+  "Wannenoberfläche reinigen": "Oppervlak van de kuip reinigen",
+  "Tageswerte 10 Uhr": "Dagwaarden 10 uur",
+  "Tageswerte 15 Uhr": "Dagwaarden 15 uur",
+  "Badewasser-Untersuchung (Labor)": "Onderzoek van het badwater (laboratorium)",
+  "Nachtrocknung 30 min bei 80 °C": "Nadrogen 30 min bij 80 °C",
+  "Kontaktflächen reinigen und desinfizieren": "Contactoppervlakken reinigen en desinfecteren",
+  "Funktionsprüfung und Wartung": "Functietest en onderhoud",
+  "Duschen, WC, Umkleiden: Böden reinigen und desinfizieren": "Douches, toiletten, kleedkamers: vloeren reinigen en desinfecteren",
+  "Messung nachmittags": "Meting ’s middags",
+  "Aufbereitungschemikalien festhalten": "Chemicaliën voor waterbehandeling vastleggen",
+  "Wasserspeicher (Schwallwasserbehälter) reinigen": "Buffertank reinigen",
+  "Füllwasser untersuchen (Labor)": "Vulwater onderzoeken (laboratorium)",
+  "Sonstige Aufgabe": "Andere taak",
+  "Messung zu Betriebsbeginn (Abgleich mit der Anzeige)": "Meting bij opening (vergelijking met het display)",
+  "Messung während des Badebetriebs": "Meting tijdens het zwemmen",
+  "Freies Chlor messen (Tauchbecken)": "Vrij chloor meten (dompelbad)",
+  "Überlaufrinne reinigen": "Overloopgoot reinigen",
+  "Laboruntersuchung (akkreditiertes Labor)": "Laboratoriumonderzoek (geaccrediteerd laboratorium)",
+  "Wanne reinigen und desinfizieren": "Kuip reinigen en desinfecteren",
+  "Tägliche Kontrolle: Sichttiefe, Wassertemperatur": "Dagelijkse controle: doorzicht, watertemperatuur",
+  "Sitz- und Liegeflächen reinigen und desinfizieren": "Zit- en ligvlakken reinigen en desinfecteren",
+  "Barfuß- und Sanitärbereiche reinigen und desinfizieren": "Blotevoeten- en sanitaire zones reinigen en desinfecteren",
+  "Handmessung (freies Chlor, pH)": "Handmatige meting (vrij chloor, pH)",
+  "Zweite Handmessung": "Tweede handmatige meting",
+  "Externe Laboranalyse": "Externe laboratoriumanalyse",
+  "Tägliche Kontrolle: Sichtweite, pH, Wassertemperatur": "Dagelijkse controle: doorzicht, pH, watertemperatuur",
+  "Beckenboden absaugen": "Bodem van het bassin zuigen",
+  "Laboruntersuchung": "Laboratoriumonderzoek",
+  "Duschen, WC, Umkleiden reinigen": "Douches, toiletten en kleedkamers reinigen",
+  "Tägliche Messung (nachmittags)": "Dagelijkse meting (’s middags)",
+  "Laboranalyse Legionellen": "Laboratoriumanalyse legionella"
+ },
+ "galerie": {
+  "one": "[Melding van de app: {n} foto komt uit de galerij — niet in de app gemaakt]",
+  "other": "[Melding van de app: {n} foto’s komen uit de galerij — niet in de app gemaakt]"
+ },
+ "beispiel": {
+  "betrieb": "Hotel Meerzicht (demo)",
+  "anlage": "Binnenbad",
+  "lage": "Kelder, wellness",
+  "quelle": "Voorbeeld uit de demo, geldt niet voor jouw bassin",
+  "notiz": "Nieuwe meting na chloordosering — weer binnen de grenzen.",
+  "mangel": "Glasscherven bij de ligstoelen langs de bassinrand.",
+  "erledigt": "Zone afgezet, scherven verwijderd, vloer schoongemaakt. Bassin niet getroffen.",
+  "offen": "Dosering gecontroleerd en bijgesteld.",
+  "aufgaben": [
+   "Messung zu Beginn (Chlor, pH)",
+   "Filterspülung",
+   "Beckenboden absaugen",
+   "Überlaufrinne reinigen",
+   "Becken entleeren, reinigen, desinfizieren",
+   "Laboruntersuchung"
+  ]
+ }
+}

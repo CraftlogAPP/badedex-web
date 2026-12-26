@@ -1,0 +1,281 @@
+{
+ "keinLink": "No link",
+ "keinLinkText": "Please open the full link from the message.",
+ "weg": "Link no longer valid",
+ "unbekannt": "Unknown link",
+ "unbekanntText": "This link does not exist. Please check that it was copied in full.",
+ "fehler": "Not available right now",
+ "fehlerText": "The data could not be loaded. Please try again later.",
+ "drucken": "Print / save as PDF",
+ "druckIos": "As PDF: tap the share icon at the top of the print window and save to the Files app.",
+ "druckPdf": "As PDF: choose saving as PDF instead of a printer in the print dialog.",
+ "stand": "As of: {zeit}",
+ "zuletzt": "last {tag}",
+ "bis": "until {zeit}",
+ "fristSeit": "Overdue since {tag}",
+ "gemeldet": "reported {tag}",
+ "vorher": "Before",
+ "nachher": "After",
+ "fotoGross": "Large photo",
+ "wegText": "This link has been revoked. Please ask the operator for a new one.",
+ "pause": "Currently paused",
+ "pauseText": "This link is paused at the moment. The entries are saved and nothing has been deleted. Please contact {wer}.",
+ "pauseOhne": "This link is paused at the moment. The entries are saved and nothing has been deleted. Please contact the operator.",
+ "fuss": "Kept with {app} · a Dexware product.",
+ "fussSiegel": "On receipt, entries and incidents are sealed with the server time and a verification code and cannot be changed afterwards.",
+ "fussBewertung": "The check of the readings is an aid provided by the app, not an official assessment.",
+ "letzte": "Last measurement",
+ "keineMessung": "No measurement entered in this period yet.",
+ "erledigte": "Resolved incidents ({n})",
+ "eintraege90": "Entries in the last 90 days",
+ "aeltere": "Show older entries ({n})",
+ "grenzeEintraege": "At most the {n} most recent entries are shown.",
+ "grenzeVorkommnisse": "At most the {n} most recently reported incidents are shown.",
+ "keineEintraege": "No entries in the last 90 days.",
+ "erledigtAm": "resolved {tag}",
+ "nochNicht": "not done yet",
+ "demo": "Sample view with made-up data — this is how the authority sees the link.",
+ "ausserBetrieb": "out of service",
+ "nichtFrisch": "The data could not be refreshed just now. You are seeing the status of {zeit}. Please print again later.",
+ "regeln": "Applicable rules",
+ "fotosTeil": "Photos: {da} of {alle} shown",
+ "titel": "Operating log",
+ "nurLesen": "read-only",
+ "anlage": "Facility",
+ "vorkommnis": "Incident",
+ "eigen": "Limits as stated by the operator",
+ "grundlage": "Records kept by the operator. Local regulations and the requirements of the responsible authority apply. They also determine how long the records must be kept.",
+ "grenzen": "Limits as specified by the operator: {liste}",
+ "aufgaben": "Tasks",
+ "keineAufgaben": "No tasks are set for this facility.",
+ "offene": "Open incidents ({n})",
+ "keineOffenen": "No open incidents",
+ "bereich": "Values within limits",
+ "teilBereich": "Checked values within limits",
+ "eingetragen": "Values recorded",
+ "ohneAlle": "Values recorded, no limit set",
+ "ungeprueftAlle": "Values not checked, no limits entered",
+ "ungeprueft": "Not checked: {liste}",
+ "ohneGrenze": "No limit set and therefore not assessed: {liste}",
+ "mindestens": "min. {wert}",
+ "hoechstens": "max. {wert}",
+ "feldMind": "{feld} min. {wert}",
+ "feldHoechst": "{kurz} max. {zahl}{e}",
+ "verletzt": {
+  "one": "Limit not met",
+  "other": "{n} limits not met"
+ },
+ "hinweis": "Note on the values",
+ "storniert": "cancelled",
+ "gesperrt": "Facility closed",
+ "nichtGesperrt": "not closed",
+ "faelligBis": "due by {tag}",
+ "heute": "due today",
+ "ueberfaellig": "overdue since {tag}",
+ "fristBis": "Deadline {tag}",
+ "foto": "Photo",
+ "fotos": {
+  "one": "{n} photo",
+  "other": "{n} photos"
+ },
+ "besuch": "Visitors",
+ "messung": "Measurement",
+ "eintrag": "Entry",
+ "KIND": {
+  "becken": "Pool",
+  "wanne": "Whirlpool bath",
+  "sauna": "Sauna",
+  "dampfbad": "Steam room",
+  "teich": "Swimming pond"
+ },
+ "BECKEN": {
+  "schwimmbecken": "Swimming pool",
+  "kinderplanschbecken": "Paddling pool",
+  "warmbecken": "Warm pool (above 32 °C)",
+  "warmsprudelbecken": "Spa pool (over 400 l)",
+  "tauchbecken": "Cold plunge pool",
+  "wat_tret": "Foot bath",
+  "therapiebecken": "Therapy pool",
+  "sonstiges": "Other pool"
+ },
+ "BECKEN_EIGEN": {
+  "warmbecken": "Warm pool",
+  "warmsprudelbecken": "Spa pool (water is treated)"
+ },
+ "LAGE": {
+  "halle": "Indoor pool",
+  "frei": "Outdoor"
+ },
+ "CAT": {
+  "grenzwert": "Limit not met",
+  "technik": "Equipment / dosing fault",
+  "verunreinigung": "Contamination (faeces, vomit, glass)",
+  "unfall": "Accident / first aid",
+  "labor": "Lab result out of range",
+  "hygiene": "Cleaning / hygiene",
+  "other": "Other"
+ },
+ "SEV": {
+  "danger": "Right away",
+  "soon": "Action needed",
+  "watch": "Monitor"
+ },
+ "CAD": {
+  "daily": "Daily",
+  "weekly": "Weekly",
+  "biweekly": "Every 14 days",
+  "monthly": "Monthly",
+  "on_demand": "As needed"
+ },
+ "monate": {
+  "1": "Every month",
+  "12": "Yearly",
+  "one": "Every month",
+  "other": "Every {n} months"
+ },
+ "FELDER": {
+  "clFrei": [
+   "Free chlorine",
+   "free Cl"
+  ],
+  "clGeb": [
+   "Combined chlorine",
+   "comb. Cl"
+  ],
+  "ph": [
+   "pH",
+   "pH"
+  ],
+  "clo2": [
+   "Chlorine dioxide",
+   "ClO₂"
+  ],
+  "redox": [
+   "Redox potential (ORP)",
+   "Redox"
+  ],
+  "tempWasser": [
+   "Water temperature",
+   "Water"
+  ],
+  "gaesteTag": [
+   "Bathers per day",
+   "Bathers"
+  ],
+  "fuellwasserM3": [
+   "Fresh water added",
+   "Fresh water"
+  ],
+  "foerderstromM3h": [
+   "Circulation flow rate",
+   "Circulation flow rate"
+  ],
+  "clFuellung": [
+   "Free chlorine after filling",
+   "Cl filling"
+  ],
+  "clSpuelung": [
+   "Free chlorine in the flush water",
+   "Cl flush"
+  ],
+  "sichttiefeM": [
+   "Water clarity (depth)",
+   "Water clarity (depth)"
+  ],
+  "tempLuft": [
+   "Air temperature",
+   "Air"
+  ],
+  "gaesteImWasser": [
+   "Bathers in the water",
+   "in the water"
+  ],
+  "uvStunden": [
+   "UV: operating hours (meter reading)",
+   "UV h"
+  ],
+  "uvSchaltungen": [
+   "UV: switch-on count (meter reading)",
+   "UV on"
+  ],
+  "uvWm2": [
+   "UV: irradiance at the sensor",
+   "UV W/m²"
+  ],
+  "ozonNachAk": [
+   "Ozone after the activated carbon filter",
+   "O₃ after AC"
+  ]
+ },
+ "BESUCH": {
+  "stark": "many",
+  "mittel": "average",
+  "gering": "few"
+ },
+ "namen": {
+  "Messung zu Beginn (Chlor, pH)": "Opening measurement (chlorine, pH)",
+  "Messung während der Öffnungszeit": "Measurement during opening hours",
+  "Freies Chlor am Ablauf": "Free chlorine at the outlet",
+  "Filterspülung": "Filter backwash",
+  "Beckenboden mit Unterwassersauger reinigen": "Clean the pool floor with an underwater vacuum",
+  "Überlaufrinne prüfen": "Check the overflow channel",
+  "UV-Anlage: Zählerstände und Bestrahlungsstärke": "UV system: meter readings and irradiance",
+  "Aktivkohlefilter: Ozon nach dem Filter": "Activated carbon filter: ozone after the filter",
+  "Becken entleeren, reinigen, desinfizieren": "Empty, clean and disinfect the pool",
+  "Wasserhygienisches Gutachten (Labor)": "Water hygiene report (laboratory)",
+  "Eigenkontrolle freies Chlor (Wanne)": "Self-check of free chlorine (bath)",
+  "Wannenoberfläche reinigen": "Clean the bath surface",
+  "Tageswerte 10 Uhr": "Daily values 10:00",
+  "Tageswerte 15 Uhr": "Daily values 15:00",
+  "Badewasser-Untersuchung (Labor)": "Pool water test (laboratory)",
+  "Nachtrocknung 30 min bei 80 °C": "Drying out for 30 min at 80 °C",
+  "Kontaktflächen reinigen und desinfizieren": "Clean and disinfect contact surfaces",
+  "Funktionsprüfung und Wartung": "Functional test and maintenance",
+  "Duschen, WC, Umkleiden: Böden reinigen und desinfizieren": "Showers, toilets, changing rooms: clean and disinfect floors",
+  "Messung nachmittags": "Afternoon measurement",
+  "Aufbereitungschemikalien festhalten": "Record water treatment chemicals",
+  "Wasserspeicher (Schwallwasserbehälter) reinigen": "Clean the balance tank",
+  "Füllwasser untersuchen (Labor)": "Test the fill water (laboratory)",
+  "Sonstige Aufgabe": "Other task",
+  "Messung zu Betriebsbeginn (Abgleich mit der Anzeige)": "Measurement before opening (compared with the display)",
+  "Messung während des Badebetriebs": "Measurement while bathers are using the pool",
+  "Freies Chlor messen (Tauchbecken)": "Measure free chlorine (plunge pool)",
+  "Überlaufrinne reinigen": "Clean the overflow channel",
+  "Laboruntersuchung (akkreditiertes Labor)": "Laboratory test (accredited laboratory)",
+  "Wanne reinigen und desinfizieren": "Clean and disinfect the bath",
+  "Tägliche Kontrolle: Sichttiefe, Wassertemperatur": "Daily check: water clarity, water temperature",
+  "Sitz- und Liegeflächen reinigen und desinfizieren": "Clean and disinfect seats and loungers",
+  "Barfuß- und Sanitärbereiche reinigen und desinfizieren": "Clean and disinfect barefoot and sanitary areas",
+  "Handmessung (freies Chlor, pH)": "Manual measurement (free chlorine, pH)",
+  "Zweite Handmessung": "Second manual measurement",
+  "Externe Laboranalyse": "External laboratory analysis",
+  "Tägliche Kontrolle: Sichtweite, pH, Wassertemperatur": "Daily check: water clarity, pH, water temperature",
+  "Beckenboden absaugen": "Vacuum the pool floor",
+  "Laboruntersuchung": "Laboratory test",
+  "Duschen, WC, Umkleiden reinigen": "Clean showers, toilets and changing rooms",
+  "Tägliche Messung (nachmittags)": "Daily measurement (afternoon)",
+  "Laboranalyse Legionellen": "Laboratory analysis for Legionella"
+ },
+ "galerie": {
+  "one": "[App note: {n} photo is from the gallery — not taken in the app]",
+  "other": "[App note: {n} photos are from the gallery — not taken in the app]"
+ },
+ "beispiel": {
+  "betrieb": "Hotel Lakeview (demo)",
+  "anlage": "Indoor pool",
+  "lage": "Basement, wellness area",
+  "quelle": "Example from the demo, does not apply to your pool",
+  "notiz": "Repeat measurement after chlorine dosing — within limits again.",
+  "mangel": "Broken glass in the lounger area at the poolside.",
+  "erledigt": "Area closed off, glass removed, floor cleaned. Pool not affected.",
+  "offen": "Dosing checked and readjusted.",
+  "aufgaben": [
+   "Messung zu Beginn (Chlor, pH)",
+   "Filterspülung",
+   "Beckenboden absaugen",
+   "Überlaufrinne reinigen",
+   "Becken entleeren, reinigen, desinfizieren",
+   "Laboruntersuchung"
+  ]
+ }
+}

@@ -1,0 +1,281 @@
+{
+ "keinLink": "Nessun link",
+ "keinLinkText": "Apri il link completo ricevuto nel messaggio.",
+ "weg": "Link non più valido",
+ "unbekannt": "Link sconosciuto",
+ "unbekanntText": "Questo link non esiste. Controlla che sia stato copiato per intero.",
+ "fehler": "Al momento non raggiungibile",
+ "fehlerText": "Impossibile caricare i dati. Riprova più tardi.",
+ "drucken": "Stampa / salva come PDF",
+ "druckIos": "Come PDF: nella finestra di stampa tocca in alto l’icona di condivisione e salva nell’app File.",
+ "druckPdf": "Come PDF: nella finestra di stampa scegli il salvataggio in PDF al posto di una stampante.",
+ "stand": "Aggiornato al: {zeit}",
+ "zuletzt": "ultima volta {tag}",
+ "bis": "fino alle {zeit}",
+ "fristSeit": "Scadenza superata dal {tag}",
+ "gemeldet": "segnalato il {tag}",
+ "vorher": "Prima",
+ "nachher": "Dopo",
+ "fotoGross": "Foto ingrandita",
+ "wegText": "Questo link è stato revocato. Chiedi un nuovo link al gestore.",
+ "pause": "Momentaneamente in pausa",
+ "pauseText": "Questo link è al momento in pausa. Le voci sono salvate, nulla è stato eliminato. Contatta {wer}.",
+ "pauseOhne": "Questo link è al momento in pausa. Le voci sono salvate, nulla è stato eliminato. Contatta il gestore.",
+ "fuss": "Tenuto con {app} · un prodotto Dexware.",
+ "fussSiegel": "Alla ricezione, voci ed eventi vengono sigillati con l’ora del server e un codice di verifica e non si possono più modificare.",
+ "fussBewertung": "Il controllo delle misurazioni è un aiuto dell’app, non una valutazione ufficiale.",
+ "letzte": "Ultima misurazione",
+ "keineMessung": "Nessuna misurazione inserita nel periodo.",
+ "erledigte": "Eventi risolti ({n})",
+ "eintraege90": "Voci degli ultimi 90 giorni",
+ "aeltere": "Mostra voci precedenti ({n})",
+ "grenzeEintraege": "Sono mostrate al massimo le {n} voci più recenti.",
+ "grenzeVorkommnisse": "Sono mostrati al massimo gli ultimi {n} eventi segnalati.",
+ "keineEintraege": "Nessuna voce negli ultimi 90 giorni.",
+ "erledigtAm": "risolto il {tag}",
+ "nochNicht": "non ancora svolta",
+ "demo": "Vista di esempio con dati inventati — così l’autorità vede il link.",
+ "ausserBetrieb": "fuori servizio",
+ "nichtFrisch": "Non è stato possibile aggiornare i dati. Vedi la situazione del {zeit}. Riprova a stampare più tardi.",
+ "regeln": "Regole applicabili",
+ "fotosTeil": "Foto: {da} di {alle} mostrate",
+ "titel": "Registro di esercizio",
+ "nurLesen": "solo lettura",
+ "anlage": "Impianto",
+ "vorkommnis": "Evento",
+ "eigen": "Valori limite indicati dal gestore",
+ "grundlage": "Registrazioni del gestore. Fanno fede le norme locali e le prescrizioni dell’autorità competente, che stabiliscono anche per quanto tempo conservarle.",
+ "grenzen": "Valori limite indicati dal gestore: {liste}",
+ "aufgaben": "Attività",
+ "keineAufgaben": "Per questo impianto non sono definite attività.",
+ "offene": "Eventi aperti ({n})",
+ "keineOffenen": "Nessun evento aperto",
+ "bereich": "Valori nei limiti",
+ "teilBereich": "Valori verificati nei limiti",
+ "eingetragen": "Valori registrati",
+ "ohneAlle": "Valori registrati, nessun valore limite impostato",
+ "ungeprueftAlle": "Valori non verificati, nessun valore limite inserito",
+ "ungeprueft": "Non verificato: {liste}",
+ "ohneGrenze": "Senza valore limite e quindi non valutati: {liste}",
+ "mindestens": "min. {wert}",
+ "hoechstens": "max. {wert}",
+ "feldMind": "{feld} min. {wert}",
+ "feldHoechst": "{kurz} max. {zahl}{e}",
+ "verletzt": {
+  "one": "Valore limite non rispettato",
+  "other": "{n} valori limite non rispettati"
+ },
+ "hinweis": "Nota sui valori",
+ "storniert": "annullato",
+ "gesperrt": "Impianto chiuso",
+ "nichtGesperrt": "non chiuso",
+ "faelligBis": "da fare entro il {tag}",
+ "heute": "da fare oggi",
+ "ueberfaellig": "in ritardo dal {tag}",
+ "fristBis": "Scadenza: {tag}",
+ "foto": "Foto",
+ "fotos": {
+  "one": "{n} foto",
+  "other": "{n} foto"
+ },
+ "besuch": "Affluenza",
+ "messung": "Misurazione",
+ "eintrag": "Voce",
+ "KIND": {
+  "becken": "Vasca",
+  "wanne": "Vasca da bagno idromassaggio",
+  "sauna": "Sauna",
+  "dampfbad": "Bagno di vapore",
+  "teich": "Laghetto balneabile"
+ },
+ "BECKEN": {
+  "schwimmbecken": "Vasca per nuoto",
+  "kinderplanschbecken": "Vasca per bambini",
+  "warmbecken": "Vasca calda (oltre 32 °C)",
+  "warmsprudelbecken": "Vasca idromassaggio collettiva (oltre 400 l)",
+  "tauchbecken": "Vasca fredda",
+  "wat_tret": "Vasca lavapiedi",
+  "therapiebecken": "Vasca per terapia",
+  "sonstiges": "Altra vasca"
+ },
+ "BECKEN_EIGEN": {
+  "warmbecken": "Vasca calda",
+  "warmsprudelbecken": "Vasca idromassaggio collettiva (l’acqua viene trattata)"
+ },
+ "LAGE": {
+  "halle": "Vasca al coperto",
+  "frei": "All’aperto"
+ },
+ "CAT": {
+  "grenzwert": "Valore limite non rispettato",
+  "technik": "Guasto tecnico / dosaggio",
+  "verunreinigung": "Contaminazione (feci, vomito, vetro)",
+  "unfall": "Infortunio / primo soccorso",
+  "labor": "Risultato di laboratorio anomalo",
+  "hygiene": "Pulizia / igiene",
+  "other": "Altro"
+ },
+ "SEV": {
+  "danger": "Subito",
+  "soon": "Intervento necessario",
+  "watch": "Monitorare"
+ },
+ "CAD": {
+  "daily": "Ogni giorno",
+  "weekly": "Ogni settimana",
+  "biweekly": "Ogni 14 giorni",
+  "monthly": "Mensile",
+  "on_demand": "Al bisogno"
+ },
+ "monate": {
+  "1": "Ogni mese",
+  "12": "Annuale",
+  "one": "Ogni mese",
+  "other": "Ogni {n} mesi"
+ },
+ "FELDER": {
+  "clFrei": [
+   "Cloro attivo libero",
+   "Cl libero"
+  ],
+  "clGeb": [
+   "Cloro attivo combinato",
+   "Cl comb."
+  ],
+  "ph": [
+   "pH",
+   "pH"
+  ],
+  "clo2": [
+   "Biossido di cloro",
+   "ClO₂"
+  ],
+  "redox": [
+   "Potenziale redox",
+   "Redox"
+  ],
+  "tempWasser": [
+   "Temperatura dell’acqua",
+   "Acqua"
+  ],
+  "gaesteTag": [
+   "Bagnanti al giorno",
+   "Bagnanti"
+  ],
+  "fuellwasserM3": [
+   "Acqua di reintegro",
+   "Reintegro"
+  ],
+  "foerderstromM3h": [
+   "Portata di ricircolo",
+   "Portata di ricircolo"
+  ],
+  "clFuellung": [
+   "Cloro attivo libero dopo il riempimento",
+   "Cl riemp."
+  ],
+  "clSpuelung": [
+   "Cloro attivo libero nell’acqua di risciacquo",
+   "Cl risciacquo"
+  ],
+  "sichttiefeM": [
+   "Trasparenza (profondità)",
+   "Trasparenza (profondità)"
+  ],
+  "tempLuft": [
+   "Temperatura dell’aria",
+   "Aria"
+  ],
+  "gaesteImWasser": [
+   "Bagnanti in acqua",
+   "in acqua"
+  ],
+  "uvStunden": [
+   "UV: ore di esercizio (lettura contatore)",
+   "UV h"
+  ],
+  "uvSchaltungen": [
+   "UV: numero di accensioni (lettura contatore)",
+   "UV acc."
+  ],
+  "uvWm2": [
+   "UV: irradianza al sensore",
+   "UV W/m²"
+  ],
+  "ozonNachAk": [
+   "Ozono dopo il filtro a carbone attivo",
+   "O₃ dopo CA"
+  ]
+ },
+ "BESUCH": {
+  "stark": "alta",
+  "mittel": "media",
+  "gering": "bassa"
+ },
+ "namen": {
+  "Messung zu Beginn (Chlor, pH)": "Misurazione all’apertura (cloro, pH)",
+  "Messung während der Öffnungszeit": "Misurazione durante l’apertura",
+  "Freies Chlor am Ablauf": "Cloro attivo libero allo scarico",
+  "Filterspülung": "Controlavaggio del filtro",
+  "Beckenboden mit Unterwassersauger reinigen": "Pulire il fondo della vasca con un aspiratore subacqueo",
+  "Überlaufrinne prüfen": "Controllare la canaletta di sfioro",
+  "UV-Anlage: Zählerstände und Bestrahlungsstärke": "Impianto UV: letture dei contatori e irradianza",
+  "Aktivkohlefilter: Ozon nach dem Filter": "Filtro a carbone attivo: ozono dopo il filtro",
+  "Becken entleeren, reinigen, desinfizieren": "Svuotare, pulire e disinfettare la vasca",
+  "Wasserhygienisches Gutachten (Labor)": "Perizia sull’igiene dell’acqua (laboratorio)",
+  "Eigenkontrolle freies Chlor (Wanne)": "Autocontrollo del cloro attivo libero (vasca)",
+  "Wannenoberfläche reinigen": "Pulire la superficie della vasca",
+  "Tageswerte 10 Uhr": "Valori giornalieri ore 10",
+  "Tageswerte 15 Uhr": "Valori giornalieri ore 15",
+  "Badewasser-Untersuchung (Labor)": "Analisi dell’acqua di balneazione (laboratorio)",
+  "Nachtrocknung 30 min bei 80 °C": "Asciugatura 30 min a 80 °C",
+  "Kontaktflächen reinigen und desinfizieren": "Pulire e disinfettare le superfici di contatto",
+  "Funktionsprüfung und Wartung": "Prova di funzionamento e manutenzione",
+  "Duschen, WC, Umkleiden: Böden reinigen und desinfizieren": "Docce, bagni, spogliatoi: pulire e disinfettare i pavimenti",
+  "Messung nachmittags": "Misurazione pomeridiana",
+  "Aufbereitungschemikalien festhalten": "Annotare i prodotti per il trattamento dell’acqua",
+  "Wasserspeicher (Schwallwasserbehälter) reinigen": "Pulire la vasca di compenso",
+  "Füllwasser untersuchen (Labor)": "Analizzare l’acqua di riempimento (laboratorio)",
+  "Sonstige Aufgabe": "Altra attività",
+  "Messung zu Betriebsbeginn (Abgleich mit der Anzeige)": "Misurazione all’apertura (confronto con il display)",
+  "Messung während des Badebetriebs": "Misurazione durante la balneazione",
+  "Freies Chlor messen (Tauchbecken)": "Misurare il cloro attivo libero (vasca fredda)",
+  "Überlaufrinne reinigen": "Pulire la canaletta di sfioro",
+  "Laboruntersuchung (akkreditiertes Labor)": "Analisi di laboratorio (laboratorio accreditato)",
+  "Wanne reinigen und desinfizieren": "Pulire e disinfettare la vasca",
+  "Tägliche Kontrolle: Sichttiefe, Wassertemperatur": "Controllo quotidiano: trasparenza, temperatura dell’acqua",
+  "Sitz- und Liegeflächen reinigen und desinfizieren": "Pulire e disinfettare sedute e lettini",
+  "Barfuß- und Sanitärbereiche reinigen und desinfizieren": "Pulire e disinfettare le zone a piedi nudi e i servizi",
+  "Handmessung (freies Chlor, pH)": "Misurazione manuale (cloro attivo libero, pH)",
+  "Zweite Handmessung": "Seconda misurazione manuale",
+  "Externe Laboranalyse": "Analisi di laboratorio esterna",
+  "Tägliche Kontrolle: Sichtweite, pH, Wassertemperatur": "Controllo quotidiano: trasparenza, pH, temperatura dell’acqua",
+  "Beckenboden absaugen": "Aspirare il fondo della vasca",
+  "Laboruntersuchung": "Analisi di laboratorio",
+  "Duschen, WC, Umkleiden reinigen": "Pulire docce, bagni e spogliatoi",
+  "Tägliche Messung (nachmittags)": "Misurazione quotidiana (pomeriggio)",
+  "Laboranalyse Legionellen": "Analisi di laboratorio per la legionella"
+ },
+ "galerie": {
+  "one": "[Nota dell’app: {n} foto proviene dalla galleria — non scattata nell’app]",
+  "other": "[Nota dell’app: {n} foto provengono dalla galleria — non scattate nell’app]"
+ },
+ "beispiel": {
+  "betrieb": "Hotel Vista Lago (demo)",
+  "anlage": "Piscina coperta",
+  "lage": "Seminterrato, area benessere",
+  "quelle": "Esempio della demo, non vale per la tua vasca",
+  "notiz": "Nuova misurazione dopo il dosaggio del cloro — di nuovo nei limiti.",
+  "mangel": "Vetri rotti nella zona lettini a bordo vasca.",
+  "erledigt": "Zona chiusa, vetri rimossi, pavimento pulito. Vasca non interessata.",
+  "offen": "Dosaggio controllato e regolato.",
+  "aufgaben": [
+   "Messung zu Beginn (Chlor, pH)",
+   "Filterspülung",
+   "Beckenboden absaugen",
+   "Überlaufrinne reinigen",
+   "Becken entleeren, reinigen, desinfizieren",
+   "Laboruntersuchung"
+  ]
+ }
+}

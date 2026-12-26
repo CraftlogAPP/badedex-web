@@ -1,0 +1,281 @@
+{
+ "keinLink": "Nincs link",
+ "keinLinkText": "Kérjük, nyisd meg az üzenetben kapott teljes linket.",
+ "weg": "A link már nem érvényes",
+ "unbekannt": "Ismeretlen link",
+ "unbekanntText": "Ilyen link nem létezik. Ellenőrizd, hogy a teljes linket másoltad-e ki.",
+ "fehler": "Jelenleg nem elérhető",
+ "fehlerText": "Az adatokat nem sikerült betölteni. Próbáld újra később.",
+ "drucken": "Nyomtatás / mentés PDF-ként",
+ "druckIos": "PDF-ként: a nyomtatási ablakban koppints felül a megosztás ikonra, és mentsd a Fájlok appba.",
+ "druckPdf": "PDF-ként: a nyomtatási ablakban nyomtató helyett válaszd a PDF-be mentést.",
+ "stand": "Állapot ekkor: {zeit}",
+ "zuletzt": "utoljára {tag}",
+ "bis": "eddig: {zeit}",
+ "fristSeit": "Határidő túllépve, {tag} óta",
+ "gemeldet": "bejelentve: {tag}",
+ "vorher": "Javítás előtt",
+ "nachher": "Javítás után",
+ "fotoGross": "Nagy fotó",
+ "wegText": "Ezt a linket visszavonták. Kérj új linket az üzemeltetőtől.",
+ "pause": "Jelenleg szünetel",
+ "pauseText": "Ez a link jelenleg szünetel. A bejegyzések mentve vannak, semmi sem törlődött. Kapcsolat: {wer}.",
+ "pauseOhne": "Ez a link jelenleg szünetel. A bejegyzések mentve vannak, semmi sem törlődött. Fordulj az üzemeltetőhöz.",
+ "fuss": "Vezetve ezzel: {app} · a Dexware terméke.",
+ "fussSiegel": "A bejegyzéseket és az eseményeket beérkezéskor a szerver ideje és egy ellenőrző kód zárja le, utólag nem módosíthatók.",
+ "fussBewertung": "A mért értékek ellenőrzése az alkalmazás segítsége, nem hatósági értékelés.",
+ "letzte": "Utolsó mérés",
+ "keineMessung": "Ebben az időszakban még nem írtak be mérést.",
+ "erledigte": "Elintézett események ({n})",
+ "eintraege90": "Az elmúlt 90 nap bejegyzései",
+ "aeltere": "Régebbi bejegyzések megjelenítése ({n})",
+ "grenzeEintraege": "Legfeljebb a {n} legújabb bejegyzés látható.",
+ "grenzeVorkommnisse": "Legfeljebb a {n} legutóbb jelentett esemény látható.",
+ "keineEintraege": "Az elmúlt 90 napban nem volt bejegyzés.",
+ "erledigtAm": "elintézve: {tag}",
+ "nochNicht": "még nem készült el",
+ "demo": "Mintanézet kitalált adatokkal – így látja a linket a hatóság.",
+ "ausserBetrieb": "üzemen kívül",
+ "nichtFrisch": "Az adatokat most nem sikerült frissíteni. A látható állapot: {zeit}. Próbáld később újra kinyomtatni.",
+ "regeln": "Érvényes szabályok",
+ "fotosTeil": "Fotók: {alle} közül {da} látható",
+ "titel": "Üzemnapló",
+ "nurLesen": "csak olvasás",
+ "anlage": "Létesítmény",
+ "vorkommnis": "Esemény",
+ "eigen": "Határértékek az üzemeltető adatai szerint",
+ "grundlage": "Az üzemeltető feljegyzései. A helyi előírások és az illetékes hatóság követelményei az irányadók. Ezek határozzák meg azt is, meddig kell megőrizni a feljegyzéseket.",
+ "grenzen": "Az üzemeltető által megadott határértékek: {liste}",
+ "aufgaben": "Feladatok",
+ "keineAufgaben": "Ehhez a létesítményhez nincs feladat megadva.",
+ "offene": "Nyitott események ({n})",
+ "keineOffenen": "Nincs nyitott esemény",
+ "bereich": "Az értékek határértéken belül vannak",
+ "teilBereich": "Az ellenőrzött értékek határértéken belül vannak",
+ "eingetragen": "Értékek rögzítve",
+ "ohneAlle": "Értékek rögzítve, nincs megadva határérték",
+ "ungeprueftAlle": "Az értékek nem ellenőrzöttek, nincs megadva határérték",
+ "ungeprueft": "Nem ellenőrzött: {liste}",
+ "ohneGrenze": "Határérték nélkül, ezért nem értékelt: {liste}",
+ "mindestens": "min. {wert}",
+ "hoechstens": "max. {wert}",
+ "feldMind": "{feld} min. {wert}",
+ "feldHoechst": "{kurz} max. {zahl}{e}",
+ "verletzt": {
+  "one": "A határérték nem teljesül",
+  "other": "{n} határérték nem teljesül"
+ },
+ "hinweis": "Megjegyzés az értékekhez",
+ "storniert": "sztornózva",
+ "gesperrt": "Létesítmény lezárva",
+ "nichtGesperrt": "nincs lezárva",
+ "faelligBis": "esedékes legkésőbb {tag}",
+ "heute": "ma esedékes",
+ "ueberfaellig": "{tag} óta lejárt",
+ "fristBis": "Határidő: {tag}",
+ "foto": "Fotó",
+ "fotos": {
+  "one": "{n} fotó",
+  "other": "{n} fotó"
+ },
+ "besuch": "Látogatottság",
+ "messung": "Mérés",
+ "eintrag": "Bejegyzés",
+ "KIND": {
+  "becken": "Medence",
+  "wanne": "Masszázskád",
+  "sauna": "Szauna",
+  "dampfbad": "Gőzkamra",
+  "teich": "Fürdőtó"
+ },
+ "BECKEN": {
+  "schwimmbecken": "Úszómedence",
+  "kinderplanschbecken": "Gyermekmedence",
+  "warmbecken": "Melegvizes medence (32 °C felett)",
+  "warmsprudelbecken": "Pezsgőmedence (400 l felett)",
+  "tauchbecken": "Merülőmedence",
+  "wat_tret": "Lábmosó medence",
+  "therapiebecken": "Terápiás medence",
+  "sonstiges": "Más medence"
+ },
+ "BECKEN_EIGEN": {
+  "warmbecken": "Melegvizes medence",
+  "warmsprudelbecken": "Pezsgőfürdő (a vizet kezelik)"
+ },
+ "LAGE": {
+  "halle": "Fedett medence",
+  "frei": "Szabadtéri"
+ },
+ "CAT": {
+  "grenzwert": "A határérték nem teljesül",
+  "technik": "Műszaki / adagolási hiba",
+  "verunreinigung": "Szennyeződés (széklet, hányás, üveg)",
+  "unfall": "Baleset / elsősegély",
+  "labor": "Rendellenes laboreredmény",
+  "hygiene": "Tisztaság / higiénia",
+  "other": "Egyéb"
+ },
+ "SEV": {
+  "danger": "Azonnal",
+  "soon": "Intézkedés szükséges",
+  "watch": "Figyelendő"
+ },
+ "CAD": {
+  "daily": "Naponta",
+  "weekly": "Hetente",
+  "biweekly": "Kéthetente",
+  "monthly": "Havonta",
+  "on_demand": "Szükség szerint"
+ },
+ "monate": {
+  "1": "Havonta",
+  "12": "Évente",
+  "one": "Havonta",
+  "other": "{n} havonta"
+ },
+ "FELDER": {
+  "clFrei": [
+   "Szabad aktív klór",
+   "szabad Cl"
+  ],
+  "clGeb": [
+   "Kötött aktív klór",
+   "kötött Cl"
+  ],
+  "ph": [
+   "pH",
+   "pH"
+  ],
+  "clo2": [
+   "Klór-dioxid",
+   "ClO₂"
+  ],
+  "redox": [
+   "Redoxpotenciál",
+   "Redox"
+  ],
+  "tempWasser": [
+   "Vízhőmérséklet",
+   "Víz"
+  ],
+  "gaesteTag": [
+   "Fürdőzők száma naponta",
+   "Fürdőzők"
+  ],
+  "fuellwasserM3": [
+   "Pótvíz",
+   "Pótvíz"
+  ],
+  "foerderstromM3h": [
+   "Forgatási teljesítmény",
+   "Forgatási teljesítmény"
+  ],
+  "clFuellung": [
+   "Szabad aktív klór töltés után",
+   "Cl töltés"
+  ],
+  "clSpuelung": [
+   "Szabad aktív klór az öblítővízben",
+   "Cl öblítés"
+  ],
+  "sichttiefeM": [
+   "Átlátszóság (mélység)",
+   "Átlátszóság (mélység)"
+  ],
+  "tempLuft": [
+   "Léghőmérséklet",
+   "Levegő"
+  ],
+  "gaesteImWasser": [
+   "Fürdőzők a vízben",
+   "a vízben"
+  ],
+  "uvStunden": [
+   "UV: üzemórák (számlálóállás)",
+   "UV h"
+  ],
+  "uvSchaltungen": [
+   "UV: bekapcsolások száma (számlálóállás)",
+   "UV bek."
+  ],
+  "uvWm2": [
+   "UV: besugárzás erőssége az érzékelőnél",
+   "UV W/m²"
+  ],
+  "ozonNachAk": [
+   "Ózon az aktívszén-szűrő után",
+   "O₃ AC után"
+  ]
+ },
+ "BESUCH": {
+  "stark": "nagy",
+  "mittel": "közepes",
+  "gering": "kicsi"
+ },
+ "namen": {
+  "Messung zu Beginn (Chlor, pH)": "Mérés nyitás előtt (klór, pH)",
+  "Messung während der Öffnungszeit": "Mérés nyitvatartás alatt",
+  "Freies Chlor am Ablauf": "Szabad aktív klór a lefolyónál",
+  "Filterspülung": "Szűrő-visszaöblítés",
+  "Beckenboden mit Unterwassersauger reinigen": "A medencefenék tisztítása víz alatti porszívóval",
+  "Überlaufrinne prüfen": "A túlfolyóvályú ellenőrzése",
+  "UV-Anlage: Zählerstände und Bestrahlungsstärke": "UV-berendezés: számlálóállások és besugárzás erőssége",
+  "Aktivkohlefilter: Ozon nach dem Filter": "Aktívszén-szűrő: ózon a szűrő után",
+  "Becken entleeren, reinigen, desinfizieren": "Medence leeresztése, tisztítása és fertőtlenítése",
+  "Wasserhygienisches Gutachten (Labor)": "Szakvélemény a víz higiéniájáról (labor)",
+  "Eigenkontrolle freies Chlor (Wanne)": "A szabad aktív klór önellenőrzése (kád)",
+  "Wannenoberfläche reinigen": "A kád felületének tisztítása",
+  "Tageswerte 10 Uhr": "Napi értékek 10 óra",
+  "Tageswerte 15 Uhr": "Napi értékek 15 óra",
+  "Badewasser-Untersuchung (Labor)": "A fürdővíz vizsgálata (labor)",
+  "Nachtrocknung 30 min bei 80 °C": "Utószárítás 30 perc 80 °C-on",
+  "Kontaktflächen reinigen und desinfizieren": "Érintett felületek tisztítása és fertőtlenítése",
+  "Funktionsprüfung und Wartung": "Működési próba és karbantartás",
+  "Duschen, WC, Umkleiden: Böden reinigen und desinfizieren": "Zuhanyzók, WC-k, öltözők: padló tisztítása és fertőtlenítése",
+  "Messung nachmittags": "Délutáni mérés",
+  "Aufbereitungschemikalien festhalten": "Vízkezelő vegyszerek rögzítése",
+  "Wasserspeicher (Schwallwasserbehälter) reinigen": "A kiegyenlítő tartály tisztítása",
+  "Füllwasser untersuchen (Labor)": "A töltővíz vizsgálata (labor)",
+  "Sonstige Aufgabe": "Más feladat",
+  "Messung zu Betriebsbeginn (Abgleich mit der Anzeige)": "Mérés nyitás előtt (összevetés a kijelzővel)",
+  "Messung während des Badebetriebs": "Mérés fürdőidő alatt",
+  "Freies Chlor messen (Tauchbecken)": "Szabad aktív klór mérése (merülőmedence)",
+  "Überlaufrinne reinigen": "Túlfolyóvályú tisztítása",
+  "Laboruntersuchung (akkreditiertes Labor)": "Laborvizsgálat (akkreditált labor)",
+  "Wanne reinigen und desinfizieren": "A kád tisztítása és fertőtlenítése",
+  "Tägliche Kontrolle: Sichttiefe, Wassertemperatur": "Napi ellenőrzés: átlátszóság, vízhőmérséklet",
+  "Sitz- und Liegeflächen reinigen und desinfizieren": "Ülő- és fekvőfelületek tisztítása és fertőtlenítése",
+  "Barfuß- und Sanitärbereiche reinigen und desinfizieren": "Mezítlábas és vizesblokki területek tisztítása és fertőtlenítése",
+  "Handmessung (freies Chlor, pH)": "Kézi mérés (szabad aktív klór, pH)",
+  "Zweite Handmessung": "Második kézi mérés",
+  "Externe Laboranalyse": "Külső laborvizsgálat",
+  "Tägliche Kontrolle: Sichtweite, pH, Wassertemperatur": "Napi ellenőrzés: átlátszóság, pH, vízhőmérséklet",
+  "Beckenboden absaugen": "A medencefenék porszívózása",
+  "Laboruntersuchung": "Laborvizsgálat",
+  "Duschen, WC, Umkleiden reinigen": "Zuhanyzók, mosdók, öltözők takarítása",
+  "Tägliche Messung (nachmittags)": "Napi mérés (délután)",
+  "Laboranalyse Legionellen": "Laborvizsgálat legionellára"
+ },
+ "galerie": {
+  "one": "[Az app megjegyzése: {n} fotó a galériából származik — nem az appban készült]",
+  "other": "[Az app megjegyzése: {n} fotó a galériából származik — nem az appban készült]"
+ },
+ "beispiel": {
+  "betrieb": "Tópart Hotel (demó)",
+  "anlage": "Fedett uszoda",
+  "lage": "Alagsor, wellnessrészleg",
+  "quelle": "Példa a demóból, a te medencédre nem érvényes",
+  "notiz": "Ismételt mérés klóradagolás után — újra a határokon belül.",
+  "mangel": "Üvegcserepek a medence szélén, a napozóágyaknál.",
+  "erledigt": "Terület lezárva, cserepek eltávolítva, padló megtisztítva. A medencét nem érintette.",
+  "offen": "Adagolás ellenőrizve és beállítva.",
+  "aufgaben": [
+   "Messung zu Beginn (Chlor, pH)",
+   "Filterspülung",
+   "Beckenboden absaugen",
+   "Überlaufrinne reinigen",
+   "Becken entleeren, reinigen, desinfizieren",
+   "Laboruntersuchung"
+  ]
+ }
+}

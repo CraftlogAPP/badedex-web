@@ -1,0 +1,281 @@
+{
+ "keinLink": "Ei linkkiä",
+ "keinLinkText": "Avaa viestissä oleva linkki kokonaan.",
+ "weg": "Linkki ei ole enää voimassa",
+ "unbekannt": "Tuntematon linkki",
+ "unbekanntText": "Tällaista linkkiä ei ole. Tarkista, että se on kopioitu kokonaan.",
+ "fehler": "Ei juuri nyt saatavilla",
+ "fehlerText": "Tietoja ei voitu ladata. Yritä myöhemmin uudelleen.",
+ "drucken": "Tulosta / tallenna PDF-tiedostona",
+ "druckIos": "PDF-tiedostona: napauta tulostusikkunan yläreunassa jakokuvaketta ja tallenna Tiedostot-appiin.",
+ "druckPdf": "PDF-tiedostona: valitse tulostusikkunassa tulostimen sijaan tallennus PDF-muotoon.",
+ "stand": "Tilanne: {zeit}",
+ "zuletzt": "viimeksi {tag}",
+ "bis": "{zeit} asti",
+ "fristSeit": "Määräaika umpeutunut {tag}",
+ "gemeldet": "ilmoitettu {tag}",
+ "vorher": "Ennen korjausta",
+ "nachher": "Korjauksen jälkeen",
+ "fotoGross": "Suuri kuva",
+ "wegText": "Tämä linkki on mitätöity. Pyydä uusi linkki ylläpitäjältä.",
+ "pause": "Nyt tauolla",
+ "pauseText": "Tämä linkki on tällä hetkellä tauolla. Merkinnät on tallennettu, mitään ei ole poistettu. Ota yhteyttä: {wer}.",
+ "pauseOhne": "Tämä linkki on tällä hetkellä tauolla. Merkinnät on tallennettu, mitään ei ole poistettu. Ota yhteyttä ylläpitäjään.",
+ "fuss": "Pidetty sovelluksella {app} · Dexwaren tuote.",
+ "fussSiegel": "Merkinnät ja poikkeamat sinetöidään vastaanotettaessa palvelimen ajalla ja tarkistuskoodilla, eikä niitä voi muuttaa jälkikäteen.",
+ "fussBewertung": "Mittausarvojen tarkistus on sovelluksen apuväline, ei viranomaisen arvio.",
+ "letzte": "Viimeisin mittaus",
+ "keineMessung": "Tällä ajalla ei ole vielä kirjattu mittausta.",
+ "erledigte": "Hoidetut poikkeamat ({n})",
+ "eintraege90": "Viimeisten 90 päivän merkinnät",
+ "aeltere": "Näytä vanhempia merkintöjä ({n})",
+ "grenzeEintraege": "Näytetään enintään {n} uusinta merkintää.",
+ "grenzeVorkommnisse": "Näytetään enintään {n} viimeksi ilmoitettua poikkeamaa.",
+ "keineEintraege": "Ei merkintöjä viimeisten 90 päivän aikana.",
+ "erledigtAm": "hoidettu {tag}",
+ "nochNicht": "ei vielä tehty",
+ "demo": "Esimerkkinäkymä keksityillä tiedoilla — näin viranomainen näkee linkin.",
+ "ausserBetrieb": "pois käytöstä",
+ "nichtFrisch": "Tietoja ei voitu nyt päivittää. Näet tilanteen {zeit}. Yritä tulostaa myöhemmin uudelleen.",
+ "regeln": "Voimassa olevat säännöt",
+ "fotosTeil": "Kuvat: näytetään {da}/{alle}",
+ "titel": "Käyttöpäiväkirja",
+ "nurLesen": "vain luku",
+ "anlage": "Kohde",
+ "vorkommnis": "Poikkeama",
+ "eigen": "Ylläpitäjän ilmoittamat raja-arvot",
+ "grundlage": "Ylläpitäjän kirjanpito. Ratkaisevia ovat paikalliset määräykset ja toimivaltaisen viranomaisen vaatimukset. Ne määräävät myös, kuinka kauan merkinnät on säilytettävä.",
+ "grenzen": "Ylläpitäjän ilmoittamat raja-arvot: {liste}",
+ "aufgaben": "Tehtävät",
+ "keineAufgaben": "Tälle kohteelle ei ole määritetty tehtäviä.",
+ "offene": "Avoimet poikkeamat ({n})",
+ "keineOffenen": "Ei avoimia poikkeamia",
+ "bereich": "Arvot rajoissa",
+ "teilBereich": "Tarkistetut arvot rajoissa",
+ "eingetragen": "Arvot kirjattu",
+ "ohneAlle": "Arvot kirjattu, raja-arvoa ei ole asetettu",
+ "ungeprueftAlle": "Arvoja ei ole tarkistettu, raja-arvoja ei ole syötetty",
+ "ungeprueft": "Ei tarkistettu: {liste}",
+ "ohneGrenze": "Ilman raja-arvoa ja siksi arvioimatta: {liste}",
+ "mindestens": "min. {wert}",
+ "hoechstens": "maks. {wert}",
+ "feldMind": "{feld} min. {wert}",
+ "feldHoechst": "{kurz} maks. {zahl}{e}",
+ "verletzt": {
+  "one": "Raja-arvo ei täyty",
+  "other": "{n} raja-arvoa ei täyty"
+ },
+ "hinweis": "Huomautus arvoihin",
+ "storniert": "mitätöity",
+ "gesperrt": "Kohde suljettu",
+ "nichtGesperrt": "ei suljettu",
+ "faelligBis": "viimeistään {tag}",
+ "heute": "tänään",
+ "ueberfaellig": "myöhässä {tag} alkaen",
+ "fristBis": "Määräaika {tag}",
+ "foto": "Kuva",
+ "fotos": {
+  "one": "{n} valokuva",
+  "other": "{n} valokuvaa"
+ },
+ "besuch": "Kävijöitä",
+ "messung": "Mittaus",
+ "eintrag": "Merkintä",
+ "KIND": {
+  "becken": "Allas",
+  "wanne": "Poreamme",
+  "sauna": "Sauna",
+  "dampfbad": "Höyrysauna",
+  "teich": "Uimalampi"
+ },
+ "BECKEN": {
+  "schwimmbecken": "Uima-allas",
+  "kinderplanschbecken": "Lastenallas",
+  "warmbecken": "Lämminvesiallas (yli 32 °C)",
+  "warmsprudelbecken": "Poreallas (yli 400 l)",
+  "tauchbecken": "Kylmäallas",
+  "wat_tret": "Jalka-allas",
+  "therapiebecken": "Terapia-allas",
+  "sonstiges": "Muu allas"
+ },
+ "BECKEN_EIGEN": {
+  "warmbecken": "Lämminvesiallas",
+  "warmsprudelbecken": "Poreallas (vesi käsitellään)"
+ },
+ "LAGE": {
+  "halle": "Sisäallas",
+  "frei": "Ulkona"
+ },
+ "CAT": {
+  "grenzwert": "Raja-arvo ei täyty",
+  "technik": "Häiriö tekniikassa / annostelussa",
+  "verunreinigung": "Likaantuminen (uloste, oksennus, lasi)",
+  "unfall": "Tapaturma / ensiapu",
+  "labor": "Poikkeava laboratoriotulos",
+  "hygiene": "Siisteys / hygienia",
+  "other": "Muu"
+ },
+ "SEV": {
+  "danger": "Heti",
+  "soon": "Vaatii toimenpiteen",
+  "watch": "Seurattava"
+ },
+ "CAD": {
+  "daily": "Päivittäin",
+  "weekly": "Viikoittain",
+  "biweekly": "Joka toinen viikko",
+  "monthly": "Kuukausittain",
+  "on_demand": "Tarpeen mukaan"
+ },
+ "monate": {
+  "1": "Joka kuukausi",
+  "12": "Vuosittain",
+  "one": "Joka kuukausi",
+  "other": "{n} kuukauden välein"
+ },
+ "FELDER": {
+  "clFrei": [
+   "Vapaa kloori",
+   "vapaa Cl"
+  ],
+  "clGeb": [
+   "Sidottu kloori",
+   "sid. Cl"
+  ],
+  "ph": [
+   "pH",
+   "pH"
+  ],
+  "clo2": [
+   "Klooridioksidi",
+   "ClO₂"
+  ],
+  "redox": [
+   "Redox-potentiaali",
+   "Redox"
+  ],
+  "tempWasser": [
+   "Veden lämpötila",
+   "Vesi"
+  ],
+  "gaesteTag": [
+   "Kävijöitä päivässä",
+   "Kävijät"
+  ],
+  "fuellwasserM3": [
+   "Korvausvesi",
+   "Korvausvesi"
+  ],
+  "foerderstromM3h": [
+   "Kiertoveden virtaama",
+   "Kiertoveden virtaama"
+  ],
+  "clFuellung": [
+   "Vapaa kloori täytön jälkeen",
+   "Cl täyttö"
+  ],
+  "clSpuelung": [
+   "Vapaa kloori huuhteluvedessä",
+   "Cl huuhtelu"
+  ],
+  "sichttiefeM": [
+   "Näkösyvyys",
+   "Näkösyvyys"
+  ],
+  "tempLuft": [
+   "Ilman lämpötila",
+   "Ilma"
+  ],
+  "gaesteImWasser": [
+   "Henkilöitä vedessä",
+   "vedessä"
+  ],
+  "uvStunden": [
+   "UV: käyttötunnit (lukema)",
+   "UV h"
+  ],
+  "uvSchaltungen": [
+   "UV: käynnistyskerrat (lukema)",
+   "UV käynn."
+  ],
+  "uvWm2": [
+   "UV: säteilyn voimakkuus anturilla",
+   "UV W/m²"
+  ],
+  "ozonNachAk": [
+   "Otsoni aktiivihiilisuodattimen jälkeen",
+   "O₃ AH:n jälkeen"
+  ]
+ },
+ "BESUCH": {
+  "stark": "paljon",
+  "mittel": "keskimäärin",
+  "gering": "vähän"
+ },
+ "namen": {
+  "Messung zu Beginn (Chlor, pH)": "Mittaus ennen avaamista (kloori, pH)",
+  "Messung während der Öffnungszeit": "Mittaus aukioloaikana",
+  "Freies Chlor am Ablauf": "Vapaa kloori poistossa",
+  "Filterspülung": "Suodattimen vastavirtahuuhtelu",
+  "Beckenboden mit Unterwassersauger reinigen": "Puhdista altaan pohja vedenalaisella imurilla",
+  "Überlaufrinne prüfen": "Tarkista ylivuotokouru",
+  "UV-Anlage: Zählerstände und Bestrahlungsstärke": "UV-laite: laskurilukemat ja säteilyn voimakkuus",
+  "Aktivkohlefilter: Ozon nach dem Filter": "Aktiivihiilisuodatin: otsoni suodattimen jälkeen",
+  "Becken entleeren, reinigen, desinfizieren": "Tyhjennä, puhdista ja desinfioi allas",
+  "Wasserhygienisches Gutachten (Labor)": "Lausunto veden hygieniasta (laboratorio)",
+  "Eigenkontrolle freies Chlor (Wanne)": "Vapaan kloorin omavalvonta (amme)",
+  "Wannenoberfläche reinigen": "Puhdista ammeen pinnat",
+  "Tageswerte 10 Uhr": "Päiväarvot klo 10",
+  "Tageswerte 15 Uhr": "Päiväarvot klo 15",
+  "Badewasser-Untersuchung (Labor)": "Uimaveden tutkimus (laboratorio)",
+  "Nachtrocknung 30 min bei 80 °C": "Jälkikuivaus 30 min 80 °C:ssa",
+  "Kontaktflächen reinigen und desinfizieren": "Puhdista ja desinfioi kosketuspinnat",
+  "Funktionsprüfung und Wartung": "Toimintakoe ja huolto",
+  "Duschen, WC, Umkleiden: Böden reinigen und desinfizieren": "Suihkut, WC:t, pukuhuoneet: puhdista ja desinfioi lattiat",
+  "Messung nachmittags": "Mittaus iltapäivällä",
+  "Aufbereitungschemikalien festhalten": "Kirjaa vedenkäsittelyaineet",
+  "Wasserspeicher (Schwallwasserbehälter) reinigen": "Puhdista tasaussäiliö",
+  "Füllwasser untersuchen (Labor)": "Täyttöveden tutkimus (laboratorio)",
+  "Sonstige Aufgabe": "Muu tehtävä",
+  "Messung zu Betriebsbeginn (Abgleich mit der Anzeige)": "Mittaus ennen avaamista (vertailu näyttöön)",
+  "Messung während des Badebetriebs": "Mittaus uinnin aikana",
+  "Freies Chlor messen (Tauchbecken)": "Vapaan kloorin mittaus (kylmäallas)",
+  "Überlaufrinne reinigen": "Puhdista ylivuotokouru",
+  "Laboruntersuchung (akkreditiertes Labor)": "Laboratoriotutkimus (akkreditoitu laboratorio)",
+  "Wanne reinigen und desinfizieren": "Puhdista ja desinfioi amme",
+  "Tägliche Kontrolle: Sichttiefe, Wassertemperatur": "Päivittäinen tarkistus: näkösyvyys, veden lämpötila",
+  "Sitz- und Liegeflächen reinigen und desinfizieren": "Puhdista ja desinfioi istuin- ja makuupinnat",
+  "Barfuß- und Sanitärbereiche reinigen und desinfizieren": "Puhdista ja desinfioi paljasjalka- ja saniteettitilat",
+  "Handmessung (freies Chlor, pH)": "Käsin tehty mittaus (vapaa kloori, pH)",
+  "Zweite Handmessung": "Toinen käsin tehty mittaus",
+  "Externe Laboranalyse": "Ulkopuolinen laboratoriotutkimus",
+  "Tägliche Kontrolle: Sichtweite, pH, Wassertemperatur": "Päivittäinen tarkistus: näkösyvyys, pH, veden lämpötila",
+  "Beckenboden absaugen": "Imuroi altaan pohja",
+  "Laboruntersuchung": "Laboratoriotutkimus",
+  "Duschen, WC, Umkleiden reinigen": "Siivoa suihkut, WC:t ja pukuhuoneet",
+  "Tägliche Messung (nachmittags)": "Päivittäinen mittaus (iltapäivä)",
+  "Laboranalyse Legionellen": "Laboratoriotutkimus: legionella"
+ },
+ "galerie": {
+  "one": "[Sovelluksen huomautus: {n} kuva on galleriasta — ei otettu sovelluksessa]",
+  "other": "[Sovelluksen huomautus: {n} kuvaa on galleriasta — ei otettu sovelluksessa]"
+ },
+ "beispiel": {
+  "betrieb": "Hotelli Järvinäkymä (demo)",
+  "anlage": "Uimahalli",
+  "lage": "Kellari, wellness-alue",
+  "quelle": "Esimerkki demosta, ei koske omaa allastasi",
+  "notiz": "Uusintamittaus kloorin annostelun jälkeen — taas rajoissa.",
+  "mangel": "Lasinsirpaleita altaan reunan lepotuolien luona.",
+  "erledigt": "Alue suljettu, sirpaleet poistettu, lattia puhdistettu. Altaaseen ei mennyt.",
+  "offen": "Annostelu tarkistettu ja säädetty.",
+  "aufgaben": [
+   "Messung zu Beginn (Chlor, pH)",
+   "Filterspülung",
+   "Beckenboden absaugen",
+   "Überlaufrinne reinigen",
+   "Becken entleeren, reinigen, desinfizieren",
+   "Laboruntersuchung"
+  ]
+ }
+}

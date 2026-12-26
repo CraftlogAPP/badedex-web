@@ -1,0 +1,281 @@
+{
+ "keinLink": "Ingen lenke",
+ "keinLinkText": "Åpne hele lenken fra meldingen.",
+ "weg": "Lenken er ikke lenger gyldig",
+ "unbekannt": "Ukjent lenke",
+ "unbekanntText": "Denne lenken finnes ikke. Sjekk at hele lenken er kopiert.",
+ "fehler": "Ikke tilgjengelig akkurat nå",
+ "fehlerText": "Dataene kunne ikke lastes inn. Prøv igjen senere.",
+ "drucken": "Skriv ut / lagre som PDF",
+ "druckIos": "Som PDF: trykk på deleikonet øverst i utskriftsvinduet og lagre i Filer-appen.",
+ "druckPdf": "Som PDF: velg å lagre som PDF i stedet for en skriver i utskriftsvinduet.",
+ "stand": "Per {zeit}",
+ "zuletzt": "sist {tag}",
+ "bis": "til {zeit}",
+ "fristSeit": "Frist overskredet siden {tag}",
+ "gemeldet": "meldt {tag}",
+ "vorher": "Før",
+ "nachher": "Etter",
+ "fotoGross": "Stort bilde",
+ "wegText": "Denne lenken er trukket tilbake. Be den driftsansvarlige om en ny lenke.",
+ "pause": "Satt på pause",
+ "pauseText": "Denne lenken er satt på pause for øyeblikket. Oppføringene er lagret, ingenting er slettet. Ta kontakt med {wer}.",
+ "pauseOhne": "Denne lenken er satt på pause for øyeblikket. Oppføringene er lagret, ingenting er slettet. Ta kontakt med den driftsansvarlige.",
+ "fuss": "Ført med {app} · et produkt fra Dexware.",
+ "fussSiegel": "Oppføringer og hendelser forsegles ved mottak med servertid og kontrollkode og kan ikke endres i ettertid.",
+ "fussBewertung": "Kontrollen av måleverdiene er en hjelp i appen, ikke en offentlig vurdering.",
+ "letzte": "Siste måling",
+ "keineMessung": "Ingen måling er skrevet inn i perioden ennå.",
+ "erledigte": "Løste hendelser ({n})",
+ "eintraege90": "Oppføringer de siste 90 dagene",
+ "aeltere": "Vis eldre oppføringer ({n})",
+ "grenzeEintraege": "Høyst de {n} nyeste oppføringene vises.",
+ "grenzeVorkommnisse": "Høyst de {n} sist meldte hendelsene vises.",
+ "keineEintraege": "Ingen oppføringer de siste 90 dagene.",
+ "erledigtAm": "løst {tag}",
+ "nochNicht": "ikke gjort ennå",
+ "demo": "Eksempelvisning med oppdiktede data – slik ser myndigheten lenken.",
+ "ausserBetrieb": "ute av drift",
+ "nichtFrisch": "Dataene kunne ikke oppdateres akkurat nå. Du ser status per {zeit}. Prøv å skrive ut igjen senere.",
+ "regeln": "Regler som gjelder",
+ "fotosTeil": "Bilder: {da} av {alle} vises",
+ "titel": "Driftsjournal",
+ "nurLesen": "bare lesing",
+ "anlage": "Anlegg",
+ "vorkommnis": "Hendelse",
+ "eigen": "Grenseverdier oppgitt av den driftsansvarlige",
+ "grundlage": "Den driftsansvarliges opptegnelser. Lokale forskrifter og kravene fra ansvarlig myndighet gjelder. De avgjør også hvor lenge opptegnelsene skal oppbevares.",
+ "grenzen": "Grenseverdier oppgitt av den driftsansvarlige: {liste}",
+ "aufgaben": "Oppgaver",
+ "keineAufgaben": "Det er ikke lagt inn oppgaver for dette anlegget.",
+ "offene": "Åpne hendelser ({n})",
+ "keineOffenen": "Ingen åpne hendelser",
+ "bereich": "Verdier innenfor grensene",
+ "teilBereich": "Kontrollerte verdier innenfor grensene",
+ "eingetragen": "Verdier registrert",
+ "ohneAlle": "Verdier registrert, ingen grenseverdi lagt inn",
+ "ungeprueftAlle": "Verdiene er ikke kontrollert, ingen grenseverdier lagt inn",
+ "ungeprueft": "Ikke kontrollert: {liste}",
+ "ohneGrenze": "Uten grenseverdi og derfor ikke vurdert: {liste}",
+ "mindestens": "min. {wert}",
+ "hoechstens": "maks. {wert}",
+ "feldMind": "{feld} min. {wert}",
+ "feldHoechst": "{kurz} maks. {zahl}{e}",
+ "verletzt": {
+  "one": "Grenseverdien er ikke overholdt",
+  "other": "{n} grenseverdier er ikke overholdt"
+ },
+ "hinweis": "Merknad til verdiene",
+ "storniert": "annullert",
+ "gesperrt": "Anlegget er stengt",
+ "nichtGesperrt": "ikke stengt",
+ "faelligBis": "kontrolleres senest {tag}",
+ "heute": "i dag",
+ "ueberfaellig": "forfalt siden {tag}",
+ "fristBis": "Frist: {tag}",
+ "foto": "Bilde",
+ "fotos": {
+  "one": "{n} bilde",
+  "other": "{n} bilder"
+ },
+ "besuch": "Besøk",
+ "messung": "Måling",
+ "eintrag": "Oppføring",
+ "KIND": {
+  "becken": "Basseng",
+  "wanne": "Boblebadekar",
+  "sauna": "Badstue",
+  "dampfbad": "Dampbad",
+  "teich": "Badedam"
+ },
+ "BECKEN": {
+  "schwimmbecken": "Svømmebasseng",
+  "kinderplanschbecken": "Barnebasseng",
+  "warmbecken": "Varmtvannsbasseng (over 32 °C)",
+  "warmsprudelbecken": "Boblebad (over 400 l)",
+  "tauchbecken": "Avkjølingsbasseng",
+  "wat_tret": "Fotbad",
+  "therapiebecken": "Terapibasseng",
+  "sonstiges": "Annet basseng"
+ },
+ "BECKEN_EIGEN": {
+  "warmbecken": "Varmtvannsbasseng",
+  "warmsprudelbecken": "Boblebad (vannet behandles)"
+ },
+ "LAGE": {
+  "halle": "Innendørsbad",
+  "frei": "Utendørs"
+ },
+ "CAT": {
+  "grenzwert": "Grenseverdien er ikke overholdt",
+  "technik": "Feil på teknikk / dosering",
+  "verunreinigung": "Forurensning (avføring, oppkast, glass)",
+  "unfall": "Ulykke / førstehjelp",
+  "labor": "Unormalt laboratorieresultat",
+  "hygiene": "Rengjøring / hygiene",
+  "other": "Annet"
+ },
+ "SEV": {
+  "danger": "Straks",
+  "soon": "Tiltak kreves",
+  "watch": "Følg med"
+ },
+ "CAD": {
+  "daily": "Daglig",
+  "weekly": "Ukentlig",
+  "biweekly": "Annenhver uke",
+  "monthly": "Månedlig",
+  "on_demand": "Ved behov"
+ },
+ "monate": {
+  "1": "Hver måned",
+  "12": "Årlig",
+  "one": "Hver måned",
+  "other": "Hver {n}. måned"
+ },
+ "FELDER": {
+  "clFrei": [
+   "Fritt klor",
+   "fritt Cl"
+  ],
+  "clGeb": [
+   "Bundet klor",
+   "bundet Cl"
+  ],
+  "ph": [
+   "pH",
+   "pH"
+  ],
+  "clo2": [
+   "Klordioksid",
+   "ClO₂"
+  ],
+  "redox": [
+   "Redokspotensial",
+   "Redoks"
+  ],
+  "tempWasser": [
+   "Vanntemperatur",
+   "Vann"
+  ],
+  "gaesteTag": [
+   "Badende per dag",
+   "Badende"
+  ],
+  "fuellwasserM3": [
+   "Tilført friskvann",
+   "Friskvann"
+  ],
+  "foerderstromM3h": [
+   "Sirkulasjonsstrøm",
+   "Sirkulasjonsstrøm"
+  ],
+  "clFuellung": [
+   "Fritt klor etter påfylling",
+   "Cl påfyll."
+  ],
+  "clSpuelung": [
+   "Fritt klor i spylevannet",
+   "Cl spyling"
+  ],
+  "sichttiefeM": [
+   "Siktedyp",
+   "Siktedyp"
+  ],
+  "tempLuft": [
+   "Lufttemperatur",
+   "Luft"
+  ],
+  "gaesteImWasser": [
+   "Personer i vannet",
+   "i vannet"
+  ],
+  "uvStunden": [
+   "UV: driftstimer (målerstand)",
+   "UV h"
+  ],
+  "uvSchaltungen": [
+   "UV: antall tenninger (målerstand)",
+   "UV tenn."
+  ],
+  "uvWm2": [
+   "UV: bestrålingsstyrke ved sensoren",
+   "UV W/m²"
+  ],
+  "ozonNachAk": [
+   "Ozon etter det aktive kullfilteret",
+   "O₃ etter AK"
+  ]
+ },
+ "BESUCH": {
+  "stark": "mye",
+  "mittel": "middels",
+  "gering": "lite"
+ },
+ "namen": {
+  "Messung zu Beginn (Chlor, pH)": "Måling før åpning (klor, pH)",
+  "Messung während der Öffnungszeit": "Måling i åpningstiden",
+  "Freies Chlor am Ablauf": "Fritt klor ved avløpet",
+  "Filterspülung": "Tilbakespyling av filter",
+  "Beckenboden mit Unterwassersauger reinigen": "Rengjør bassengbunnen med undervannsstøvsuger",
+  "Überlaufrinne prüfen": "Kontroller overløpsrennen",
+  "UV-Anlage: Zählerstände und Bestrahlungsstärke": "UV-anlegg: målerstander og bestrålingsstyrke",
+  "Aktivkohlefilter: Ozon nach dem Filter": "Aktivt kullfilter: ozon etter filteret",
+  "Becken entleeren, reinigen, desinfizieren": "Tøm, rengjør og desinfiser bassenget",
+  "Wasserhygienisches Gutachten (Labor)": "Rapport om vannhygiene (laboratorium)",
+  "Eigenkontrolle freies Chlor (Wanne)": "Egenkontroll av fritt klor (kar)",
+  "Wannenoberfläche reinigen": "Rengjør overflatene i karet",
+  "Tageswerte 10 Uhr": "Dagsverdier kl. 10",
+  "Tageswerte 15 Uhr": "Dagsverdier kl. 15",
+  "Badewasser-Untersuchung (Labor)": "Analyse av badevannet (laboratorium)",
+  "Nachtrocknung 30 min bei 80 °C": "Ettertørking 30 min ved 80 °C",
+  "Kontaktflächen reinigen und desinfizieren": "Rengjør og desinfiser kontaktflater",
+  "Funktionsprüfung und Wartung": "Funksjonsprøve og vedlikehold",
+  "Duschen, WC, Umkleiden: Böden reinigen und desinfizieren": "Dusjer, toaletter, garderober: rengjør og desinfiser gulv",
+  "Messung nachmittags": "Måling om ettermiddagen",
+  "Aufbereitungschemikalien festhalten": "Noter kjemikalier til vannbehandling",
+  "Wasserspeicher (Schwallwasserbehälter) reinigen": "Rengjør utjevningstanken",
+  "Füllwasser untersuchen (Labor)": "Analyser påfyllingsvannet (laboratorium)",
+  "Sonstige Aufgabe": "Annen oppgave",
+  "Messung zu Betriebsbeginn (Abgleich mit der Anzeige)": "Måling før åpning (sammenligning med displayet)",
+  "Messung während des Badebetriebs": "Måling i badetiden",
+  "Freies Chlor messen (Tauchbecken)": "Mål fritt klor (avkjølingsbasseng)",
+  "Überlaufrinne reinigen": "Rengjør overløpsrennen",
+  "Laboruntersuchung (akkreditiertes Labor)": "Laboratorieanalyse (akkreditert laboratorium)",
+  "Wanne reinigen und desinfizieren": "Rengjør og desinfiser karet",
+  "Tägliche Kontrolle: Sichttiefe, Wassertemperatur": "Daglig kontroll: siktedyp, vanntemperatur",
+  "Sitz- und Liegeflächen reinigen und desinfizieren": "Rengjør og desinfiser sitte- og liggeflater",
+  "Barfuß- und Sanitärbereiche reinigen und desinfizieren": "Rengjør og desinfiser barfot- og sanitærområder",
+  "Handmessung (freies Chlor, pH)": "Manuell måling (fritt klor, pH)",
+  "Zweite Handmessung": "Andre manuelle måling",
+  "Externe Laboranalyse": "Ekstern laboratorieanalyse",
+  "Tägliche Kontrolle: Sichtweite, pH, Wassertemperatur": "Daglig kontroll: siktedyp, pH, vanntemperatur",
+  "Beckenboden absaugen": "Støvsug bassengbunnen",
+  "Laboruntersuchung": "Laboratorieanalyse",
+  "Duschen, WC, Umkleiden reinigen": "Rengjør dusjer, toaletter og garderober",
+  "Tägliche Messung (nachmittags)": "Daglig måling (ettermiddag)",
+  "Laboranalyse Legionellen": "Laboratorieanalyse for legionella"
+ },
+ "galerie": {
+  "one": "[Merknad fra appen: {n} bilde er fra galleriet — ikke tatt i appen]",
+  "other": "[Merknad fra appen: {n} bilder er fra galleriet — ikke tatt i appen]"
+ },
+ "beispiel": {
+  "betrieb": "Hotell Sjøutsikt (demo)",
+  "anlage": "Innendørsbad",
+  "lage": "Kjeller, spaavdeling",
+  "quelle": "Eksempel fra demoen, gjelder ikke for bassenget ditt",
+  "notiz": "Ny måling etter klordosering — innenfor grensene igjen.",
+  "mangel": "Glasskår ved solsengene på bassengkanten.",
+  "erledigt": "Området sperret, skårene fjernet, gulvet rengjort. Bassenget er ikke berørt.",
+  "offen": "Dosering kontrollert og justert.",
+  "aufgaben": [
+   "Messung zu Beginn (Chlor, pH)",
+   "Filterspülung",
+   "Beckenboden absaugen",
+   "Überlaufrinne reinigen",
+   "Becken entleeren, reinigen, desinfizieren",
+   "Laboruntersuchung"
+  ]
+ }
+}

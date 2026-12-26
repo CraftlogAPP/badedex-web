@@ -1,0 +1,285 @@
+{
+ "keinLink": "Brak linku",
+ "keinLinkText": "Otwórz pełny link z wiadomości.",
+ "weg": "Link jest już nieważny",
+ "unbekannt": "Nieznany link",
+ "unbekanntText": "Taki link nie istnieje. Sprawdź, czy został skopiowany w całości.",
+ "fehler": "Chwilowo niedostępne",
+ "fehlerText": "Nie udało się wczytać danych. Spróbuj ponownie później.",
+ "drucken": "Drukuj / zapisz jako PDF",
+ "druckIos": "Jako PDF: w oknie drukowania dotknij u góry ikony udostępniania i zapisz w aplikacji Pliki.",
+ "druckPdf": "Jako PDF: w oknie drukowania wybierz zapis do pliku PDF zamiast drukarki.",
+ "stand": "Stan na: {zeit}",
+ "zuletzt": "ostatnio {tag}",
+ "bis": "do {zeit}",
+ "fristSeit": "Po terminie od {tag}",
+ "gemeldet": "zgłoszono {tag}",
+ "vorher": "Przed naprawą",
+ "nachher": "Po naprawie",
+ "fotoGross": "Duże zdjęcie",
+ "wegText": "Ten link został unieważniony. Poproś zarządzającego o nowy link.",
+ "pause": "Chwilowo wstrzymane",
+ "pauseText": "Ten link jest obecnie wstrzymany. Wpisy są zapisane, nic nie zostało usunięte. Kontakt: {wer}.",
+ "pauseOhne": "Ten link jest obecnie wstrzymany. Wpisy są zapisane, nic nie zostało usunięte. Skontaktuj się z zarządzającym.",
+ "fuss": "Prowadzone w {app} · produkt Dexware.",
+ "fussSiegel": "Wpisy i zdarzenia są przy odbiorze pieczętowane czasem serwera i kodem weryfikacyjnym i nie można ich później zmienić.",
+ "fussBewertung": "Sprawdzenie pomiarów to pomoc aplikacji, a nie ocena urzędowa.",
+ "letzte": "Ostatni pomiar",
+ "keineMessung": "W tym okresie nie wpisano jeszcze pomiaru.",
+ "erledigte": "Załatwione zdarzenia ({n})",
+ "eintraege90": "Wpisy z ostatnich 90 dni",
+ "aeltere": "Pokaż starsze wpisy ({n})",
+ "grenzeEintraege": "Najnowsze wpisy, pokazano nie więcej niż {n}.",
+ "grenzeVorkommnisse": "Ostatnio zgłoszone zdarzenia, pokazano nie więcej niż {n}.",
+ "keineEintraege": "Brak wpisów z ostatnich 90 dni.",
+ "erledigtAm": "załatwiono {tag}",
+ "nochNicht": "jeszcze niewykonane",
+ "demo": "Widok przykładowy ze zmyślonymi danymi — tak link widzi urząd.",
+ "ausserBetrieb": "wyłączony z eksploatacji",
+ "nichtFrisch": "Nie udało się teraz odświeżyć danych. Widać stan na {zeit}. Spróbuj wydrukować później.",
+ "regeln": "Obowiązujące zasady",
+ "fotosTeil": "Zdjęcia: pokazano {da} z {alle}",
+ "titel": "Dziennik eksploatacji",
+ "nurLesen": "tylko odczyt",
+ "anlage": "Obiekt",
+ "vorkommnis": "Zdarzenie",
+ "eigen": "Wartości graniczne podane przez zarządzającego",
+ "grundlage": "Zapisy zarządzającego. Decydują przepisy lokalne i wymagania właściwego urzędu. Określają one także, jak długo należy przechowywać zapisy.",
+ "grenzen": "Wartości graniczne podane przez zarządzającego: {liste}",
+ "aufgaben": "Zadania",
+ "keineAufgaben": "Dla tego obiektu nie ustalono zadań.",
+ "offene": "Otwarte zdarzenia ({n})",
+ "keineOffenen": "Brak otwartych zdarzeń",
+ "bereich": "Wartości w granicach",
+ "teilBereich": "Sprawdzone wartości w granicach",
+ "eingetragen": "Wartości zapisane",
+ "ohneAlle": "Wartości zapisane, nie ustawiono wartości granicznej",
+ "ungeprueftAlle": "Wartości niesprawdzone, nie wpisano wartości granicznych",
+ "ungeprueft": "Niesprawdzone: {liste}",
+ "ohneGrenze": "Bez wartości granicznej, dlatego nieocenione: {liste}",
+ "mindestens": "min. {wert}",
+ "hoechstens": "maks. {wert}",
+ "feldMind": "{feld} min. {wert}",
+ "feldHoechst": "{kurz} maks. {zahl}{e}",
+ "verletzt": {
+  "one": "Wartość poza granicami",
+  "few": "{n} wartości poza granicami",
+  "many": "{n} wartości poza granicami"
+ },
+ "hinweis": "Uwaga do wartości",
+ "storniert": "anulowano",
+ "gesperrt": "Obiekt zamknięty",
+ "nichtGesperrt": "niezamknięty",
+ "faelligBis": "termin do {tag}",
+ "heute": "na dziś",
+ "ueberfaellig": "zaległe od {tag}",
+ "fristBis": "Termin do {tag}",
+ "foto": "Zdjęcie",
+ "fotos": {
+  "one": "{n} zdjęcie",
+  "few": "{n} zdjęcia",
+  "many": "{n} zdjęć"
+ },
+ "besuch": "Frekwencja",
+ "messung": "Pomiar",
+ "eintrag": "Wpis",
+ "KIND": {
+  "becken": "Basen",
+  "wanne": "Wanna z hydromasażem",
+  "sauna": "Sauna",
+  "dampfbad": "Łaźnia parowa",
+  "teich": "Staw kąpielowy"
+ },
+ "BECKEN": {
+  "schwimmbecken": "Basen pływacki",
+  "kinderplanschbecken": "Basen dla dzieci",
+  "warmbecken": "Basen z ciepłą wodą (powyżej 32 °C)",
+  "warmsprudelbecken": "Basen z hydromasażem (powyżej 400 l)",
+  "tauchbecken": "Basen schładzający",
+  "wat_tret": "Brodzik do płukania stóp",
+  "therapiebecken": "Basen terapeutyczny",
+  "sonstiges": "Inny basen"
+ },
+ "BECKEN_EIGEN": {
+  "warmbecken": "Basen z ciepłą wodą",
+  "warmsprudelbecken": "Basen z hydromasażem (woda jest uzdatniana)"
+ },
+ "LAGE": {
+  "halle": "Basen kryty",
+  "frei": "Odkryty"
+ },
+ "CAT": {
+  "grenzwert": "Wartość poza granicami",
+  "technik": "Awaria techniki / dozowania",
+  "verunreinigung": "Zanieczyszczenie (kał, wymioty, szkło)",
+  "unfall": "Wypadek / pierwsza pomoc",
+  "labor": "Nieprawidłowy wynik z laboratorium",
+  "hygiene": "Czystość / higiena",
+  "other": "Inne"
+ },
+ "SEV": {
+  "danger": "Od razu",
+  "soon": "Wymaga działania",
+  "watch": "Obserwować"
+ },
+ "CAD": {
+  "daily": "Codziennie",
+  "weekly": "Co tydzień",
+  "biweekly": "Co 14 dni",
+  "monthly": "Co miesiąc",
+  "on_demand": "W razie potrzeby"
+ },
+ "monate": {
+  "1": "Co miesiąc",
+  "12": "Co rok",
+  "one": "Co miesiąc",
+  "few": "Co {n} miesiące",
+  "many": "Co {n} miesięcy"
+ },
+ "FELDER": {
+  "clFrei": [
+   "Chlor wolny",
+   "Cl wolny"
+  ],
+  "clGeb": [
+   "Chlor związany",
+   "Cl zw."
+  ],
+  "ph": [
+   "pH",
+   "pH"
+  ],
+  "clo2": [
+   "Dwutlenek chloru",
+   "ClO₂"
+  ],
+  "redox": [
+   "Potencjał redox",
+   "Redox"
+  ],
+  "tempWasser": [
+   "Temperatura wody",
+   "Woda"
+  ],
+  "gaesteTag": [
+   "Liczba kąpiących się w ciągu dnia",
+   "Kąpiący się"
+  ],
+  "fuellwasserM3": [
+   "Dodana świeża woda",
+   "Świeża woda"
+  ],
+  "foerderstromM3h": [
+   "Przepływ obiegowy",
+   "Przepływ obiegowy"
+  ],
+  "clFuellung": [
+   "Chlor wolny po napełnieniu",
+   "Cl napeł."
+  ],
+  "clSpuelung": [
+   "Chlor wolny w wodzie płuczącej",
+   "Cl płuk."
+  ],
+  "sichttiefeM": [
+   "Przezroczystość (głębokość)",
+   "Przezroczystość (głębokość)"
+  ],
+  "tempLuft": [
+   "Temperatura powietrza",
+   "Powietrze"
+  ],
+  "gaesteImWasser": [
+   "Osoby w wodzie",
+   "w wodzie"
+  ],
+  "uvStunden": [
+   "UV: godziny pracy (stan licznika)",
+   "UV h"
+  ],
+  "uvSchaltungen": [
+   "UV: liczba włączeń (stan licznika)",
+   "UV wł."
+  ],
+  "uvWm2": [
+   "UV: natężenie promieniowania na czujniku",
+   "UV W/m²"
+  ],
+  "ozonNachAk": [
+   "Ozon za filtrem z węglem aktywnym",
+   "O₃ za WA"
+  ]
+ },
+ "BESUCH": {
+  "stark": "duża",
+  "mittel": "średnia",
+  "gering": "mała"
+ },
+ "namen": {
+  "Messung zu Beginn (Chlor, pH)": "Pomiar przed otwarciem (chlor, pH)",
+  "Messung während der Öffnungszeit": "Pomiar w godzinach otwarcia",
+  "Freies Chlor am Ablauf": "Chlor wolny przy odpływie",
+  "Filterspülung": "Płukanie filtra",
+  "Beckenboden mit Unterwassersauger reinigen": "Wyczyścić dno basenu odkurzaczem podwodnym",
+  "Überlaufrinne prüfen": "Skontrolować rynnę przelewową",
+  "UV-Anlage: Zählerstände und Bestrahlungsstärke": "Instalacja UV: stany liczników i natężenie promieniowania",
+  "Aktivkohlefilter: Ozon nach dem Filter": "Filtr z węglem aktywnym: ozon za filtrem",
+  "Becken entleeren, reinigen, desinfizieren": "Opróżnić, wyczyścić i zdezynfekować basen",
+  "Wasserhygienisches Gutachten (Labor)": "Opinia o higienie wody (laboratorium)",
+  "Eigenkontrolle freies Chlor (Wanne)": "Kontrola własna chloru wolnego (wanna)",
+  "Wannenoberfläche reinigen": "Wyczyścić powierzchnię wanny",
+  "Tageswerte 10 Uhr": "Wartości dzienne godz. 10",
+  "Tageswerte 15 Uhr": "Wartości dzienne godz. 15",
+  "Badewasser-Untersuchung (Labor)": "Badanie wody w kąpielisku (laboratorium)",
+  "Nachtrocknung 30 min bei 80 °C": "Dosuszanie 30 min w 80 °C",
+  "Kontaktflächen reinigen und desinfizieren": "Wyczyścić i zdezynfekować powierzchnie dotykowe",
+  "Funktionsprüfung und Wartung": "Próba działania i konserwacja",
+  "Duschen, WC, Umkleiden: Böden reinigen und desinfizieren": "Prysznice, toalety, szatnie: wyczyścić i zdezynfekować podłogi",
+  "Messung nachmittags": "Pomiar po południu",
+  "Aufbereitungschemikalien festhalten": "Zanotować środki do uzdatniania wody",
+  "Wasserspeicher (Schwallwasserbehälter) reinigen": "Wyczyścić zbiornik wyrównawczy",
+  "Füllwasser untersuchen (Labor)": "Zbadać wodę do napełniania (laboratorium)",
+  "Sonstige Aufgabe": "Inne zadanie",
+  "Messung zu Betriebsbeginn (Abgleich mit der Anzeige)": "Pomiar przed otwarciem (porównanie z wyświetlaczem)",
+  "Messung während des Badebetriebs": "Pomiar podczas kąpieli",
+  "Freies Chlor messen (Tauchbecken)": "Zmierzyć chlor wolny (basen schładzający)",
+  "Überlaufrinne reinigen": "Wyczyścić rynnę przelewową",
+  "Laboruntersuchung (akkreditiertes Labor)": "Badanie laboratoryjne (akredytowane laboratorium)",
+  "Wanne reinigen und desinfizieren": "Wyczyścić i zdezynfekować wannę",
+  "Tägliche Kontrolle: Sichttiefe, Wassertemperatur": "Codzienna kontrola: przezroczystość, temperatura wody",
+  "Sitz- und Liegeflächen reinigen und desinfizieren": "Wyczyścić i zdezynfekować siedziska i leżanki",
+  "Barfuß- und Sanitärbereiche reinigen und desinfizieren": "Wyczyścić i zdezynfekować strefy bosej stopy i sanitariaty",
+  "Handmessung (freies Chlor, pH)": "Pomiar ręczny (chlor wolny, pH)",
+  "Zweite Handmessung": "Drugi pomiar ręczny",
+  "Externe Laboranalyse": "Badanie w zewnętrznym laboratorium",
+  "Tägliche Kontrolle: Sichtweite, pH, Wassertemperatur": "Codzienna kontrola: przezroczystość, pH, temperatura wody",
+  "Beckenboden absaugen": "Odkurzyć dno basenu",
+  "Laboruntersuchung": "Badanie laboratoryjne",
+  "Duschen, WC, Umkleiden reinigen": "Wyczyścić prysznice, toalety i szatnie",
+  "Tägliche Messung (nachmittags)": "Codzienny pomiar (po południu)",
+  "Laboranalyse Legionellen": "Badanie laboratoryjne na legionellę"
+ },
+ "galerie": {
+  "one": "[Uwaga aplikacji: {n} zdjęcie pochodzi z galerii — nie zostało zrobione w aplikacji]",
+  "few": "[Uwaga aplikacji: {n} zdjęcia pochodzą z galerii — nie zostały zrobione w aplikacji]",
+  "many": "[Uwaga aplikacji: {n} zdjęć pochodzi z galerii — nie zostały zrobione w aplikacji]"
+ },
+ "beispiel": {
+  "betrieb": "Hotel Widok na Jezioro (demo)",
+  "anlage": "Basen kryty",
+  "lage": "Piwnica, strefa wellness",
+  "quelle": "Przykład z wersji demo, nie dotyczy twojego basenu",
+  "notiz": "Ponowny pomiar po dozowaniu chloru — znów w granicach.",
+  "mangel": "Odłamki szkła przy leżakach na brzegu basenu.",
+  "erledigt": "Strefa zamknięta, odłamki usunięte, podłoga wyczyszczona. Basen nie ucierpiał.",
+  "offen": "Sprawdzono i skorygowano dozowanie.",
+  "aufgaben": [
+   "Messung zu Beginn (Chlor, pH)",
+   "Filterspülung",
+   "Beckenboden absaugen",
+   "Überlaufrinne reinigen",
+   "Becken entleeren, reinigen, desinfizieren",
+   "Laboruntersuchung"
+  ]
+ }
+}

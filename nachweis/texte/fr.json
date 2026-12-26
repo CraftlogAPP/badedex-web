@@ -1,0 +1,281 @@
+{
+ "keinLink": "Aucun lien",
+ "keinLinkText": "Veuillez ouvrir le lien complet reçu dans le message.",
+ "weg": "Lien plus valable",
+ "unbekannt": "Lien inconnu",
+ "unbekanntText": "Ce lien n’existe pas. Veuillez vérifier qu’il a été copié en entier.",
+ "fehler": "Indisponible pour le moment",
+ "fehlerText": "Les données n’ont pas pu être chargées. Veuillez réessayer plus tard.",
+ "drucken": "Imprimer / enregistrer en PDF",
+ "druckIos": "En PDF : dans la fenêtre d’impression, touchez l’icône de partage en haut, puis enregistrez dans l’app Fichiers.",
+ "druckPdf": "En PDF : dans la fenêtre d’impression, choisissez l’enregistrement au format PDF à la place d’une imprimante.",
+ "stand": "État au : {zeit}",
+ "zuletzt": "dernière fois {tag}",
+ "bis": "jusqu’à {zeit}",
+ "fristSeit": "Échéance dépassée depuis le {tag}",
+ "gemeldet": "signalé le {tag}",
+ "vorher": "Avant",
+ "nachher": "Après",
+ "fotoGross": "Photo en grand",
+ "wegText": "Ce lien a été révoqué. Veuillez demander un nouveau lien à l’exploitant.",
+ "pause": "Momentanément suspendu",
+ "pauseText": "Ce lien est actuellement suspendu. Les entrées sont enregistrées, rien n’a été supprimé. Veuillez contacter {wer}.",
+ "pauseOhne": "Ce lien est actuellement suspendu. Les entrées sont enregistrées, rien n’a été supprimé. Veuillez contacter l’exploitant.",
+ "fuss": "Tenu avec {app} · un produit Dexware.",
+ "fussSiegel": "À la réception, les entrées et les incidents sont scellés avec l’heure du serveur et un code de vérification et ne peuvent plus être modifiés ensuite.",
+ "fussBewertung": "La vérification des mesures est une aide de l’application, pas une évaluation officielle.",
+ "letzte": "Dernière mesure",
+ "keineMessung": "Aucune mesure saisie sur cette période.",
+ "erledigte": "Incidents réglés ({n})",
+ "eintraege90": "Entrées des 90 derniers jours",
+ "aeltere": "Afficher les entrées plus anciennes ({n})",
+ "grenzeEintraege": "Affichage limité aux {n} entrées les plus récentes.",
+ "grenzeVorkommnisse": "Affichage limité aux {n} incidents signalés en dernier.",
+ "keineEintraege": "Aucune entrée au cours des 90 derniers jours.",
+ "erledigtAm": "réglé le {tag}",
+ "nochNicht": "pas encore fait",
+ "demo": "Exemple avec des données fictives — voici comment l’autorité voit le lien.",
+ "ausserBetrieb": "hors service",
+ "nichtFrisch": "Les données n’ont pas pu être actualisées. Vous voyez l’état du {zeit}. Veuillez réessayer d’imprimer plus tard.",
+ "regeln": "Règles applicables",
+ "fotosTeil": "Photos : {da} sur {alle} affichées",
+ "titel": "Journal d’exploitation",
+ "nurLesen": "lecture seule",
+ "anlage": "Installation",
+ "vorkommnis": "Incident",
+ "eigen": "Limites indiquées par l’exploitant",
+ "grundlage": "Relevés tenus par l’exploitant. Seules font foi les règles locales et les exigences de l’autorité compétente. Elles fixent aussi la durée de conservation de ces relevés.",
+ "grenzen": "Limites indiquées par l’exploitant : {liste}",
+ "aufgaben": "Tâches",
+ "keineAufgaben": "Aucune tâche n’est définie pour cette installation.",
+ "offene": "Incidents en cours ({n})",
+ "keineOffenen": "Aucun incident en cours",
+ "bereich": "Valeurs dans les limites",
+ "teilBereich": "Valeurs vérifiées dans les limites",
+ "eingetragen": "Valeurs enregistrées",
+ "ohneAlle": "Valeurs enregistrées, aucune limite définie",
+ "ungeprueftAlle": "Valeurs non vérifiées, aucune limite saisie",
+ "ungeprueft": "Non vérifié : {liste}",
+ "ohneGrenze": "Sans limite définie et donc non évalué : {liste}",
+ "mindestens": "min. {wert}",
+ "hoechstens": "max. {wert}",
+ "feldMind": "{feld} min. {wert}",
+ "feldHoechst": "{kurz} max. {zahl}{e}",
+ "verletzt": {
+  "one": "Limite non respectée",
+  "other": "{n} limites non respectées"
+ },
+ "hinweis": "Remarque sur les valeurs",
+ "storniert": "annulé",
+ "gesperrt": "Installation fermée",
+ "nichtGesperrt": "pas fermée",
+ "faelligBis": "à faire d’ici au {tag}",
+ "heute": "à faire aujourd’hui",
+ "ueberfaellig": "en retard depuis le {tag}",
+ "fristBis": "Échéance : {tag}",
+ "foto": "Photo",
+ "fotos": {
+  "one": "{n} photo",
+  "other": "{n} photos"
+ },
+ "besuch": "Fréquentation",
+ "messung": "Mesure",
+ "eintrag": "Entrée",
+ "KIND": {
+  "becken": "Bassin",
+  "wanne": "Baignoire à remous",
+  "sauna": "Sauna",
+  "dampfbad": "Bain de vapeur",
+  "teich": "Étang de baignade"
+ },
+ "BECKEN": {
+  "schwimmbecken": "Bassin de natation",
+  "kinderplanschbecken": "Pataugeoire",
+  "warmbecken": "Bassin chaud (plus de 32 °C)",
+  "warmsprudelbecken": "Bain à remous collectif (plus de 400 l)",
+  "tauchbecken": "Bain froid",
+  "wat_tret": "Pédiluve",
+  "therapiebecken": "Bassin de rééducation",
+  "sonstiges": "Autre bassin"
+ },
+ "BECKEN_EIGEN": {
+  "warmbecken": "Bassin chaud",
+  "warmsprudelbecken": "Bain à remous collectif (eau traitée)"
+ },
+ "LAGE": {
+  "halle": "Bassin intérieur",
+  "frei": "Extérieur"
+ },
+ "CAT": {
+  "grenzwert": "Limite non respectée",
+  "technik": "Panne technique / dosage",
+  "verunreinigung": "Contamination (selles, vomissures, verre)",
+  "unfall": "Accident / premiers secours",
+  "labor": "Résultat d’analyse anormal",
+  "hygiene": "Nettoyage / hygiène",
+  "other": "Autre"
+ },
+ "SEV": {
+  "danger": "Immédiatement",
+  "soon": "Action nécessaire",
+  "watch": "À surveiller"
+ },
+ "CAD": {
+  "daily": "Chaque jour",
+  "weekly": "Chaque semaine",
+  "biweekly": "Toutes les 2 semaines",
+  "monthly": "Mensuel",
+  "on_demand": "Selon les besoins"
+ },
+ "monate": {
+  "1": "Tous les mois",
+  "12": "Annuel",
+  "one": "Tous les {n} mois",
+  "other": "Tous les {n} mois"
+ },
+ "FELDER": {
+  "clFrei": [
+   "Chlore libre",
+   "Cl libre"
+  ],
+  "clGeb": [
+   "Chlore combiné",
+   "Cl comb."
+  ],
+  "ph": [
+   "pH",
+   "pH"
+  ],
+  "clo2": [
+   "Dioxyde de chlore",
+   "ClO₂"
+  ],
+  "redox": [
+   "Potentiel redox",
+   "Redox"
+  ],
+  "tempWasser": [
+   "Température de l’eau",
+   "Eau"
+  ],
+  "gaesteTag": [
+   "Baigneurs par jour",
+   "Baigneurs"
+  ],
+  "fuellwasserM3": [
+   "Eau neuve ajoutée",
+   "Eau neuve"
+  ],
+  "foerderstromM3h": [
+   "Débit de recirculation",
+   "Débit de recirculation"
+  ],
+  "clFuellung": [
+   "Chlore libre après le remplissage",
+   "Cl rempl."
+  ],
+  "clSpuelung": [
+   "Chlore libre dans l’eau de rinçage",
+   "Cl rinçage"
+  ],
+  "sichttiefeM": [
+   "Transparence (profondeur)",
+   "Transparence (profondeur)"
+  ],
+  "tempLuft": [
+   "Température de l’air",
+   "Air"
+  ],
+  "gaesteImWasser": [
+   "Baigneurs dans l’eau",
+   "dans l’eau"
+  ],
+  "uvStunden": [
+   "UV : heures de fonctionnement (compteur)",
+   "UV h"
+  ],
+  "uvSchaltungen": [
+   "UV : nombre d’allumages (compteur)",
+   "UV allum."
+  ],
+  "uvWm2": [
+   "UV : intensité au capteur",
+   "UV W/m²"
+  ],
+  "ozonNachAk": [
+   "Ozone après le filtre à charbon actif",
+   "O₃ après CA"
+  ]
+ },
+ "BESUCH": {
+  "stark": "forte",
+  "mittel": "moyenne",
+  "gering": "faible"
+ },
+ "namen": {
+  "Messung zu Beginn (Chlor, pH)": "Mesure à l’ouverture (chlore, pH)",
+  "Messung während der Öffnungszeit": "Mesure pendant l’ouverture",
+  "Freies Chlor am Ablauf": "Chlore libre à la sortie",
+  "Filterspülung": "Lavage du filtre",
+  "Beckenboden mit Unterwassersauger reinigen": "Nettoyer le fond du bassin avec un aspirateur immergé",
+  "Überlaufrinne prüfen": "Contrôler la goulotte de débordement",
+  "UV-Anlage: Zählerstände und Bestrahlungsstärke": "Installation UV : compteurs et intensité UV",
+  "Aktivkohlefilter: Ozon nach dem Filter": "Filtre à charbon actif : ozone après le filtre",
+  "Becken entleeren, reinigen, desinfizieren": "Vider, nettoyer et désinfecter le bassin",
+  "Wasserhygienisches Gutachten (Labor)": "Rapport d’expertise sur l’hygiène de l’eau (laboratoire)",
+  "Eigenkontrolle freies Chlor (Wanne)": "Contrôle interne du chlore libre (baignoire)",
+  "Wannenoberfläche reinigen": "Nettoyer la surface de la baignoire",
+  "Tageswerte 10 Uhr": "Valeurs du jour 10 h",
+  "Tageswerte 15 Uhr": "Valeurs du jour 15 h",
+  "Badewasser-Untersuchung (Labor)": "Analyse de l’eau de baignade (laboratoire)",
+  "Nachtrocknung 30 min bei 80 °C": "Séchage 30 min à 80 °C",
+  "Kontaktflächen reinigen und desinfizieren": "Nettoyer et désinfecter les surfaces de contact",
+  "Funktionsprüfung und Wartung": "Essai de fonctionnement et entretien",
+  "Duschen, WC, Umkleiden: Böden reinigen und desinfizieren": "Douches, toilettes, vestiaires : nettoyer et désinfecter les sols",
+  "Messung nachmittags": "Mesure de l’après-midi",
+  "Aufbereitungschemikalien festhalten": "Noter les produits de traitement de l’eau",
+  "Wasserspeicher (Schwallwasserbehälter) reinigen": "Nettoyer le bac tampon",
+  "Füllwasser untersuchen (Labor)": "Analyser l’eau de remplissage (laboratoire)",
+  "Sonstige Aufgabe": "Autre tâche",
+  "Messung zu Betriebsbeginn (Abgleich mit der Anzeige)": "Mesure à l’ouverture (comparaison avec l’affichage)",
+  "Messung während des Badebetriebs": "Mesure pendant la baignade",
+  "Freies Chlor messen (Tauchbecken)": "Mesurer le chlore libre (bain froid)",
+  "Überlaufrinne reinigen": "Nettoyer la goulotte de débordement",
+  "Laboruntersuchung (akkreditiertes Labor)": "Analyse en laboratoire (laboratoire accrédité)",
+  "Wanne reinigen und desinfizieren": "Nettoyer et désinfecter la baignoire",
+  "Tägliche Kontrolle: Sichttiefe, Wassertemperatur": "Contrôle quotidien : transparence, température de l’eau",
+  "Sitz- und Liegeflächen reinigen und desinfizieren": "Nettoyer et désinfecter les banquettes et surfaces d’assise",
+  "Barfuß- und Sanitärbereiche reinigen und desinfizieren": "Nettoyer et désinfecter les zones pieds nus et sanitaires",
+  "Handmessung (freies Chlor, pH)": "Mesure manuelle (chlore libre, pH)",
+  "Zweite Handmessung": "Deuxième mesure manuelle",
+  "Externe Laboranalyse": "Analyse par un laboratoire externe",
+  "Tägliche Kontrolle: Sichtweite, pH, Wassertemperatur": "Contrôle quotidien : transparence, pH, température de l’eau",
+  "Beckenboden absaugen": "Aspirer le fond du bassin",
+  "Laboruntersuchung": "Analyse en laboratoire",
+  "Duschen, WC, Umkleiden reinigen": "Nettoyer les douches, toilettes et vestiaires",
+  "Tägliche Messung (nachmittags)": "Mesure quotidienne (après-midi)",
+  "Laboranalyse Legionellen": "Analyse de légionelles en laboratoire"
+ },
+ "galerie": {
+  "one": "[Note de l’application : {n} photo provient de la galerie — pas prise dans l’application]",
+  "other": "[Note de l’application : {n} photos proviennent de la galerie — pas prises dans l’application]"
+ },
+ "beispiel": {
+  "betrieb": "Hôtel Vue du Lac (démo)",
+  "anlage": "Piscine intérieure",
+  "lage": "Sous-sol, espace bien-être",
+  "quelle": "Exemple de la démo, ne s’applique pas à votre bassin",
+  "notiz": "Nouvelle mesure après dosage du chlore — de nouveau dans les limites.",
+  "mangel": "Éclats de verre dans la zone des transats, au bord du bassin.",
+  "erledigt": "Zone fermée, éclats retirés, sol nettoyé. Bassin non touché.",
+  "offen": "Dosage vérifié et réajusté.",
+  "aufgaben": [
+   "Messung zu Beginn (Chlor, pH)",
+   "Filterspülung",
+   "Beckenboden absaugen",
+   "Überlaufrinne reinigen",
+   "Becken entleeren, reinigen, desinfizieren",
+   "Laboruntersuchung"
+  ]
+ }
+}

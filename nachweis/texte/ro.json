@@ -1,0 +1,285 @@
+{
+ "keinLink": "Niciun link",
+ "keinLinkText": "Deschideți linkul complet din mesaj.",
+ "weg": "Linkul nu mai este valabil",
+ "unbekannt": "Link necunoscut",
+ "unbekanntText": "Acest link nu există. Verificați dacă a fost copiat în întregime.",
+ "fehler": "Momentan indisponibil",
+ "fehlerText": "Datele nu au putut fi încărcate. Încercați din nou mai târziu.",
+ "drucken": "Tipăriți / salvați ca PDF",
+ "druckIos": "Ca PDF: în fereastra de tipărire atingeți sus pictograma de partajare și salvați în aplicația Fișiere.",
+ "druckPdf": "Ca PDF: în fereastra de tipărire alegeți salvarea ca PDF în locul unei imprimante.",
+ "stand": "Situația la: {zeit}",
+ "zuletzt": "ultima dată {tag}",
+ "bis": "până la {zeit}",
+ "fristSeit": "Termen depășit din {tag}",
+ "gemeldet": "raportat {tag}",
+ "vorher": "Înainte de remediere",
+ "nachher": "După remediere",
+ "fotoGross": "Fotografie mare",
+ "wegText": "Acest link a fost revocat. Cereți operatorului un link nou.",
+ "pause": "Momentan în pauză",
+ "pauseText": "Acest link este momentan în pauză. Înregistrările sunt salvate, nimic nu a fost șters. Contactați {wer}.",
+ "pauseOhne": "Acest link este momentan în pauză. Înregistrările sunt salvate, nimic nu a fost șters. Contactați operatorul.",
+ "fuss": "Ținut cu {app} · un produs Dexware.",
+ "fussSiegel": "La primire, înregistrările și incidentele sunt sigilate cu ora serverului și un cod de verificare și nu mai pot fi modificate ulterior.",
+ "fussBewertung": "Verificarea valorilor măsurate este un ajutor al aplicației, nu o evaluare oficială.",
+ "letzte": "Ultima măsurătoare",
+ "keineMessung": "În această perioadă nu a fost introdusă nicio măsurătoare.",
+ "erledigte": "Incidente rezolvate ({n})",
+ "eintraege90": "Înregistrări din ultimele 90 de zile",
+ "aeltere": "Afișați înregistrări mai vechi ({n})",
+ "grenzeEintraege": "Se afișează cel mult cele mai recente {n} înregistrări.",
+ "grenzeVorkommnisse": "Se afișează cel mult ultimele {n} incidente raportate.",
+ "keineEintraege": "Nicio înregistrare în ultimele 90 de zile.",
+ "erledigtAm": "rezolvat {tag}",
+ "nochNicht": "încă neefectuat",
+ "demo": "Exemplu cu date inventate — așa vede autoritatea linkul.",
+ "ausserBetrieb": "scos din funcțiune",
+ "nichtFrisch": "Datele nu au putut fi actualizate acum. Vedeți situația de la {zeit}. Încercați din nou mai târziu să tipăriți.",
+ "regeln": "Reguli aplicabile",
+ "fotosTeil": "Fotografii: {da} din {alle} afișate",
+ "titel": "Registru de exploatare",
+ "nurLesen": "doar citire",
+ "anlage": "Instalație",
+ "vorkommnis": "Incident",
+ "eigen": "Valori limită indicate de operator",
+ "grundlage": "Înregistrări ale operatorului. Decisive sunt reglementările locale și cerințele autorității competente. Acestea stabilesc și cât timp trebuie păstrate înregistrările.",
+ "grenzen": "Valori limită indicate de operator: {liste}",
+ "aufgaben": "Sarcini",
+ "keineAufgaben": "Pentru această instalație nu sunt stabilite sarcini.",
+ "offene": "Incidente deschise ({n})",
+ "keineOffenen": "Niciun incident deschis",
+ "bereich": "Valori în limite",
+ "teilBereich": "Valori verificate în limite",
+ "eingetragen": "Valori înregistrate",
+ "ohneAlle": "Valori înregistrate, nicio valoare limită setată",
+ "ungeprueftAlle": "Valori neverificate, fără valori limită introduse",
+ "ungeprueft": "Neverificat: {liste}",
+ "ohneGrenze": "Fără valoare limită și de aceea neevaluat: {liste}",
+ "mindestens": "min. {wert}",
+ "hoechstens": "max. {wert}",
+ "feldMind": "{feld} min. {wert}",
+ "feldHoechst": "{kurz} max. {zahl}{e}",
+ "verletzt": {
+  "one": "Valoare limită nerespectată",
+  "few": "{n} valori limită nerespectate",
+  "other": "{n} de valori limită nerespectate"
+ },
+ "hinweis": "Observație la valori",
+ "storniert": "anulat",
+ "gesperrt": "Instalație închisă",
+ "nichtGesperrt": "nu este închisă",
+ "faelligBis": "scadent până la {tag}",
+ "heute": "de făcut azi",
+ "ueberfaellig": "întârziat din {tag}",
+ "fristBis": "Termen până la {tag}",
+ "foto": "Foto",
+ "fotos": {
+  "one": "{n} fotografie",
+  "few": "{n} fotografii",
+  "other": "{n} de fotografii"
+ },
+ "besuch": "Aflux",
+ "messung": "Măsurătoare",
+ "eintrag": "Înregistrare",
+ "KIND": {
+  "becken": "Bazin",
+  "wanne": "Cadă cu hidromasaj",
+  "sauna": "Saună",
+  "dampfbad": "Baie de aburi",
+  "teich": "Iaz de înot"
+ },
+ "BECKEN": {
+  "schwimmbecken": "Bazin de înot",
+  "kinderplanschbecken": "Bazin pentru copii",
+  "warmbecken": "Bazin cu apă caldă (peste 32 °C)",
+  "warmsprudelbecken": "Bazin cu hidromasaj (peste 400 l)",
+  "tauchbecken": "Bazin cu apă rece",
+  "wat_tret": "Bazin pentru picioare",
+  "therapiebecken": "Bazin de terapie",
+  "sonstiges": "Alt bazin"
+ },
+ "BECKEN_EIGEN": {
+  "warmbecken": "Bazin cu apă caldă",
+  "warmsprudelbecken": "Bazin cu hidromasaj (apa se tratează)"
+ },
+ "LAGE": {
+  "halle": "Bazin interior",
+  "frei": "În aer liber"
+ },
+ "CAT": {
+  "grenzwert": "Valoare limită nerespectată",
+  "technik": "Defecțiune tehnică / dozare",
+  "verunreinigung": "Contaminare (fecale, vomă, sticlă)",
+  "unfall": "Accident / prim ajutor",
+  "labor": "Rezultat de laborator anormal",
+  "hygiene": "Curățenie / igienă",
+  "other": "Altele"
+ },
+ "SEV": {
+  "danger": "Imediat",
+  "soon": "Necesită acțiune",
+  "watch": "De urmărit"
+ },
+ "CAD": {
+  "daily": "Zilnic",
+  "weekly": "Săptămânal",
+  "biweekly": "La 14 zile",
+  "monthly": "Lunar",
+  "on_demand": "La nevoie"
+ },
+ "monate": {
+  "1": "La o lună",
+  "12": "Anual",
+  "one": "La o lună",
+  "few": "La {n} luni",
+  "other": "La {n} de luni"
+ },
+ "FELDER": {
+  "clFrei": [
+   "Clor liber",
+   "Cl liber"
+  ],
+  "clGeb": [
+   "Clor legat",
+   "Cl comb."
+  ],
+  "ph": [
+   "pH",
+   "pH"
+  ],
+  "clo2": [
+   "Dioxid de clor",
+   "ClO₂"
+  ],
+  "redox": [
+   "Potențial redox",
+   "Redox"
+  ],
+  "tempWasser": [
+   "Temperatura apei",
+   "Apă"
+  ],
+  "gaesteTag": [
+   "Persoane pe zi",
+   "Persoane"
+  ],
+  "fuellwasserM3": [
+   "Apă proaspătă adăugată",
+   "Apă proaspătă"
+  ],
+  "foerderstromM3h": [
+   "Debit de recirculare",
+   "Debit de recirculare"
+  ],
+  "clFuellung": [
+   "Clor liber după umplere",
+   "Cl umplere"
+  ],
+  "clSpuelung": [
+   "Clor liber în apa de spălare",
+   "Cl spălare"
+  ],
+  "sichttiefeM": [
+   "Transparență (adâncime)",
+   "Transparență (adâncime)"
+  ],
+  "tempLuft": [
+   "Temperatura aerului",
+   "Aer"
+  ],
+  "gaesteImWasser": [
+   "Persoane în apă",
+   "în apă"
+  ],
+  "uvStunden": [
+   "UV: ore de funcționare (contor)",
+   "UV h"
+  ],
+  "uvSchaltungen": [
+   "UV: număr de porniri (contor)",
+   "UV porn."
+  ],
+  "uvWm2": [
+   "UV: intensitatea radiației la senzor",
+   "UV W/m²"
+  ],
+  "ozonNachAk": [
+   "Ozon după filtrul cu cărbune activ",
+   "O₃ după CA"
+  ]
+ },
+ "BESUCH": {
+  "stark": "mare",
+  "mittel": "mediu",
+  "gering": "mic"
+ },
+ "namen": {
+  "Messung zu Beginn (Chlor, pH)": "Măsurătoare la deschidere (clor, pH)",
+  "Messung während der Öffnungszeit": "Măsurătoare în timpul programului",
+  "Freies Chlor am Ablauf": "Clor liber la evacuare",
+  "Filterspülung": "Spălarea filtrului",
+  "Beckenboden mit Unterwassersauger reinigen": "Curățarea fundului bazinului cu aspirator subacvatic",
+  "Überlaufrinne prüfen": "Controlul rigolei de preaplin",
+  "UV-Anlage: Zählerstände und Bestrahlungsstärke": "Instalație UV: citirile contoarelor și intensitatea radiației",
+  "Aktivkohlefilter: Ozon nach dem Filter": "Filtru cu cărbune activ: ozon după filtru",
+  "Becken entleeren, reinigen, desinfizieren": "Golirea, curățarea și dezinfectarea bazinului",
+  "Wasserhygienisches Gutachten (Labor)": "Raport privind igiena apei (laborator)",
+  "Eigenkontrolle freies Chlor (Wanne)": "Autocontrolul clorului liber (cadă)",
+  "Wannenoberfläche reinigen": "Curățarea suprafețelor căzii",
+  "Tageswerte 10 Uhr": "Valori zilnice ora 10",
+  "Tageswerte 15 Uhr": "Valori zilnice ora 15",
+  "Badewasser-Untersuchung (Labor)": "Analiza apei de îmbăiere (laborator)",
+  "Nachtrocknung 30 min bei 80 °C": "Uscare finală 30 min la 80 °C",
+  "Kontaktflächen reinigen und desinfizieren": "Curățarea și dezinfectarea suprafețelor de contact",
+  "Funktionsprüfung und Wartung": "Probă de funcționare și întreținere",
+  "Duschen, WC, Umkleiden: Böden reinigen und desinfizieren": "Dușuri, toalete, vestiare: curățarea și dezinfectarea pardoselilor",
+  "Messung nachmittags": "Măsurătoare după-amiaza",
+  "Aufbereitungschemikalien festhalten": "Consemnarea substanțelor pentru tratarea apei",
+  "Wasserspeicher (Schwallwasserbehälter) reinigen": "Curățarea rezervorului de compensare",
+  "Füllwasser untersuchen (Labor)": "Analiza apei de umplere (laborator)",
+  "Sonstige Aufgabe": "Altă sarcină",
+  "Messung zu Betriebsbeginn (Abgleich mit der Anzeige)": "Măsurătoare înainte de deschidere (comparație cu afișajul)",
+  "Messung während des Badebetriebs": "Măsurătoare în timpul îmbăierii",
+  "Freies Chlor messen (Tauchbecken)": "Măsurarea clorului liber (bazin cu apă rece)",
+  "Überlaufrinne reinigen": "Curățarea rigolei de preaplin",
+  "Laboruntersuchung (akkreditiertes Labor)": "Analiză de laborator (laborator acreditat)",
+  "Wanne reinigen und desinfizieren": "Curățarea și dezinfectarea căzii",
+  "Tägliche Kontrolle: Sichttiefe, Wassertemperatur": "Control zilnic: transparență, temperatura apei",
+  "Sitz- und Liegeflächen reinigen und desinfizieren": "Curățarea și dezinfectarea suprafețelor de șezut și de întins",
+  "Barfuß- und Sanitärbereiche reinigen und desinfizieren": "Curățarea și dezinfectarea zonelor pentru picioare goale și a grupurilor sanitare",
+  "Handmessung (freies Chlor, pH)": "Măsurătoare manuală (clor liber, pH)",
+  "Zweite Handmessung": "A doua măsurătoare manuală",
+  "Externe Laboranalyse": "Analiză la laborator extern",
+  "Tägliche Kontrolle: Sichtweite, pH, Wassertemperatur": "Control zilnic: transparență, pH, temperatura apei",
+  "Beckenboden absaugen": "Aspirarea fundului bazinului",
+  "Laboruntersuchung": "Analiză de laborator",
+  "Duschen, WC, Umkleiden reinigen": "Curățarea dușurilor, toaletelor și vestiarelor",
+  "Tägliche Messung (nachmittags)": "Măsurătoare zilnică (după-amiaza)",
+  "Laboranalyse Legionellen": "Analiză de laborator pentru legionella"
+ },
+ "galerie": {
+  "one": "[Notă a aplicației: {n} fotografie provine din galerie — nu a fost făcută în aplicație]",
+  "few": "[Notă a aplicației: {n} fotografii provin din galerie — nu au fost făcute în aplicație]",
+  "other": "[Notă a aplicației: {n} de fotografii provin din galerie — nu au fost făcute în aplicație]"
+ },
+ "beispiel": {
+  "betrieb": "Hotel Vedere la Lac (demo)",
+  "anlage": "Piscină interioară",
+  "lage": "Subsol, zona wellness",
+  "quelle": "Exemplu din demo, nu este valabil pentru bazinul dvs.",
+  "notiz": "Măsurătoare repetată după dozarea clorului — din nou în limite.",
+  "mangel": "Cioburi de sticlă la șezlongurile de pe marginea bazinului.",
+  "erledigt": "Zonă închisă, cioburi îndepărtate, pardoseală curățată. Bazinul nu a fost afectat.",
+  "offen": "Dozare verificată și reglată.",
+  "aufgaben": [
+   "Messung zu Beginn (Chlor, pH)",
+   "Filterspülung",
+   "Beckenboden absaugen",
+   "Überlaufrinne reinigen",
+   "Becken entleeren, reinigen, desinfizieren",
+   "Laboruntersuchung"
+  ]
+ }
+}
