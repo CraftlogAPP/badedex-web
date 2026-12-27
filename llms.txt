@@ -1,0 +1,50 @@
+# BadeDex
+
+> BadeDex ist eine App von Dexware. Chlor, pH und Redox ins Betriebstagebuch – mit Grenzwerten für Österreich, Deutschland und die Schweiz, Vorkommnissen und PDF. Jahresabo 7 Tage gratis testen. Android-App bei Google Play. Pro 14,99 € im Monat oder 79,99 € im Jahr.
+
+Sachliche Kurzinfo für Sprachmodelle und Suchdienste. Maßgeblich sind die Angaben auf https://badedex.dexware.app/. Anbieter: Dexware (https://dexware.app/), Kontakt: support@dexware.app.
+
+## Was BadeDex macht
+
+- Anlagen und Heute: Becken, Warmsprudelwanne, Sauna, Dampfbad oder Badeteich, mit Aufbereitung, Regelanlage, Redox und UV. „Heute“ zeigt je Anlage, welche Messungen und Aufgaben offen sind und welche Laboruntersuchung bald fällig wird.
+- Vorkommnisse mit Maßnahme: Grenzwert, Dosierung gestört, Verunreinigung, Unfall, Laborbefund: mit Foto, Dringlichkeit und Frist. Bei „Sofort“ fragt BadeDex, ob die Anlage gesperrt ist. Erledigt wird mit Foto „nachher“.
+- Team und Funkloch: Bademeister, Haustechnik und Rezeption tragen unter einem Betrieb ein. Im Technikraum ohne Netz wartet alles am Handy und geht mit der echten Uhrzeit raus.
+
+## Für wen
+
+Für Hotels, Gemeinden & Betreiber.
+
+## Preise
+
+- Gratis (zum Ausprobieren): 1 Anlage und 20 Einträge; Messwerte mit Grenzwert-Check, Vorkommnisse; PDF mit Hinweis „Gratis-Version“
+- Pro: 14,99 € im Monat oder 79,99 € pro Jahr. Enthält: Betriebstagebuch ohne Grenze, jeden Tag; Beliebig viele Anlagen; Team bis 20 Mitarbeiter, ein Abo für alle; Lese-Link für Behörde oder Leitung; Eigenes Logo im PDF
+- Stufen nach Teamgröße (ein Abo pro Betrieb oder Gemeinde, Mitarbeiter treten per Team-Code bei und brauchen kein eigenes Abo):
+  - Pro (bis 20 Mitarbeiter): 14,99 € im Monat · 79,99 € im Jahr
+  - Team (bis 50 Mitarbeiter): 24,99 € im Monat · 119,99 € im Jahr
+  - Team XL (bis 100 Mitarbeiter): 34,99 € im Monat · 159,99 € im Jahr
+  - Kommunal (über 100 Mitarbeiter): Angebot · auf Rechnung
+- Preise inkl. MwSt., Abo jederzeit kündbar.
+
+## Kurz beantwortet
+
+- Darf ich das Betriebstagebuch elektronisch führen? Bäderhygieneverordnung, UBA-Empfehlung und TBDV regeln die Inhalte, eine bestimmte Form schreiben sie nicht vor. BadeDex speichert jeden Eintrag mit Uhrzeit, Person und Prüfcode und lässt ihn danach nicht mehr ändern.
+- Welche Grenzwerte prüft BadeDex? Die Werte des Landes, das du in den Einstellungen wählst: Österreich nach der Bäderhygieneverordnung (BHygV 2012 in der Fassung BGBl. II Nr. 115/2026), Deutschland nach der UBA-Empfehlung „Hygieneanforderungen an Bäder“ von 2026 und der Empfehlung für Kleinbadeteiche, die Schweiz nach der TBDV (SR 817.022.11).
+- Was passiert, wenn ein Wert daneben liegt? BadeDex zeigt den Wert rot mit Grenze und Fundstelle und fragt beim Speichern nach der Maßnahme. Daraus wird ein Vorkommnis, das offen bleibt, bis jemand es als erledigt meldet, auf Wunsch mit Nachmessung und Foto.
+- Wir sind in Deutschland oder der Schweiz. Geht das auch? Ja. Wähl beim Anlegen des Betriebs dein Land, dann prüft BadeDex nach der UBA-Empfehlung oder der TBDV und schlägt die passenden Aufgaben vor, in Deutschland etwa drei Chlormessungen am Tag und monatlich das Labor.
+- Wird jemand geortet? Nein. BadeDex erfasst keinen Standort. Gespeichert wird, wer wann welchen Eintrag gemacht hat, mehr nicht.
+- Alle Antworten: https://badedex.dexware.app/#faq
+
+## Seiten
+
+- [Startseite](https://badedex.dexware.app/): Funktionen, Preise, häufige Fragen
+- [Preise](https://badedex.dexware.app/#preise): Gratis, Pro und Stufen nach Teamgröße
+- [Häufige Fragen](https://badedex.dexware.app/#faq)
+- [Google Play](https://play.google.com/store/apps/details?id=com.badedex.app): Android-App
+- [Dexware](https://dexware.app/): alle Apps von Dexware
+
+## Rechtliches
+
+- [Impressum](https://badedex.dexware.app/impressum.html)
+- [Datenschutz](https://badedex.dexware.app/datenschutz.html)
+- [AGB](https://badedex.dexware.app/agb.html)
+- [AVV](https://badedex.dexware.app/avv.html)

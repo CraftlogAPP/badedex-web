@@ -240,7 +240,7 @@
   // Regelwerke (lib/bhygv.ts REGELWERKE) — Land des Betriebs bzw. Regelstand je Eintrag (werte.regel)
   const REGELWERKE = {
     AT: { titel: 'BHygV 2012 idF BGBl. II Nr. 115/2026', buch: 'Betriebstagebuch',
-      rechtsgrundlage: 'Aufzeichnungen des Betreibers nach BHygV 2012 idF BGBl. II Nr. 115/2026 (§ 41), aufzubewahren 3 Jahre ab der letzten Eintragung (§ 41 Abs. 9). Maßgeblich sind die Vorgaben der Bezirksverwaltungsbehörde.' },
+      rechtsgrundlage: 'Aufzeichnungen des Betreibers nach BHygV 2012 idF BGBl. II Nr. 115/2026 (§§ 41, 56 und 83), aufzubewahren 3 Jahre ab der letzten Eintragung. Maßgeblich sind die Vorgaben der Bezirksverwaltungsbehörde.' },
     DE: { titel: 'UBA-Empfehlung Bäder 2026 (Bundesgesundheitsbl. 2026 · 69:954–978)', buch: 'Betriebsbuch',
       rechtsgrundlage: 'Betriebsbuch des Betreibers nach der UBA-Empfehlung „Hygieneanforderungen an Bäder und deren Überwachung“ (Bundesgesundheitsbl. 2026; § 37 Abs. 2 IfSG, DIN 19643), aufzubewahren mindestens 5 Jahre (UBA 2.3.1.1). Maßgeblich sind die Vorgaben des Gesundheitsamts.' },
     CH: { titel: 'TBDV SR 817.022.11 (Stand 1.8.2026)', buch: 'Selbstkontrolle',
@@ -477,7 +477,7 @@
       return `<span>${esc(T(`Frist bis ${fmtDate(d.due_on)}`, 'fristBis', { tag: fmtDate(d.due_on) }))}</span>`;
     };
     const sperrText = (d) => d.severity !== 'danger' || d.status !== 'open' ? ''
-      : d.secured || d.secured_at ? `<span class="tag green">${T('Anlage gesperrt', 'gesperrt')}${d.secured_at ? ' ' + esc(fmtDate(dayKey(d.secured_at))) : ''}</span>` : `<span class="tag red">${T('nicht gesperrt', 'nichtGesperrt')}</span>`;
+      : d.secured || d.secured_at ? `<span class="tag green">${d.secured ? T('Anlage gesperrt', 'gesperrt') : T('Gesperrt / abgesichert', 'gesichert')}${d.secured_at ? ' ' + esc(fmtDate(dayKey(d.secured_at))) : ''}</span>` : `<span class="tag red">${T('nicht gesperrt', 'nichtGesperrt')}</span>`;
     const defHtml = (list) => list.map((d) => { const s = SEV[d.severity] || SEV.soon; return `
       <div class="def" style="--c: var(${d.status === 'open' ? s[2] : '--border'})">
         <div class="tags"><span class="tag ${d.status === 'open' ? s[1] : 'grey'}">${esc(s[0])}</span>${d.category && d.category !== 'other' ? `<span class="tag grey">${esc(CAT[d.category] || '')}</span>` : ''}</div>
