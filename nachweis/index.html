@@ -342,7 +342,7 @@
       if (!res.ok) throw new Error('HTTP ' + res.status);
       const v = await res.json();
       if (!v || v.ok !== true) {
-        if (v && v.reason === 'revoked') return state(T('Link nicht mehr gültig', 'weg'), T('Dieser Link wurde widerrufen. Bitte frag beim Betrieb nach einem neuen Link.', 'wegText'));
+        if (v && v.reason === 'revoked') return state(T('Link nicht mehr gültig', 'weg'), T('Dieser Link wurde abgeschaltet. Bitte frag beim Betrieb nach einem neuen Link.', 'wegText'));
         if (v && v.reason === 'paused') {
           const wer = v.org && typeof v.org.name === 'string' && v.org.name.trim() ? v.org.name.trim() : 'den Betrieb';
           if (X) return state(X.pause, wer === 'den Betrieb' ? X.pauseOhne : fuell(X.pauseText, { wer }));
